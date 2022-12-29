@@ -1,0 +1,133 @@
+import { withAuthenticator } from "@aws-amplify/ui-react";
+import { useState, useRef, React } from "react";
+import { API } from "aws-amplify";
+import { useRouter } from "next/router";
+import { v4 as uuid } from "uuid";
+import { createMessage } from "../src/graphql/mutations";
+import Hazard from './components/comp2/Hazard';
+import Impact from './components/comp2/Impact';
+import Source from './components/comp2/Source';
+import Expiration from './components/comp2/Expiration';
+import Edit from './components/comp2/Edit';
+import ProtectiveAction from './components/comp2/ProtectiveAction';
+import Box from '@mui/material/Box';
+import Button from '@mui/material/Button';
+import Stepper from '@mui/material/Stepper';
+import Step from '@mui/material/Step';
+import StepLabel from '@mui/material/StepLabel';
+
+const steps = ['Message source', 'Hazard Info', 'Impact Statement', 'Protective Action', 'Expiration', 'Edit & Finalize'];
+
+function GetStepContent(step) {
+
+  switch (step) {
+    case 0:
+      return <Source />;
+    case 1:
+      return <Hazard />;
+    case 2:
+      return <Impact />;
+    case 3:
+      return <ProtectiveAction />
+    case 4:
+      return <Expiration />;
+    case 5:
+      return <Edit />
+    default:
+      throw new Error('Unknown step');
+  }
+}
+
+
+function CreateMsg2({props}) {
+
+  const [activeStep, setActiveStep] = useState(0);
+
+  const handleNext = () => {
+    setActiveStep(activeStep + 1);
+  };
+
+  const handleBack = () => {
+    setActiveStep(activeStep - 1);
+  };
+
+    /*
+    const [post, setPost] = useState(initialState);
+    const { title, content } = post;
+    const router = useRouter();
+   
+  
+    function onChange(e) {
+      setPost(() => ({
+        ...post,
+        [e.target.name]: e.target.value,
+      }));
+    }
+  
+    async function createNewPost() {
+      if (!title || !content) return;
+      const id = uuid();
+      post.id = id;
+  
+      await API.graphql({
+        query: createPost,
+        variables: { input: post },
+        authMode: "AMAZON_COGNITO_USER_POOLS",
+      });
+      //router.push(`/posts/${id}`);
+    }
+   */
+    return (
+        <div>
+          <h1 className='text-3xl font-semibold tracking-wide mt-6'>
+          Message Design Dashboard
+
+          </h1>
+          <div className='group-28' style={{ 
+            display: "flex", flexDirection: "row", justifyContent: "space-evenly"}}>
+            
+                <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#34517F", fontWeight:"300"}}>
+                  <h1 style={{fontSize: "1.3rem", fontWeight: 300, margin: 0}}>
+                    WEA 360 Char
+                  </h1>
+                </div>
+              </div>
+              <div>
+            {activeStep === steps.length ? (
+              <div>
+                <p>Thank you for your order.</p>
+              </div>
+            ) : (
+              <div>
+                {GetStepContent(activeStep)}
+                <Box sx={{ display: 'flex', justifyContent: 'flex-end' }}>
+                  {activeStep !== 0 && (
+                    <Button onClick={handleBack} sx={{ mt: 3, ml: 1 }}>
+                      Back
+                    </Button>
+                  )}
+
+                  <Button
+                    variant="contained"
+                    onClick={handleNext}
+                    sx={{ mt: 3, ml: 1 }}
+                  >
+                    {activeStep === steps.length - 1 ? 'Preview' : 'Next'}
+                  </Button>
+                </Box>
+              </div>
+            )}
+          </div>
+          <Stepper activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
+          {steps.map((label) => (
+            <Step key={label}>
+              <StepLabel>{label}</StepLabel>
+            </Step>
+          ))}
+        </Stepper>
+        </div>
+        
+      );
+  }
+  
+  export default withAuthenticator(CreateMsg2);

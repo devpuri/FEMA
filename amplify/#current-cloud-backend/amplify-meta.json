@@ -1,0 +1,100 @@
+{
+  "providers": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-fema-dev-105601-authRole",
+      "UnauthRoleArn": "arn:aws:iam::559371299006:role/amplify-fema-dev-105601-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::559371299006:role/amplify-fema-dev-105601-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-fema-dev-105601-deployment",
+      "UnauthRoleName": "amplify-fema-dev-105601-unauthRole",
+      "StackName": "amplify-fema-dev-105601",
+      "StackId": "arn:aws:cloudformation:us-east-1:559371299006:stack/amplify-fema-dev-105601/f830d290-85fe-11ed-a4ad-12f294eabff5",
+      "AmplifyAppId": "d350rnvfih7esm"
+    }
+  },
+  "api": {
+    "fema": {
+      "service": "AppSync",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [
+        {
+          "category": "auth",
+          "resourceName": "fema2cbdcca3",
+          "attributes": [
+            "UserPoolId"
+          ]
+        }
+      ],
+      "output": {
+        "authConfig": {
+          "defaultAuthentication": {
+            "authenticationType": "API_KEY",
+            "apiKeyConfig": {
+              "apiKeyExpirationDays": 365,
+              "apiKeyExpirationDate": "2023-12-27T17:48:46.382Z",
+              "description": "public api key"
+            }
+          },
+          "additionalAuthenticationProviders": [
+            {
+              "authenticationType": "AMAZON_COGNITO_USER_POOLS",
+              "userPoolConfig": {
+                "userPoolId": "authfema2cbdcca3"
+              }
+            }
+          ]
+        },
+        "GraphQLAPIIdOutput": "lvtfsgqhnbgjpgaepz25orihu4",
+        "GraphQLAPIEndpointOutput": "https://ascafe2fofb4diteji2yh25mja.appsync-api.us-east-1.amazonaws.com/graphql",
+        "GraphQLAPIKeyOutput": "da2-jnfb2bjp5naevn4q3zba2nhelm"
+      },
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/api/cloudformation-template.json",
+        "logicalId": "apifema"
+      },
+      "lastPushTimeStamp": "2022-12-27T17:55:22.844Z",
+      "lastPushDirHash": "nub5dUj6PhvrQTuLiQ4eDYyGwZk="
+    }
+  },
+  "auth": {
+    "fema2cbdcca3": {
+      "service": "Cognito",
+      "providerPlugin": "awscloudformation",
+      "dependsOn": [],
+      "customAuth": false,
+      "frontendAuthConfig": {
+        "socialProviders": [],
+        "usernameAttributes": [],
+        "signupAttributes": [
+          "EMAIL"
+        ],
+        "passwordProtectionSettings": {
+          "passwordPolicyMinLength": 8,
+          "passwordPolicyCharacters": []
+        },
+        "mfaConfiguration": "OFF",
+        "mfaTypes": [
+          "SMS"
+        ],
+        "verificationMechanisms": [
+          "EMAIL"
+        ]
+      },
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/auth/fema2cbdcca3-cloudformation-template.json",
+        "logicalId": "authfema2cbdcca3"
+      },
+      "lastPushTimeStamp": "2022-12-27T17:55:20.309Z",
+      "output": {
+        "UserPoolId": "us-east-1_TE9RpNDvP",
+        "AppClientIDWeb": "2pbkrhcmd1shkii1kc9ksvcamf",
+        "AppClientID": "s5c7p0qep1440mfd5doihefce",
+        "IdentityPoolId": "us-east-1:8417d328-88e6-43b6-8439-0287828664d6",
+        "UserPoolArn": "arn:aws:cognito-idp:us-east-1:559371299006:userpool/us-east-1_TE9RpNDvP",
+        "IdentityPoolName": "fema2cbdcca3_identitypool_2cbdcca3__dev",
+        "UserPoolName": "fema2cbdcca3_userpool_2cbdcca3"
+      },
+      "lastPushDirHash": "ghNIAAVik5RsVBbPc2KMkn9jW5c="
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-fema-dev-105601-authRole",
+      "UnauthRoleArn": "arn:aws:iam::559371299006:role/amplify-fema-dev-105601-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::559371299006:role/amplify-fema-dev-105601-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-fema-dev-105601-deployment",
+      "UnauthRoleName": "amplify-fema-dev-105601-unauthRole",
+      "StackName": "amplify-fema-dev-105601",
+      "StackId": "arn:aws:cloudformation:us-east-1:559371299006:stack/amplify-fema-dev-105601/f830d290-85fe-11ed-a4ad-12f294eabff5",
+      "AmplifyAppId": "d350rnvfih7esm"
+    },
+    "categories": {
+      "api": {
+        "fema": {}
+      },
+      "auth": {
+        "fema2cbdcca3": {}
+      }
+    }
+  }
+}
