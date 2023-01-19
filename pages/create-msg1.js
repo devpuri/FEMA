@@ -75,15 +75,15 @@ function CreateMsg2({props}) {
     }
    */
     return (
-        <div>
-          <h1 className='text-3xl font-semibold tracking-wide mt-6'>
+        <div className="py-8 px-16">
+          {/* <h6 className='text-3xl font-semibold tracking-wide mt-6'>
           Message Design Dashboard
-
-          </h1>
+          </h6> */}
+          
           <div className='group-28' style={{ 
             display: "flex", flexDirection: "row", justifyContent: "space-evenly"}}>
             
-                <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#34517F", fontWeight:"300"}}>
+                <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#005287", fontWeight:"300"}}>
                   <h1 style={{fontSize: "1.3rem", fontWeight: 300, margin: 0}}>
                     WEA 90 Char
                   </h1>
@@ -115,7 +115,7 @@ function CreateMsg2({props}) {
               </div>
             )}
           </div>
-          <Stepper activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
+          <Stepper className="stepNav" activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
           {steps.map((label) => (
             <Step key={label}>
               <StepLabel>{label}</StepLabel>

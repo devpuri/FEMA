@@ -4,6 +4,8 @@ import { Card, Col, Form, Row } from 'react-bootstrap';
 import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import * as React from 'react';
+import Image from 'next/image'
+import infoIcon from '../../../public/info_Icon.png'
 
 
 
@@ -21,23 +23,34 @@ export default function Source(){
 
     return (
         <div>
-        <h1> Source Page
-        </h1>
         <div>
            <Grid container spacing={4}>
                 <Grid style={{textAlign:"center"}} item xs={8} >
-                    <br></br>
                 <br></br>
-                <br></br>
-                
-                <br></br>
-                <h7 style={{fontSize:"1.5rem",color: '#34517F'}}>Message Source</h7>
-                <br></br>
-                <br></br>
-                <br></br>
-                <br></br>
+          <br></br>
+          <br></br>
+          <br></br>
+          <br></br>
+          <br></br>
+          <br></br>
+          <br></br>
+          <h7
+            style={{
+              fontSize: "1.5rem",
+              color: "#34517F",
+            }}
+          >
+            Who is the message coming from?
+          </h7>
+          <div className='tooltip' style={{ marginLeft: "20px" }}>
+            <Image style={{ width: "21px" }} src={infoIcon}></Image>
+            <div className='tooltipText'>
+              NOTE: This is the text to include in the info box. It will likely
+              be a short paragraph of guidance directing the user what to do
+              next or things to consider while making message creation choices
+            </div>
+          </div>
                 <label style={{fontWeight:"500", fontSize:"1.1rem"}}>
-                        Who is the message coming from?
                         <br></br>
                         <br></br>
                         <select style={mystyle} data-live-search="true">

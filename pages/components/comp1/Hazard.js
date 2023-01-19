@@ -7,6 +7,8 @@ import  {  useEffect } from "react";
 import Select from "react-select";
 import data from './data.json';
 import { CardText } from 'reactstrap';
+import Image from 'next/image'
+import infoIcon from '../../../public/info_Icon.png'
 
 export default function Hazard(){
     const [country, setCountry] = useState(null);
@@ -48,23 +50,28 @@ export default function Hazard(){
 
     return (
         <div>
-        <h1> Hazard page
-        </h1>
-        <div>
         <br></br>
         <br></br>
         
         <h7 style={{textAlign:"center", fontSize:"1.4rem", color: '#34517F', padding:"0 0 0 5rem"}} >
         What is the event/thing that precipitated the warning?
         </h7>
+        <div className='tooltip' style={{marginLeft:"20px"}}>
+            <Image style={{width:"21px"}} src={infoIcon}></Image>
+            <div className='tooltipText'>NOTE:  This is the text to include in the info box.  It will likely be a short paragraph of guidance directing the user what to do next or things to consider while making message creation choices</div>
+          </div>
         <br></br>
         <br></br>
       <Grid container spacing={3}>
-        <Grid item xs={6} sm={4}>
+        <Grid item xs={7} sm={4}>
         <br></br>
         <br></br>
         <label>
-        Hazard Category:
+        Hazard Type
+        <div className='tooltip' style={{margin:"0 0 5px 20px"}}>
+            <Image style={{width:"21px"}} src={infoIcon}></Image>
+            <div className='tooltipText'>NOTE:  This is the text to include in the info box.  It will likely be a short paragraph of guidance directing the user what to do next or things to consider while making message creation choices</div>
+          </div>
         <br></br>
         {/*
         <select style={mystyle} value={value} onChange={handleChange} data-live-search="true">
@@ -97,8 +104,13 @@ export default function Hazard(){
         <br></br>
         <br></br>
         <label>
-        Hazard Type:
-        <br></br>
+        Hazard 
+        
+        <div className='tooltip' style={{margin:"0 0 5px 20px"}}>
+            <Image style={{width:"21px"}} src={infoIcon}></Image>
+            <div className='tooltipText'>NOTE:  This is the text to include in the info box.  It will likely be a short paragraph of guidance directing the user what to do next or things to consider while making message creation choices</div>
+          </div>
+          <br></br>
         {/*<select style={mystyle} data-live-search="true">
             <option selected disabled hidden>Select </option>
             <option value="Albany" >Earthquake</option>
@@ -131,11 +143,10 @@ export default function Hazard(){
                         >
                        Sacramento County 
                         </p>
-                    <button
-                        >
-                          Save
-                        </button>
-                        
+                        <p align="right"> {`17 of 360 Characters Used `} </p>
+                    <Button primary onClick={() => sourcetochild(userValue)}>Save</Button>
+                    {/*<input type="button" value="Spell Check in a Dialog" onclick="$Spelling.SpellCheckInWindow('myTextArea')" />*/}
+                   
                        
                     {/*<Button primary onClick={() => sourcetochild(userValue)}>Save</Button>*/}
                     {/*<input type="button" value="Spell Check in a Dialog" onclick="$Spelling.SpellCheckInWindow('myTextArea')" />*/}
@@ -167,6 +178,5 @@ export default function Hazard(){
       </Grid>
      
     </div>
-        </div>
     );
 }

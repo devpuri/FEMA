@@ -3,6 +3,8 @@ import React from "react";
 import "../../configureAmplify";
 import { useState, useEffect } from "react";
 import { Auth, Hub } from "aws-amplify";
+import Image from 'next/image'
+import DSHSeal from '../../public/DHSseal.png'
 
 const Navbar = () => {
     const [signedUser, setSignedUser] = useState(false);
@@ -26,7 +28,17 @@ const Navbar = () => {
       }
 
     return (
-        <nav className='flex justify-center pt-3 pb-3 space-x-4 border-b bg-cyan-500 border-gray-300'>
+        <nav className='navMain'>
+          <a href="/">
+            
+          <Image
+            style={{ width: "50px", margin: "0 1rem 0 0" }}
+      // width="200px"
+      src={DSHSeal}
+      alt="Picture of the author"
+    />
+        </a>
+          <h6 className="navText">Message Design Dashboard</h6>
         {[
             ["Home","/"],
             ["Create 90 Message", "/create-msg1"],
