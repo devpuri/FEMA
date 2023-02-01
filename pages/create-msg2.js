@@ -78,11 +78,7 @@ function CreateMsg2({props}) {
     }
    */
     return (
-        <div>
-          <h1 className='text-3xl font-semibold tracking-wide mt-6'>
-          Message Design Dashboard
-
-          </h1>
+      <div className="py-8 px-16">
           <div className='group-28' style={{ 
             display: "flex", flexDirection: "row", justifyContent: "space-evenly"}}>
             
@@ -118,7 +114,7 @@ function CreateMsg2({props}) {
               </div>
             )}
           </div>
-          <Stepper activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
+          <Stepper className="stepNav" activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
           {steps.map((label) => (
             <Step key={label}>
               <StepLabel>{label}</StepLabel>

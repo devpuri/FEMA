@@ -40,24 +40,36 @@ const Navbar = () => {
         </a>
           <h6 className="navText">Message Design Dashboard</h6>
         {[
-            ["Home","/"],
-            ["Create 90 Message", "/create-msg1"],
-            ["Create 360 Message", "/create-msg2"],
-            ["Profile", "/profile"]
+
+          ["Profile", "/profile"]
         ].map(([title,url],index)=>(
-            <Link href={url} key={index}>
+            <Link style={{marginLeft:"1rem"}} href={url} key={index}>
             <p className='rounded-lg px-3 py-2 text-slate-700 font-medium hover:bg-slate-100 hover:text-slate-900'>
             {title}
             </p>
             </Link>
         ))
-
+//flags
         }
         {signedUser && (
+          <div>
+            <Link style={{marginRight:"1rem"}} href='create-msg1'>
+                Create 90 Message
+            </Link>
+            
+            <Link style={{marginRight:"1rem"}} href='create-msg2'>
+                Create 360 Message
+            </Link>
+            <Link style={{marginRight:"1rem"}} href='/profile'>
+                Profile
+            </Link>
             <Link href='/my-posts'>
-             
                 My Msgs
             </Link>
+
+            </div>
+            
+            
           )}
           
             

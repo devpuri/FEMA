@@ -7,7 +7,8 @@ import Checkbox from '@mui/material/Checkbox';
 import { Card, Col, Form, Row } from 'react-bootstrap';
 import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
-
+import Calendar from 'react-calendar'
+import TP, { TimePickerProps } from 'react-time-picker/dist/entry.nostyle';
 export default function Expiration(){
     const mystyle = {
         color: "white",
@@ -16,47 +17,58 @@ export default function Expiration(){
         fontFamily: "Arial",
         width: "500px"
     };
+    const messageStyle = {
+        fontSize: '1.5rem',
+        color: '#34517F',
+        margin:"1rem"
+    }
+    const [value, onChange] = useState(new Date());
    
 
     return (
         <div>
-        <h1> Expiration page
-        </h1>
-        <div>
-           
+            
           
             <Grid container spacing={3}>
 
-                <Grid item xs={6}>
-                    
-                    <label for="country"></label>
-    
-                    <input type="date" id="birthday" name="birthday" />
+                <Grid item xs={8}>
                     <br></br>
-                   <input type="time" id="time" />
+                    <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
+                    <h7 style={messageStyle}>When does this message expire?</h7>
+                    </div>
+           
+                    
+                    <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
+                        <Calendar style={{borderRadius:"2rem"}} onChange={onChange} value={value} />
+                    </div>
+                    <br></br>
+                    <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
+                        <input type="time" />
+                    </div>
+                    <br></br>
                 </Grid>
 
-                <Grid item xs={6}>
+                <Grid item xs={4}>
                     <label>Message preview: </label>
-                    <Card>
-                        <textarea
+                    <p className="masterText" 
                             type="text"
-                            rows={5}
-                            maxLength='180'
-                            className="full_height_Width"
+                            rows={7}
+                            maxLength='550'
                             placeholder="Start Building a messages with dropdowns"
-                            style={{ width: "inherit", backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                           
+                            style={{ width: "inherit", 
+                            fontSize:".9em",
+                            height:"218px",
+                            backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
+                            spellCheck="true"
                         >
-                            {/* {`You selected ${value}`} */}
-                        </textarea>
-                    </Card>
+                       Sacramento County. DAM FAILURE in south end of Folsom Lake. Potential for life threatening flooding to occur and catastrophic amounts of fast moving water. LEAVE area near south west of Lake or MOVE to higher ground NOW. AVOID area until further notice. CHECK www.saccounty.gov for updates.
+                        </p>
+                        <p align="right"> {`290 of 360 Characters Used `} </p>
                   
                     <Button>Save</Button>
 
                 </Grid>
             </Grid>
-        </div>
         </div>
     );
 }

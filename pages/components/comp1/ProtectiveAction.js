@@ -22,10 +22,7 @@ export default function ProtectiveAction(){
 
     return (
         <div>
-        <h1> protective action page
-        </h1>
         <div>
-            <br></br>
             <br></br>
                         <h7 style={messageStyle}>What protective actions do you want to recommend?</h7>
                         

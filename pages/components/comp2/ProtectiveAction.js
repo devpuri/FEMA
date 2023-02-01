@@ -22,8 +22,6 @@ export default function ProtectiveAction(){
 
     return (
         <div>
-        <h1> protective action page
-        </h1>
         <div>
             <br></br>
             <br></br>
@@ -74,9 +72,9 @@ export default function ProtectiveAction(){
                      
                      
                         </p>
-                    <button>
-                          Save
-                        </button>
+                        
+                        <p align="right"> {`17 of 360 Characters Used `} </p>
+               
                 </Grid>
             </Grid>
         </div>

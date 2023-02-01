@@ -141,7 +141,7 @@ export default function Hazard(){
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
                             spellCheck="true"
                         >
-                       Sacramento County 
+                        Sacramento County 
                         </p>
                         <p align="right"> {`17 of 360 Characters Used `} </p>
                     <Button primary onClick={() => sourcetochild(userValue)}>Save</Button>
