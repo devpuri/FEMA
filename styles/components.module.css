@@ -1,0 +1,81 @@
+.sourceMaingrid{
+    display: flex;
+    gap: 30%;
+    
+  }
+.messagePrev{
+    margin-bottom: 2rem;
+}
+.headingContainer{
+    margin-top: 10rem;
+    margin-left: 2rem;
+}
+.previewContainer{
+    display: grid;
+    justify-items: center;
+}
+.sourceSelect{
+  border: 1px solid #34517F;
+  border-radius: 3px;
+  color: #34517F;
+  padding: 10px 5px;
+  background-color: whit;
+  font-family: Arial;
+  width: 300px;
+}
+
+ .hazardHeading{
+    font-size: 1.4rem;
+    color: #34517F;
+    padding: 3rem 0 0 5rem;
+}
+.hazardMainContainer{
+    display: flex;
+    gap: 5%;
+}
+
+.protectiveActionHeading{
+    margin: 2rem 0 0 0;
+}
+
+.protectiveActionMain{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.expirationMain{
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+}
+  
+  @media screen and (max-width: 1100px) {
+    .sourceMaingrid{
+      display: grid;
+      grid-row: 10rem 10rem;
+      height: 2rem;
+    }
+    .headingContainer{
+      margin-top: 2rem;
+    }
+    Grid .previewContainer{
+      display: grid;
+      grid-row: 20rem 5rem;
+    }
+    .messagePrev{
+        margin-top: 2rem;
+        margin-bottom: 1rem;
+    }
+    .protectiveActionMain{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+    }
+    div .expirationMain{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+
+    }
+  }

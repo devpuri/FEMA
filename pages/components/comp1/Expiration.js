@@ -9,14 +9,10 @@ import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Calendar from 'react-calendar'
 import TP, { TimePickerProps } from 'react-time-picker/dist/entry.nostyle';
+import styles from "../../../styles/components.module.css"
+
 export default function Expiration(){
-    const mystyle = {
-        color: "white",
-        padding: "10px",
-        background: "darkgray",
-        fontFamily: "Arial",
-        width: "500px"
-    };
+
     const messageStyle = {
         fontSize: '1.5rem',
         color: '#34517F',
@@ -26,12 +22,9 @@ export default function Expiration(){
    
 
     return (
-        <div>
-            
-          
-            <Grid container spacing={3}>
+            <Grid className={styles.expirationMain}>
 
-                <Grid item xs={8}>
+                <Grid >
                     <br></br>
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
                     <h7 style={messageStyle}>When does this message expire?</h7>
@@ -48,14 +41,14 @@ export default function Expiration(){
                     <br></br>
                 </Grid>
 
-                <Grid item xs={4}>
+                <div >
                     <label>Message preview: </label>
                     <p className="masterText" 
                             type="text"
                             rows={7}
                             maxLength='550'
                             placeholder="Start Building a messages with dropdowns"
-                            style={{ width: "inherit", 
+                            style={{ width: "352px", 
                             fontSize:".9em",
                             height:"218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
@@ -67,8 +60,7 @@ export default function Expiration(){
                   
                     <Button>Save</Button>
 
-                </Grid>
+                </div>
             </Grid>
-        </div>
     );
 }
