@@ -9,7 +9,7 @@ import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Calendar from 'react-calendar'
 
-export default function Expiration(){
+export default function Expiration({ formData, setFormData }){
     const mystyle = {
         color: "white",
         padding: "10px",
@@ -22,8 +22,15 @@ export default function Expiration(){
         color: '#34517F',
         margin:"1rem"
     }
-    const [value, onChange] = useState(new Date());
-   
+    //const [value, onChange] = useState(new Date());
+    const onChangeDate = e => {
+        const newDate = new Date(e);
+        setFormData({ ...formData, expiration_date : newDate});
+      };
+      const onChangeTime = e => {
+        setFormData({ ...formData, expiration_time : e.target.value });
+        
+      };
     return (
         <div>
             <h7 style={messageStyle}>When does this message expire?</h7>
@@ -36,9 +43,9 @@ export default function Expiration(){
                     <br></br>
                     
                     <div >
-                        <Calendar style={{borderRadius:"2rem"}} onChange={onChange} value={value} />
+                        <Calendar style={{borderRadius:"2rem"}} onChange={(e)=>onChangeDate(e)} value={formData.expiration_date} />
                     </div>
-                    <input type="time" id="time" />
+                    <input type="time" id="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)}/>
                     {/* <div>
                         <TimePicker onChange={onChange} value={value} />
                     </div> */}

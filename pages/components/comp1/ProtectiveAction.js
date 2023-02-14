@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Example from './Example';
 import { EditText, EditTextarea } from 'react-edit-text';
 
-export default function ProtectiveAction(){
+export default function ProtectiveAction({ formData, setFormData }){
     const mystyle = {
         color: "white",
         padding: "10px",
@@ -18,11 +18,12 @@ export default function ProtectiveAction(){
         color: '#34517F',
         margin:"1rem"
     }
-   
 
     return (
         <div>
         <div>
+            
+            <br></br>
             <br></br>
                         <h7 style={messageStyle}>What protective actions do you want to recommend?</h7>
                         
@@ -31,7 +32,7 @@ export default function ProtectiveAction(){
                 <Grid item xs={8} >
                 <br></br>
                     <label>
-                        <Example />
+                        <Example formData={formData} setFormData={setFormData}/>
                         {/*
                         Choose:
                         <select style={mystyle} value={value} onChange={handleChange} data-live-search="true" >

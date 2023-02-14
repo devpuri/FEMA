@@ -1,0 +1,257 @@
+[ 
+ { 
+"hcategory" : "Geophysical",
+"htype": [ 
+   {       "name" : "Avalanche", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Avalanche warning in this area","note":"null"    }
+         ] 
+     },   {       "name" : "Earthquake", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Earthquake in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Landslide", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Landslide warning in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Mud/debris flow", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. [Mud/debris] flow warning in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Rock fall", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Leave area now. Rockfall warning in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Sink hole", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Sinkhole in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Volcano", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Leave area NOW. Volcano warning in this area." ,"note":"null"   }
+         ] 
+     }  ] 
+ },
+ { 
+"hcategory" : "Atmospheric",
+"htype": [ 
+   {       "name" : "Blizzard", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Blizzard conditions in this area" ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Dust storm", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Dust storm in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Extreme Cold", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Extreme cold in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Extreme Heat", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Extreme heat in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "High Wind", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Dangerous winds in this area","note":"null"    } 
+         ] 
+     },   {       "name" : "Flash Flood", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Flash flood warning in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Fog", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Delay travel. Dangerous fog in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Hail", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Take cover. Dangerous hail in this area" ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Heavy Snow", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Heavy snow in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Heavy Rain", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Delay travel. Heavy rain in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Hurricane/tropical cyclone/tropical storm", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Hurricane warning in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Ice", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Ice storm in this area" ,"note":"null"   }
+         ] 
+     },   {       "name" : "Severe Thunderstorm", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Severe thunderstorm warning in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Snow Squall", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Snow squall in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Storm Surge Warning", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Storm surge warning in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Tornado", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Tornado warning in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Tsunami", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Move to higher ground NOW. Tsunami warning in this locaiton.","note":"null"    } 
+         ] 
+     },   {       "name" : "Winter Storm", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Avoid travel. Winter storm warning in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Wildfire", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Leave area NOW. Wildfire in this area." ,"note":"null"   }
+         ] 
+     }  ] 
+ },
+ { 
+"hcategory" : "Technological",
+"htype": [ 
+   {       "name" : "Chemical release", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Chemical release in area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Explosion", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Explosion in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Building Fire", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Building fire in this area" ,"note":"null"   }
+         ] 
+     },   {       "name" : "Industrial Plant Fire", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Industrial plant fire in this area.","note":"null"   }
+         ] 
+     },   {       "name" : "Hazardous Materials Release", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Hazardous material release in this area."  ,"note":"null"  } 
+         ] 
+     },   {       "name" : "Toxic fumes", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place. Toxic fumes in this area" ,"note":"null"   }
+         ] 
+     },   {       "name" : "Radiological Release/Accident", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Leave area NOW. Radiation release in this area.","note":"null"    } 
+         ] 
+     },   {       "name" : "Bridge collapse", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Bridge collapse in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Building collapse", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Building collapse in this area.","note":"null"    }
+         ] 
+     },   {       "name" : "Dam/Levee failure", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. [Dam/Levee] failure in this area." ,"note":"null"   } 
+         ] 
+     }  ] 
+ },
+ { 
+"hcategory" : "Law Enforcement",
+"htype": [ 
+   {       "name" : "Active Shooter", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Shelter in place NOW. Active shooter in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Bomb Threat", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Bomb threat in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Civil Disturbance", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Civil disturbance in this area." ,"note":"null"   } 
+         ] 
+     },   {       "name" : "Hostage Taking", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Hostage taking in this area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Air Quality", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Poor air quality in area." ,"note":"null"   }
+         ] 
+     },   {       "name" : "Bio-Hazard", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. Bio-hazard in this area"  ,"note":"null"  }
+         ] 
+     },   {       "name" : "Infectious Disease/Novel Pandemic", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. [Infectious Disease/Novel Pandemic]" ,"note":"null"   }
+         ] 
+     }  ] 
+ },
+ { 
+"hcategory" : "Public Safety",
+"htype": [ 
+   {       "name" : "911 Telephone Outage Emergency", 
+     "protectiveaction": [ 
+    { 
+        "text" : "911 outage in this area. If emergency, call [Info]." ,"note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic."   } 
+         ] 
+     },   {       "name" : "Blackout/Brownout", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. [Blackout/brownout] in this area." ,"note":"null"    }
+         ] 
+     },   {       "name" : "Water Service Disruption", 
+     "protectiveaction": [ 
+    { 
+        "text" : "Check local media. No water service in this area." ,"note":"null"    }
+         ] 
+     }
+]} 
+]

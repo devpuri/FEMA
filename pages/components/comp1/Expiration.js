@@ -9,7 +9,9 @@ import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import Calendar from 'react-calendar'
 import TP, { TimePickerProps } from 'react-time-picker/dist/entry.nostyle';
-export default function Expiration(){
+import moment from "moment";
+
+export default function Expiration({ formData, setFormData }){
     const mystyle = {
         color: "white",
         padding: "10px",
@@ -22,8 +24,20 @@ export default function Expiration(){
         color: '#34517F',
         margin:"1rem"
     }
-    const [value, onChange] = useState(new Date());
-   
+    //const [value, onChange] = useState(new Date());
+    //handle change function of expiration date
+    const onChangeDate = e => {
+        //const newDate = moment(new Date(e)).format('YYYY-MM-DD');
+        const newDate = new Date(e);
+        setFormData({ ...formData, expiration_date : newDate});
+        //setValue(newDate);
+         //value picked from date picker
+      };
+       //handle change function of expiration time
+      const onChangeTime = e => {
+        setFormData({ ...formData, expiration_time : e.target.value });
+        
+      };
 
     return (
         <div>
@@ -39,11 +53,11 @@ export default function Expiration(){
            
                     
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <Calendar style={{borderRadius:"2rem"}} onChange={onChange} value={value} />
+                        <Calendar style={{borderRadius:"2rem"}} onChange={(e)=>onChangeDate(e)} value={formData.expiration_date} />
                     </div>
                     <br></br>
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <input type="time" />
+                        <input type="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)}/>
                     </div>
                     <br></br>
                 </Grid>
