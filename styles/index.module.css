@@ -1,0 +1,32 @@
+
+@media screen and (min-width:1000px){
+    
+    .mainIndexDiv{
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+        padding-top: 3rem;
+    }
+    .learnMoreLabel{
+        text-align: center;
+        margin:7rem 0 0 0;
+        color:#206796;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    .mainIndexDiv{
+        grid-template-rows: 1fr 2fr;
+        margin-top: 2rem;
+        height: 110vh;
+    }
+
+    .imageContainer{
+        display: flex;
+        justify-content: center;
+    }
+    .learnMoreLabel{
+        text-align: center;
+        margin:0 0 0 0;
+        color:#206796;
+    }
+}

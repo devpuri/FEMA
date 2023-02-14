@@ -50,85 +50,141 @@ export default function Hazard() {
 
   return (
     <div>
-      <div className={styles.hazardHeading}>
-        <h7>
-          What is the event/thing that precipitated the warning?
-        </h7>
       
-      <div className="tooltip" style={{ marginLeft: "20px" }}>
-        <Image style={{ width: "21px" }} src={infoIcon}></Image>
-        <div className="tooltipText">
-          NOTE: This is the text to include in the info box. It will likely be a
-          short paragraph of guidance directing the user what to do next or
-          things to consider while making message creation choices
+      <div className={styles.hazardMainContainer}>
+
+        <div className={styles.hazardContainer}>
+          <div className={styles.hazardHeading}>
+            <h7>
+              What is the event/thing that precipitated the warning?
+            </h7>
+          
+          <div className="tooltip" style={{ marginLeft: "20px" }}>
+            <Image style={{ width: "21px" }} src={infoIcon}></Image>
+            <div className="tooltipText">
+              NOTE: This is the text to include in the info box. It will likely be a
+              short paragraph of guidance directing the user what to do next or
+              things to consider while making message creation choices
+            </div>
+          </div>
+          </div>
+
+          <div className={styles.hazardAndType}>
+
+              <div className={styles.hazardType}>
+                <label>
+                  Hazard Type
+                  <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
+                    <Image style={{ width: "21px" }} src={infoIcon}></Image>
+                    <div className="tooltipText">
+                      NOTE: This is the text to include in the info box. It will
+                      likely be a short paragraph of guidance directing the user what
+                      to do next or things to consider while making message creation
+                      choices
+                    </div>
+                  </div>
+                  <br></br>
+                  <Select
+                    placeholder="Select Category"
+                    color="#34517F"
+                    styles={{ color: "#34517F" }}
+                    value={country}
+                    options={data}
+                    onChange={handleCountryChange}
+                    getOptionLabel={(x) => x.region}
+                    getOptionValue={(x) => x.country_code}
+                  />
+                </label>
+              </div>
+
+              <div className={styles.hazard}>
+                <label>
+                  Hazard
+                  <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
+                    <Image style={{ width: "21px" }} src={infoIcon}></Image>
+                    <div className="tooltipText">
+                      NOTE: This is the text to include in the info box. It will
+                      likely be a short paragraph of guidance directing the user what
+                      to do next or things to consider while making message creation
+                      choices
+                    </div>
+                  </div>
+                  <br></br>
+                  <Select
+                    placeholder="Select Type"
+                    value={lang}
+                    options={langList}
+                    onChange={handleLanguageChange}
+                    getOptionLabel={(x) => x.name}
+                    getOptionValue={(x) => x.code}
+                  />
+                </label>
+              </div>
+          </div>
+
+          <div className={styles.hazardTime}>
+            <div className={styles.hazardTimeMainLabel} >
+              <div className={styles.HazardTimeHeading}>
+              The Hazard:
+              </div>
+              <form >
+                <input type="radio" value="male" id="male" name="gender" />
+                <label
+                  style={{
+                    margin: "0px 10px",
+                    padding: "9px 10px",
+                    borderRadius: "5px",
+                    border: "solid .2px",
+                    borderColor: "#34517F",
+                    color: "#34517F",
+                    backgroundColor: "#fff",
+                    fontSize: ".9rem",
+                  }}
+                  for="male"
+                >
+                  Has happened
+                </label>
+
+                <input type="radio" value="female" id="female" name="gender" />
+                <label
+                  style={{
+                    margin: "0px 10px",
+                    padding: "9px 10px",
+                    borderRadius: "5px",
+                    border: "solid .2px",
+                    borderColor: "#34517F",
+                    color: "#34517F",
+                    backgroundColor: "#fff",
+                    fontSize: ".9rem",
+                  }}
+                  for="female"
+                >
+                  Is Happening
+                </label>
+
+                <input type="radio" value="female" id="female" name="gender" />
+                <label
+                  style={{
+                    margin: "0px 10px",
+                    padding: "9px 10px",
+                    borderRadius: "5px",
+                    border: "solid .2px",
+                    borderColor: "#34517F",
+                    color: "#34517F",
+                    backgroundColor: "#fff",
+                    fontSize: ".9rem",
+                  }}
+                  for="female"
+                >
+                  About to happen
+                </label>
+              </form>
+            </div>
+          </div>
         </div>
-      </div>
-      </div>
-      <br></br>
-      <br></br>
-      <Grid className={styles.hazardMainContainer}>
-        <Grid>
-          <br></br>
-          <br></br>
-          <label>
-            Hazard Type
-            <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
-              <Image style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
-                NOTE: This is the text to include in the info box. It will
-                likely be a short paragraph of guidance directing the user what
-                to do next or things to consider while making message creation
-                choices
-              </div>
-            </div>
-            <br></br>
-            <Select
-              placeholder="Select Category"
-              color="#34517F"
-              styles={{ color: "#34517F" }}
-              value={country}
-              options={data}
-              onChange={handleCountryChange}
-              getOptionLabel={(x) => x.region}
-              getOptionValue={(x) => x.country_code}
-            />
-          </label>
-        </Grid>
-        <Grid >
-          <br></br>
-          <br></br>
-          <label>
-            Hazard
-            <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
-              <Image style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
-                NOTE: This is the text to include in the info box. It will
-                likely be a short paragraph of guidance directing the user what
-                to do next or things to consider while making message creation
-                choices
-              </div>
-            </div>
-            <br></br>
-            {/*<select style={mystyle} data-live-search="true">
-            <option selected disabled hidden>Select </option>
-            <option value="Albany" >Earthquake</option>
-            <option value="Boston">Avalanche</option>
-            <option value="New jersey">Flood</option>›
-        </select>*/}
-            <Select
-              placeholder="Select Type"
-              value={lang}
-              options={langList}
-              onChange={handleLanguageChange}
-              getOptionLabel={(x) => x.name}
-              getOptionValue={(x) => x.code}
-            />
-          </label>
-        </Grid>
 
-        <Grid>
+        <div className={styles.hazardPreview}>
           <label text-align="center">Message preview: </label>
-
           <p
             className="masterText"
             type="text"
@@ -152,79 +208,10 @@ export default function Hazard() {
           <Button primary onClick={() => sourcetochild(userValue)}>
             Save
           </Button>
-          {/*<input type="button" value="Spell Check in a Dialog" onclick="$Spelling.SpellCheckInWindow('myTextArea')" />*/}
+        </div>
 
-          {/*<Button primary onClick={() => sourcetochild(userValue)}>Save</Button>*/}
-          {/*<input type="button" value="Spell Check in a Dialog" onclick="$Spelling.SpellCheckInWindow('myTextArea')" />*/}
-        </Grid>
-        <Grid >
-          <label
-            style={{
-              fontSize: "1.1rem",
-              color: "#34517F",
-              textAlign: "center",
-              padding: "1rem 0 0rem 0",
-              display: "flex",
-              margin: "-4rem 10px",
-              flexDirection: "row",
-            }}
-          >
-            The Hazard:
-            <form style={{ margin: "-5px 30px" }}>
-              <input type="radio" value="male" id="male" name="gender" />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                for="male"
-              >
-                Has happened
-              </label>
-
-              <input type="radio" value="female" id="female" name="gender" />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                for="female"
-              >
-                Is Happening
-              </label>
-
-              <input type="radio" value="female" id="female" name="gender" />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                for="female"
-              >
-                About to happen
-              </label>
-            </form>
-          </label>
-        </Grid>
-      </Grid>
+        
+      </div>
     </div>
   );
 }

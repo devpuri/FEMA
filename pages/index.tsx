@@ -5,6 +5,7 @@ import { Grid } from "@mui/material";
 import Image from 'next/image'
 import homeImage from '../public/homeImage.png'
 import DSHSeal from '../public/DHSseal.png'
+import styles from "../styles/index.module.css"
 
 import { MdKeyboardArrowDown } from "react-icons/md";
 
@@ -25,11 +26,10 @@ export default function Home() {
 
   return (
     <div>
-    <Grid container alignItems="center" justifyContent="center" spacing={2}>
-        <br></br>
+    <div className={styles.mainIndexDiv}>
         
 
-        <Grid item xs={7} alignItems="center" justifyContent="center">
+        <div  >
           <h1 style={{ textAlign:"center", fontFamily: 'Playfair Display', fontSize:"2.4em"}}>Message Design Dashboard Prototype</h1>
           <br></br>
           <div style={{
@@ -48,18 +48,18 @@ export default function Home() {
 
             <br></br>
             <br></br>
-          <div style={{textAlign:"center", margin:"7rem 0 0 0", color:"#206796"}}>
+          <div className={styles.learnMoreLabel}>
           <label>
             Click to learn more about the MDD
           </label>
           <br></br>
           <MdKeyboardArrowDown style={{color:"#206796"}}/>
         </div>
-        </Grid>
+        </div>
 
         
 
-        <Grid item xs={3}>
+        <div className={styles.imageContainer}>
           <br></br>
           <Image
             style={{ width: "200px" }}
@@ -67,8 +67,8 @@ export default function Home() {
       src={homeImage}
       alt="Picture of the author"
     />
-        </Grid>
-      </Grid>
+        </div>
+      </div>
       
     {
       msgs.map((message , index)=> (
