@@ -9,18 +9,14 @@ import Button from 'react-bootstrap/Button';
 import Image from 'next/image'
 
 export default function Edit(){
-
-   
-    const messageStyle = {
-        fontSize: '1.5rem',
-        color: '#34517F',
-        margin:"1rem"
-    }
     return (
         <div>
             <Grid container spacing={1}>
             <Grid item xs={6}>
-                    <h7 style={messageStyle}>Edit and Review Message</h7>
+                    <h7 style={{
+        fontSize: '1.5rem',
+        color: '#34517F',
+        margin:"1rem"}}>Edit and Review Message</h7>
                     {/* <div className={styles.tooltip}>
                         <img style={{width:"25px"}} src={iconPhoto}></img>
                         <div className={styles.tooltipText}>

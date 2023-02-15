@@ -49,12 +49,6 @@ const handleHazardChange = (obj) => {
 
   const [value, setValue] = useState(null);
 
-  const mystyle = {
-    color: "#34517F",
-    padding: "10px",
-    width: "300px",
-  };
-
   return (
     <div>
       

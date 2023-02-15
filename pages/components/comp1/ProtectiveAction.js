@@ -24,7 +24,7 @@ export default function ProtectiveAction({ formData, setFormData }){
         <div>
         <div>
             <br></br>
-                        <h7 style={messageStyle}>What protective actions do you want to recommend?</h7>
+            <h7 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>What protective actions do you want to recommend?</h7>
                         
             <Grid container spacing={3}>
 
@@ -57,7 +57,7 @@ export default function ProtectiveAction({ formData, setFormData }){
                 <Grid item xs={4} >
                     <label>Message preview: </label>
                     <p className="masterText" 
-                    inline
+                            inline
                             type="text"
                             rows={7}
                             maxLength='550'
@@ -66,13 +66,11 @@ export default function ProtectiveAction({ formData, setFormData }){
                             fontSize:".9em",
                             height:"218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                            spellCheck="true"
-                        >
-                     
-                     
+                            spellCheck="true">
                         </p>
-                    <button>
-                          Save
+                        
+                        <button>
+                        Save
                         </button>
                 </Grid>
             </Grid>

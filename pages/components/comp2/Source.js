@@ -1,11 +1,12 @@
-import { Divider } from '@mui/material';
-import Grid from '@mui/material/Grid';
-import { Card, Col, Form, Row } from 'react-bootstrap';
-import { useState } from 'react';
-import Button from 'react-bootstrap/Button';
-import * as React from 'react';
-import Image from 'next/image'
-import infoIcon from '../../../public/info_Icon.png'
+import { Divider } from "@mui/material"; //Importing the divider component from material UI library
+import Grid from "@mui/material/Grid"; //Importing Grid component for layout and content alignment
+import { Card, Col, Form, Row } from "react-bootstrap"; //Importing components from react-bootstrap library
+import { useState } from "react"; // Importing useState hook to manage local state
+import Button from "react-bootstrap/Button"; //Importing button component from bootstrap
+import * as React from "react"; //Importing the React library
+import Image from "next/image"; //Importing image component
+import infoIcon from "../../../public/info_Icon.png"; //Importing info icon
+import styles from "../../../styles/components.module.css"; //Importing component styles
 
 
 
@@ -25,35 +26,29 @@ const messageChange = (e) => {
 };
 
 
-    return (
-        <div>
-        <div>
-           <Grid container spacing={4}>
-                <Grid style={{textAlign:"center"}} item xs={8} >
-                <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <br></br>
-          <h7
-            style={{
-              fontSize: "1.5rem",
-              color: "#34517F",
-            }}
-          >
-            Who is the message coming from?
-          </h7>
-          <div className='tooltip' style={{ marginLeft: "20px" }}>
-            <Image style={{ width: "21px" }} src={infoIcon}></Image>
-            <div className='tooltipText'>
-              NOTE: This is the text to include in the info box. It will likely
-              be a short paragraph of guidance directing the user what to do
-              next or things to consider while making message creation choices
+  return (
+    <div>
+      <div>
+        <Grid className={styles.sourceMaingrid}>
+          <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
+            <h7
+              style={{
+                fontSize: "1.5rem",
+                color: "#34517F",
+              }}
+            >
+              Who is the message coming from?
+            </h7>
+            <div className="tooltip" style={{ marginLeft: "20px" }}>
+              <Image style={{ width: "21px" }} src={infoIcon}></Image>
+              <div className="tooltipText">
+                NOTE: This is the text to include in the info box. It will
+                likely be a short paragraph of guidance directing the user what
+                to do next or things to consider while making message creation
+                choices
+              </div>
             </div>
-          </div>
+          </Grid>
           <label style={{fontWeight:"500", fontSize:"1.1rem"}}>
                         <br></br>
                         <br></br>
@@ -91,32 +86,45 @@ const messageChange = (e) => {
                     
                 </Grid>
 
-                <Grid item xs={4} textAlign="center" >
-                <br></br>
-                <br></br>
+          <Grid className={styles.previewContainer}  textAlign="center">
+            <br></br>
+            <br></br>
 
-                <label text-align= "center" style={{fontSize:"20px"}}>Message preview: </label>
-                <br></br>
-                <br></br>
-                
-                <Card style={{backgroundColor:"white", borderColor: "white", width: 400}}>
-                    <textarea
-                        type="text"
-                        rows={7}
-                        maxLength='180'
-                        className="full_height_Width"
-                        placeholder="Start Building a messages with dropdowns"
-                        style={{ width: "inherit", backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                       
-                    >
-                        {/* {`You selected ${value}`} */}
-                    </textarea>
-                </Card>
-              
-                <Button>Save</Button>
-                </Grid>
-            </Grid>
+            <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px" }}>
+              Message preview:{" "}
+            </label>
+            <br></br>
+            <br></br>
+
+            <Card
+              style={{
+                backgroundColor: "white",
+                borderColor: "white",
+                width: 400,
+              }}
+            >
+              <textarea
+                type="text"
+                rows={7}
+                maxLength="180"
+                className="full_height_Width"
+                placeholder="Start Building a messages with dropdowns"
+                style={{
+                  width: "inherit",
+                  backgroundColor: "#E5E5E5",
+                  border: "none",
+                  padding: "1.5rem",
+                  borderRadius: ".5rem",
+                  boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
+                }}
+              >
+                {/* {`You selected ${value}`} */}
+              </textarea>
+            </Card>
+
+            <Button>Save</Button>
+          </Grid>
         </div>
-        </div>
-    );
+      </div>
+  );
 }
