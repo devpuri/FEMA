@@ -24,16 +24,32 @@ export default class Example extends Component {
   constructor(props) {
     super(props);
     this.state = {
-      optionSelected: null
+      optionSelected: null,
+      newOptions:[]
     };
   }
+  // sk-1 getting data from form/flow variables and filtering data according to hazard step values
+  getData(){
+    
+    var data =[]
+    for(let t = 0; t <  this.props.formData.hazard_type_value.protectiveaction.length; t++){
+      const c = this.props.formData.hazard_type_value.protectiveaction[t];
+      if(c.timing == this.props.formData.hazard_radio_value || c.timing =='all'){
+        data.push({value: c.text, label: c.text})
+      }
+      
+    }
+    this.setState({newOptions : data})
 
+  }
+  componentDidMount(){
+    this.getData()
+  }
+  // sk-1 handle change event of the protective actions and setting formdata/flow variables
   handleChange = (selected) => {
-    this.setState({
-      optionSelected: selected
-    });
+    this.props.setFormData({ ...this.props.formData, protective_actions : selected});
   };
-
+  
   render() {
     return (
       <span
@@ -44,7 +60,7 @@ export default class Example extends Component {
         data-content="Please selecet account(s)"
       >
         <ReactSelect
-          options={colourOptions}
+          options={this.state.newOptions}
           isMulti
           closeMenuOnSelect={false}
           hideSelectedOptions={false}
@@ -53,7 +69,7 @@ export default class Example extends Component {
           }}
           onChange={this.handleChange}
           allowSelectAll={true}
-          value={this.state.optionSelected}
+          value={this.props.formData.protective_actions}
         />
       </span>
     );

@@ -8,7 +8,7 @@ import Hazard from './components/comp1/Hazard';
 import Source from './components/comp1/Source';
 import Expiration from './components/comp1/Expiration';
 import Edit from './components/comp1/Edit';
-import ProtectiveAction from './components/comp2/ProtectiveAction';
+import ProtectiveAction from './components/comp1/ProtectiveAction';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Stepper from '@mui/material/Stepper';
@@ -18,16 +18,26 @@ import StepLabel from '@mui/material/StepLabel';
 const steps = ['Message source', 'Hazard Info', 'Protective Action', 'Expiration', 'Edit & Finalize'];
 
 function GetStepContent(step) {
-
+  //Sk-1 flow variables
+  const [formData, setFormData] = useState({
+    message_from:'',
+    hazard : '',
+    hazard_radio_value :'',
+    hazard_type :'',
+    protective_actions :[],
+    expiration_date:'',
+    expiration_time:'',
+    hazard_values:[]
+  });
   switch (step) {
     case 0:
-      return <Source />;
+      return <Source formData={formData} setFormData={setFormData}/>;
     case 1:
-      return <Hazard />; 
+      return <Hazard formData={formData} setFormData={setFormData}/>; 
     case 2:
-      return <ProtectiveAction />;
+      return <ProtectiveAction formData={formData} setFormData={setFormData}/>;
     case 3:
-      return <Expiration />;
+      return <Expiration formData={formData} setFormData={setFormData}/>;
     case 4:
       return <Edit />;
     default:

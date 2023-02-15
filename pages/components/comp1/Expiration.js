@@ -11,16 +11,23 @@ import Calendar from 'react-calendar'
 import TP, { TimePickerProps } from 'react-time-picker/dist/entry.nostyle';
 import styles from "../../../styles/components.module.css"
 
-export default function Expiration(){
+export default function Expiration({ formData, setFormData }){
 
     const messageStyle = {
         fontSize: '1.5rem',
         color: '#34517F',
         margin:"1rem"
     }
-    const [value, onChange] = useState(new Date());
-   
-
+    //sk-1 onchange event Date Change
+    const onChangeDate = e => {
+        const newDate = new Date(e);
+        setFormData({ ...formData, expiration_date : newDate});
+      };
+    //sk-1 onchange event of expiration time
+    const onChangeTime = e => {
+        setFormData({ ...formData, expiration_time : e.target.value });
+        
+    };
     return (
             <Grid className={styles.expirationMain}>
 
@@ -32,11 +39,11 @@ export default function Expiration(){
            
                     
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <Calendar style={{borderRadius:"2rem"}} onChange={onChange} value={value} />
+                        <Calendar style={{borderRadius:"2rem"}} onChange={(e)=>onChangeDate(e)} value={formData.expiration_date} />
                     </div>
                     <br></br>
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <input type="time" />
+                        <input type="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)} />
                     </div>
                     <br></br>
                 </Grid>

@@ -27,7 +27,7 @@ export default class Example extends Component {
       optionSelected: null
     };
   }
-
+/*
   handleChange = (selected) => {
     this.setState({
       optionSelected: selected
@@ -56,6 +56,15 @@ export default class Example extends Component {
           value={this.state.optionSelected}
         />
       </span>
+    );
+  }*/
+  render() {
+    return (
+      
+      <div>
+        {this.props.formData.hazard.protectiveaction[0].text}
+       
+      </div>
     );
   }
 }

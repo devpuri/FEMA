@@ -5,7 +5,7 @@ import Example from "./Example";
 import { EditText, EditTextarea } from "react-edit-text";
 import styles from "../../../styles/components.module.css";
 
-export default function ProtectiveAction() {
+export default function ProtectiveAction({ formData, setFormData }) {
   const messageStyle = {
     fontSize: "1.5rem",
     color: "#34517F",
@@ -23,7 +23,7 @@ export default function ProtectiveAction() {
             </div>
             <br></br>
             <label>
-              <Example />
+              <Example formData={formData} setFormData={setFormData} />
             </label>
 
             <br></br>

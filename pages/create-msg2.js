@@ -20,22 +20,33 @@ const steps = ['Message source', 'Hazard Info', 'Impact Statement', 'Protective 
 
 function GetStepContent(step) {
 
-  switch (step) {
-    case 0:
-      return <Source />;
-    case 1:
-      return <Hazard />;
-    case 2:
-      return <Impact />;
-    case 3:
-      return <ProtectiveAction />
-    case 4:
-      return <Expiration />;
-    case 5:
-      return <Edit />
-    default:
-      throw new Error('Unknown step');
-  }
+ // sk-1 Form Variables to hold the data when moving through steps
+ const [formData, setFormData] = useState({
+  message_from:'',
+  hazard_category : '',
+  hazard_radio_value :'',
+  hazard_type_value :'',
+  protective_actions :[],
+  expiration_date:'',
+  expiration_time:'',
+  hazard_types:[]
+});
+switch (step) {
+  case 0:
+    return <Source formData={formData} setFormData={setFormData}/>;
+  case 1:
+    return <Hazard formData={formData} setFormData={setFormData}/>; 
+  case 2:
+      return <Impact formData={formData} setFormData={setFormData}/>;
+  case 3:
+    return <ProtectiveAction formData={formData} setFormData={setFormData}/>;
+  case 4:
+    return <Expiration formData={formData} setFormData={setFormData}/>;
+  case 5:
+    return <Edit />;
+  default:
+    throw new Error('Unknown step');
+}
 }
 
 

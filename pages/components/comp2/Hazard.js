@@ -5,21 +5,20 @@ import { useState } from 'react';
 import Button from 'react-bootstrap/Button';
 import  {  useEffect } from "react";
 import Select from "react-select";
-import data from './data.json';
+import data from './360charimport.json';
 import { CardText } from 'reactstrap';
 
-export default function Hazard(){
+export default function Hazard({ formData, setFormData }){
     const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
   const [langList, setLangList] = useState([]);
   //const [link, setLink] = useState("");
 
-  // handle change event of the country dropdown
+  //sk -1 handle change event of the country dropdown
   const handleCountryChange = (obj) => {
     setCountry(obj);
-    setLangList(obj.languages);
     setLang(null);
-
+    setFormData({ ...formData, hazard_category: obj,hazard_types: obj['htype'] });
   };
 
   const [buttonText, setButtonText] = useState(" ");
@@ -27,6 +26,13 @@ export default function Hazard(){
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
+    setFormData({ ...formData, hazard_type_value: obj });
+
+  };
+  // sk-1 handle change event of the  hazard radio value
+  const handleHazardChange = (obj) => {
+    var a = obj.currentTarget.id;
+    setFormData({ ...formData, hazard_radio_value : obj.currentTarget.value });
   };
 
   // generate the link when both dropdowns are selected
@@ -82,10 +88,10 @@ export default function Hazard(){
           placeholder="Select Category"
           color="#34517F"
           styles={{color: '#34517F'}}
-          value={country}
+          value={formData.hazard_category}
           options={data}
           onChange={handleCountryChange}
-          getOptionLabel={x => x.region}
+          getOptionLabel={x => x.hcategory}
           getOptionValue={x => x.country_code}
         />
     </label>
@@ -107,8 +113,8 @@ export default function Hazard(){
         </select>*/}
         <Select
           placeholder="Select Type"
-          value={lang}
-          options={langList}
+          value={formData.hazard_type_value}
+          options={formData.hazard_types}
           onChange={handleLanguageChange}
           getOptionLabel={x => x.name}
           getOptionValue={x => x.code}
@@ -153,13 +159,13 @@ export default function Hazard(){
             }} >
             The Hazard:
                 <form style={{margin:"-5px 30px"}}>
-                        <input type="radio" value="male" id="male" name="gender" />
+                        <input type="radio" value="after" id="after" name="gender" checked ={formData.hazard_radio_value === 'after'} onChange={handleHazardChange}  />
                         <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="male">Has happened</label>
            
-                        <input type="radio" value="female" id="female" name="gender" />
+                        <input type="radio" value="isHappening" id="isHappening" name="gender" checked ={formData.hazard_radio_value === 'isHappening'} onChange={handleHazardChange} />
                         <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="female">Is Happening</label>
            
-                        <input type="radio" value="female" id="female" name="gender" />
+                        <input type="radio" value="before" id="before" name="gender" checked ={formData.hazard_radio_value === 'before'} onChange={handleHazardChange}  />
                         <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="female">About to happen</label>
                      </form>
             </label>

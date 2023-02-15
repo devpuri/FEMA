@@ -8,9 +8,14 @@ import Image from "next/image";
 import infoIcon from "../../../public/info_Icon.png";
 import styles from "../../../styles/components.module.css"
 
-export default function Source() {
+export default function Source({ formData, setFormData }) {
   const data = "This is data from Child Component to the Parent Component.";
 
+
+  //sk-1 onchange event of source
+  const messageChange = (e) => {
+    setFormData({ ...formData, message_from: e.currentTarget.value });
+  };
 
   return (
     <div>
@@ -37,7 +42,7 @@ export default function Source() {
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
               <br></br>
               <br></br>
-              <select className={styles.sourceSelect} data-live-search="true">
+              <select className={styles.sourceSelect} data-live-search="true" onChange={messageChange} value={formData.message_from}>
                 <option selected disabled hidden>
                   Select{" "}
                 </option>
