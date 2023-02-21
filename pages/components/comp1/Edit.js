@@ -27,7 +27,7 @@ export default function Edit(){
                     <br></br>
                     <div style={{backgroundColor:"white", borderColor: "white", width: 600, borderLeftColor:"#34517F", borderLeftWidth: ".4rem"}}>
                     <p className="masterText" 
-                    inline
+                    
                             type="text"
                             rows={7}
                             maxLength='550'

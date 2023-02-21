@@ -61,7 +61,7 @@ const handleHazardChange = (obj) => {
             </h7>
           
           <div className="tooltip" style={{ marginLeft: "20px" }}>
-            <Image style={{ width: "21px" }} src={infoIcon}></Image>
+            <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
             <div className="tooltipText">
               NOTE: This is the text to include in the info box. It will likely be a
               short paragraph of guidance directing the user what to do next or
@@ -76,7 +76,7 @@ const handleHazardChange = (obj) => {
                 <label>
                   Hazard Type
                   <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
-                    <Image style={{ width: "21px" }} src={infoIcon}></Image>
+                    <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                     <div className="tooltipText">
                       NOTE: This is the text to include in the info box. It will
                       likely be a short paragraph of guidance directing the user what
@@ -102,7 +102,7 @@ const handleHazardChange = (obj) => {
                 <label>
                   Hazard
                   <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
-                    <Image style={{ width: "21px" }} src={infoIcon}></Image>
+                    <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                     <div className="tooltipText">
                       NOTE: This is the text to include in the info box. It will
                       likely be a short paragraph of guidance directing the user what
@@ -141,7 +141,7 @@ const handleHazardChange = (obj) => {
                     backgroundColor: "#fff",
                     fontSize: ".9rem",
                   }}
-                  for="isHappend"
+                  htmlFor="isHappend"
                 >
                   Has happened
                 </label>
@@ -158,7 +158,7 @@ const handleHazardChange = (obj) => {
                     backgroundColor: "#fff",
                     fontSize: ".9rem",
                   }}
-                  for="isHappening"
+                  htmlFor="isHappening"
                 >
                   Is Happening
                 </label>
@@ -175,7 +175,7 @@ const handleHazardChange = (obj) => {
                     backgroundColor: "#fff",
                     fontSize: ".9rem",
                   }}
-                  for="aboutToHappen"
+                  htmlFor="aboutToHappen"
                 >
                   About to happen
                 </label>
@@ -201,14 +201,10 @@ const handleHazardChange = (obj) => {
               borderRadius: ".5rem",
               boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
             }}
-            spellCheck="true"
           >
             Sacramento County
           </p>
           <p align="right"> {`17 of 360 Characters Used `} </p>
-          <Button primary onClick={() => sourcetochild(userValue)}>
-            Save
-          </Button>
         </div>
 
         

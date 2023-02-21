@@ -57,7 +57,7 @@ export default function ProtectiveAction({ formData, setFormData }){
                 <Grid item xs={4} >
                     <label>Message preview: </label>
                     <p className="masterText" 
-                            inline
+                            
                             type="text"
                             rows={7}
                             maxLength='550'

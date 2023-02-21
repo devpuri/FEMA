@@ -133,7 +133,6 @@ export default function Hazard({ formData, setFormData }){
                             style={{ width: "inherit", 
                             height:"218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                            spellCheck="true"
                         >
                        Sacramento County 
                         </p>
@@ -160,13 +159,13 @@ export default function Hazard({ formData, setFormData }){
             The Hazard:
                 <form style={{margin:"-5px 30px"}}>
                         <input type="radio" value="after" id="after" name="gender" checked ={formData.hazard_radio_value === 'after'} onChange={handleHazardChange}  />
-                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="male">Has happened</label>
+                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} htmlFor="male">Has happened</label>
            
                         <input type="radio" value="isHappening" id="isHappening" name="gender" checked ={formData.hazard_radio_value === 'isHappening'} onChange={handleHazardChange} />
-                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="female">Is Happening</label>
+                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} htmlFor="female">Is Happening</label>
            
                         <input type="radio" value="before" id="before" name="gender" checked ={formData.hazard_radio_value === 'before'} onChange={handleHazardChange}  />
-                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} for="female">About to happen</label>
+                        <label style={{ margin:"0px 10px",padding: "9px 10px",borderRadius: "5px",border: "solid .2px",borderColor: "#34517F",color: "#34517F",backgroundColor: "#fff",fontSize: ".9rem"}} htmlFor="female">About to happen</label>
                      </form>
             </label>
             </Grid>

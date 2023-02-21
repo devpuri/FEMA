@@ -61,7 +61,7 @@ export default function Home() {
 
         <div className={styles.imageContainer}>
           <br></br>
-          <Image
+          <Image alt= "Logo"
             style={{ width: "200px" }}
       // width="200px"
       src={homeImage}

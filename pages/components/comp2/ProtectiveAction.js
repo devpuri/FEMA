@@ -47,7 +47,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             <label>Message preview: </label>
             <p
               className="masterText"
-              inline
+              
               type="text"
               rows={7}
               maxLength="550"

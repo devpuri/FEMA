@@ -40,7 +40,7 @@ const messageChange = (e) => {
               Who is the message coming from?
             </h7>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
-              <Image style={{ width: "21px" }} src={infoIcon}></Image>
+              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">
                 NOTE: This is the text to include in the info box. It will
                 likely be a short paragraph of guidance directing the user what
@@ -53,7 +53,7 @@ const messageChange = (e) => {
                         <br></br>
                         <br></br>
                         <select style={mystyle} data-live-search="true" onChange={messageChange} value={formData.message_from}>
-                            <option selected disabled hidden>Select </option>
+                            <option selected value = "Select an option">Select an option</option>
                             <option value="Albany" >Albany</option>
                             <option value="Belmont">Belmont</option>
                             <option value="Binghamton">Binghamton</option>
