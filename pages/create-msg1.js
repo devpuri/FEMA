@@ -95,7 +95,7 @@ function CreateMsg2({props}) {
             
                 <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#005287", fontWeight:"300"}}>
                   <h1 style={{fontSize: "1.3rem", fontWeight: 300, margin: 0}}>
-                    WEA 90 Char
+                    90-Chararacher WEA
                   </h1>
                 </div>
               </div>

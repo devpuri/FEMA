@@ -36,7 +36,7 @@ const Navbar = () => {
           alt="Picture of the author"
         />
       </a>
-      <h6 className="navText">Message Design Dashboard</h6>
+      <h6 className="navText">Message Design Dashboard Prototype</h6>
       {signedUser && (
         <div className="navLinks">
           <Link style={{marginRight:"1rem"}} href='dashboard'>

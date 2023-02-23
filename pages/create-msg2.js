@@ -93,9 +93,9 @@ function CreateMsg2({props}) {
           <div className='group-28' style={{ 
             display: "flex", flexDirection: "row", justifyContent: "space-evenly"}}>
             
-                <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#34517F", fontWeight:"300"}}>
+                <div className='Lchar' style={{display: "flex", alignItems: "center", padding: "7px 50px 7px 50px", borderRadius: "5px", color:"white", backgroundColor:"#005287", fontWeight:"300"}}>
                   <h1 style={{fontSize: "1.3rem", fontWeight: 300, margin: 0}}>
-                    WEA 360 Char
+                    360-Character WEA
                   </h1>
                 </div>
               </div>
