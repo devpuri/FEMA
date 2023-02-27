@@ -1,10 +1,14 @@
 import Link from "next/link";
 import React from "react";
-import "../../configureAmplify";
+// import "../../configureAmplify";
+import { Amplify } from "aws-amplify";
+import awsExports from "../../src/aws-exports";
+import '@aws-amplify/ui-react/styles.css';
 import { useState, useEffect } from "react";
 import { Auth, Hub } from "aws-amplify";
 import Image from 'next/image'
 import DSHSeal from '../../public/DHSseal.png'
+Amplify.configure(awsExports);
 
 const Navbar = () => {
     const [signedUser, setSignedUser] = useState(false);

@@ -1,6 +1,6 @@
 import '../styles/globals.css'
 import type { AppProps } from 'next/app'
-import '../configureAmplify'
+// import '../configureAmplify'
 import Navbar from "./components/navbar";
 
 
