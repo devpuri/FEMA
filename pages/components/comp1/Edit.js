@@ -7,6 +7,7 @@ import { EditText, EditTextarea } from 'react-edit-text';
 import iPhone from '../../../public/Iphone.png'
 import Button from 'react-bootstrap/Button';
 import Image from 'next/image'
+import infoIcon from "../../../public/info_Icon.png";
 
 export default function Edit(){
     return (
@@ -17,12 +18,12 @@ export default function Edit(){
         fontSize: '1.5rem',
         color: '#34517F',
         margin:"1rem"}}>Edit and Review Message</h7>
-                    {/* <div className={styles.tooltip}>
-                        <img style={{width:"25px"}} src={iconPhoto}></img>
-                        <div className={styles.tooltipText}>
-                            show some text
-                        </div>
-                    </div> */}
+                      <div className="tooltip" style={{ marginLeft: "20px" }}>
+              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+              <div className="tooltipText">
+              Check the message to confirm that you have a complete message.
+              </div>
+            </div>
                     <br></br>
                     <br></br>
                     <div style={{backgroundColor:"white", borderColor: "white", width: 600, borderLeftColor:"#34517F", borderLeftWidth: ".4rem"}}>

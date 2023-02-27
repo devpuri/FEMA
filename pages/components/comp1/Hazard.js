@@ -57,31 +57,28 @@ const handleHazardChange = (obj) => {
         <div className={styles.hazardContainer}>
           <div className={styles.hazardHeading}>
             <h7>
-              What is the event/thing that precipitated the warning?
+            What is the threat, hazard, or event that is leading to this alert/warning being issued?
             </h7>
           
-          <div className="tooltip" style={{ marginLeft: "20px" }}>
+          {/* <div className="tooltip" style={{ marginLeft: "20px" }}>
             <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
             <div className="tooltipText">
               NOTE: This is the text to include in the info box. It will likely be a
               short paragraph of guidance directing the user what to do next or
               things to consider while making message creation choices
             </div>
-          </div>
+          </div> */}
           </div>
 
           <div className={styles.hazardAndType}>
 
               <div className={styles.hazardType}>
                 <label>
-                  Hazard Type
+                  Hazard Category
                   <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                     <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                     <div className="tooltipText">
-                      NOTE: This is the text to include in the info box. It will
-                      likely be a short paragraph of guidance directing the user what
-                      to do next or things to consider while making message creation
-                      choices
+                      NOTE: Select a Hazard Category to filter the Hazards list
                     </div>
                   </div>
                   <br></br>
@@ -104,15 +101,12 @@ const handleHazardChange = (obj) => {
                   <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                     <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                     <div className="tooltipText">
-                      NOTE: This is the text to include in the info box. It will
-                      likely be a short paragraph of guidance directing the user what
-                      to do next or things to consider while making message creation
-                      choices
+                      NOTE: Select the Hazard that represents the event that is leading to this alert/warning being issued
                     </div>
                   </div>
                   <br></br>
                   <Select
-                    placeholder="Select Type"
+                    placeholder="Select Hazard"
                     value={formData.hazard}
                     options={formData.hazard_values}
                     onChange={handleLanguageChange}
@@ -128,6 +122,12 @@ const handleHazardChange = (obj) => {
               <div className={styles.HazardTimeHeading}>
               The Hazard:
               </div>
+              <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
+                    <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+                    <div className="tooltipText">
+                      NOTE: Select the Hazard timing
+                    </div>
+                  </div>
               <form >
                 <input type="radio" value="isHappend" id="isHappend" name="gender" checked ={formData.hazard_radio_value === 'isHappend'} onChange={handleHazardChange} />
                 <label
@@ -143,7 +143,7 @@ const handleHazardChange = (obj) => {
                   }}
                   htmlFor="isHappend"
                 >
-                  Has happened
+                   Has happened
                 </label>
 
                 <input type="radio" value="isHappening" id="isHappening" name="gender" checked ={formData.hazard_radio_value === 'isHappening'} onChange={handleHazardChange} />

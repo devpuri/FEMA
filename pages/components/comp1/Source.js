@@ -28,15 +28,13 @@ export default function Source({ formData, setFormData }) {
                 color: "#34517F",
               }}
             >
-              Who is the message coming from?
+              What is the name of the organization issuing the alert/warning?
             </h7>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">
-                NOTE: This is the text to include in the info box. It will
-                likely be a short paragraph of guidance directing the user what
-                to do next or things to consider while making message creation
-                choices
+              Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
+
               </div>
             </div>
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>

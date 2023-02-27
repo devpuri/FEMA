@@ -3,6 +3,8 @@ import Grid from '@mui/material/Grid';
 import { useState } from 'react';
 import Example from './Example';
 import { EditText, EditTextarea } from 'react-edit-text';
+import Image from 'next/image' //Importing image component
+import infoIcon from '../../../public/info_Icon.png' //Importing info icon
 
 export default function ProtectiveAction({ formData, setFormData }){
     const mystyle = {
@@ -24,8 +26,13 @@ export default function ProtectiveAction({ formData, setFormData }){
         <div>
         <div>
             <br></br>
-            <h7 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>What protective actions do you want to recommend?</h7>
-                        
+            <h7 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>Which protective action do you want to recommend?</h7>
+            <div className="tooltip" style={{ marginLeft: "20px" }}>
+              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+              <div className="tooltipText">
+              Select the most important action people at greatest risk should take to protect themselves
+              </div>
+            </div>
             <Grid container spacing={3}>
 
                 <Grid item xs={8} >
