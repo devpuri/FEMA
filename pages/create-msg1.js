@@ -12,11 +12,15 @@ import ProtectiveAction from './components/comp1/ProtectiveAction';
 import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import Stepper from '@mui/material/Stepper';
-import Step from '@mui/material/Step';
+import Step from '@mui/material/Step'; 
 import StepLabel from '@mui/material/StepLabel';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
+
 
 const steps = ['Message source', 'Hazard Info', 'Protective Action', 'Expiration', 'Edit & Finalize'];
 
+var dupdata= [];
 function GetStepContent(step) {
   //Sk-1 flow variables
   const [formData, setFormData] = useState({
@@ -27,8 +31,11 @@ function GetStepContent(step) {
     protective_actions :[],
     expiration_date:'',
     expiration_time:'',
-    hazard_values:[]
+    hazard_values:[],
+    preview_message:'',
+    final_text_edit :''
   });
+  dupdata = formData;
   switch (step) {
     case 0:
       return <Source formData={formData} setFormData={setFormData}/>;
@@ -39,7 +46,7 @@ function GetStepContent(step) {
     case 3:
       return <Expiration formData={formData} setFormData={setFormData}/>;
     case 4:
-      return <Edit />;
+      return <Edit formData={formData} setFormData={setFormData}/>;
     default:
       throw new Error('Unknown step');
   }
@@ -51,7 +58,14 @@ function CreateMsg2({props}) {
   const [activeStep, setActiveStep] = useState(0);
 
   const handleNext = () => {
-    setActiveStep(activeStep + 1);
+    if((activeStep == 0 && dupdata.message_from == '') || (activeStep == 1 && (dupdata.hazard == '' || dupdata.hazard_type == '' || dupdata.hazard_radio_value == ''))){
+      toast.error('Please Fill all fields', {
+        position: toast.POSITION.TOP_RIGHT
+    });
+    }else{
+      setActiveStep(activeStep + 1);
+    }
+    
   };
 
   const handleBack = () => {
@@ -125,6 +139,7 @@ function CreateMsg2({props}) {
               </div>
             )}
           </div>
+          <ToastContainer />
           <Stepper className="stepNav" activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
           {steps.map((label) => (
             <Step key={label}>

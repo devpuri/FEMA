@@ -4,6 +4,26 @@ import { colourOptions } from "./color.js";
 import { default as ReactSelect } from "react-select";
 import { components } from "react-select";
 //import "./styles.css";
+import EasyEdit, { Types } from 'react-easy-edit';
+import { useEffect, useState } from "react";
+//import parse from 'html-react-parser';
+
+//import "./style.css';
+
+const save = (value) => {
+  alert(value);
+};
+const cancel = () => {
+  alert('Cancelled');
+};
+
+const generateOptionsList = () => {
+  return [
+    { label: 'First option', value: 'one' },
+    { label: 'Second option', value: 'two' },
+    { label: 'Third option', value: 'three' },
+  ];
+};
 
 const Option = (props) => {
   return (
@@ -39,6 +59,9 @@ export default class Example extends Component {
       }
       
     }
+    if(data.length == 0 ){
+      data.push({value: "No Template Option Available", label: "No Template Option Available"})
+    }
     this.setState({newOptions : data})
 
   }
@@ -49,17 +72,8 @@ export default class Example extends Component {
   handleChange = (selected) => {
     this.props.setFormData({ ...this.props.formData, protective_actions : selected});
   };
-  
-  render() {
-    return (
-      <span
-        style={{width:"35rem"}}
-        class="d-inline-block"
-        data-toggle="popover"
-        data-trigger="focus"
-        data-content="Please selecet account(s)"
-      >
-        <ReactSelect
+  /*
+  <ReactSelect
           options={this.state.newOptions}
           isMulti
           closeMenuOnSelect={false}
@@ -71,8 +85,21 @@ export default class Example extends Component {
           allowSelectAll={true}
           value={this.props.formData.protective_actions}
         />
-      </span>
+        */
+  render() {
+    
+    return (
+
+    <div>
+          {this.state.newOptions.map((number) =>
+          
+            <div>{number.value} </div>
+      )}
+          </div>
+
+     
     );
+
+    
   }
 }
-

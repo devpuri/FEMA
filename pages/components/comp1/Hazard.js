@@ -183,7 +183,6 @@ const handleHazardChange = (obj) => {
             </div>
           </div>
         </div>
-
         <div className={styles.hazardPreview}>
           <label text-align="center">Message preview: </label>
           <p
@@ -202,12 +201,11 @@ const handleHazardChange = (obj) => {
               boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
             }}
           >
-            Sacramento County
+           {formData.preview_message}
           </p>
-          <p align="right"> {`17 of 360 Characters Used `} </p>
-        </div>
 
-        
+          <p align="right">{formData.preview_message.length} {` of 360 Characters Used `} </p>
+        </div>
       </div>
     </div>
   );

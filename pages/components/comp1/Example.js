@@ -3,7 +3,6 @@ import ReactDOM from "react-dom";
 import { colourOptions } from "./color.js";
 import { default as ReactSelect } from "react-select";
 import { components } from "react-select";
-//import "./styles.css";
 
 const Option = (props) => {
   return (
@@ -27,6 +26,7 @@ export default class Example extends Component {
       optionSelected: null
     };
   }
+  
 /*
   handleChange = (selected) => {
     this.setState({
@@ -59,11 +59,18 @@ export default class Example extends Component {
     );
   }*/
   render() {
+   
+    let text ='';
+      if(this.props.formData.hazard.protectiveaction[0].text == ''){
+        text = 'No Template Available';
+      }else{
+        text = this.props.formData.hazard.protectiveaction[0].text;
+      }
+      // {this.props.formData.hazard.protectiveaction[0].text}
     return (
       
       <div>
-        {this.props.formData.hazard.protectiveaction[0].text}
-       
+        {text}
       </div>
     );
   }

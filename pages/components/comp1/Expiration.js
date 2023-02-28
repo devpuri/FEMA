@@ -27,10 +27,19 @@ export default function Expiration({ formData, setFormData }){
       };
     //sk-1 onchange event of expiration time
     const onChangeTime = e => {
+        
         setFormData({ ...formData, expiration_time : e.target.value });
         
     };
+    function charCount(){
+
+        var text = formData.preview_message +' '+ formData.hazard.protectiveaction[0].text +' ' +(formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US'))+'-' + (formData.expiration_time != '' && formData.expiration_time);
+        var charLength = text.length;
+      return charLength;
+
+    }
     return (
+
             <Grid className={styles.expirationMain}>
 
                 <Grid >
@@ -56,25 +65,25 @@ export default function Expiration({ formData, setFormData }){
                     </div>
                     <br></br>
                 </Grid>
-
                 <div >
                     <label>Message preview: </label>
-                    <p className="masterText" 
-                    type="text"
-                    rows={7}
-                    maxLength='550'
-                    placeholder="Start Building a messages with dropdowns"
-                    style={{ width: "352px", 
-                    fontSize:".9em",
-                    height:"218px",
-                    backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                    spellCheck="true">       
-                       Sacramento County. DAM FAILURE in south end of Folsom Lake. Potential for life threatening flooding to occur and catastrophic amounts of fast moving water. LEAVE area near south west of Lake or MOVE to higher ground NOW. AVOID area until further notice. CHECK www.saccounty.gov for updates.
-                    </p>
-                    <p align="right"> {`290 of 360 Characters Used `} </p>
-                  
-                    <Button>Save</Button>
 
+                    <p className="masterText" 
+
+                            type="text"
+                            rows={7}
+                            maxLength='550'
+                            placeholder="Start Building a messages with dropdowns"
+                            style={{ width: "352px", 
+                            fontSize:".9em",
+                            height:"218px",
+                            backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
+                        >
+                             {formData.preview_message} {formData.hazard.protectiveaction[0].text} {formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US')}-{formData.expiration_time != '' && formData.expiration_time}
+                        </p>
+                       
+                    
+                        <p align="right"> {charCount()}{` of 90 Characters Used `} </p>
                 </div>
             </Grid>
     );

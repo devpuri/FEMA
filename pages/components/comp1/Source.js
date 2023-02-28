@@ -14,7 +14,9 @@ export default function Source({ formData, setFormData }) {
 
   //sk-1 onchange event of source
   const messageChange = (e) => {
-    setFormData({ ...formData, message_from: e.currentTarget.value });
+    setFormData({ ...formData, message_from: e.currentTarget.value,preview_message :e.currentTarget.value  });
+   // setFormData({ ...formData, preview_message:formData.message_from});
+
   };
 
   return (
@@ -92,6 +94,7 @@ export default function Source({ formData, setFormData }) {
                 maxLength="180"
                 className="full_height_Width"
                 placeholder="Start Building a messages with dropdowns"
+                value ={formData.preview_message}
                 style={{
                   width: "inherit",
                   backgroundColor: "#E5E5E5",
@@ -101,14 +104,13 @@ export default function Source({ formData, setFormData }) {
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
-                {/* {`You selected ${value}`} */}
               </textarea>
             </Card>
-
-            <Button>Save</Button>
+            <p align="right"> {formData.preview_message.length}{` of 90 Characters Used `} </p>
           </Grid>
         </Grid>
       </div>
+     
     </div>
   );
 }

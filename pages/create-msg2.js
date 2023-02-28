@@ -15,8 +15,11 @@ import Button from '@mui/material/Button';
 import Stepper from '@mui/material/Stepper';
 import Step from '@mui/material/Step';
 import StepLabel from '@mui/material/StepLabel';
+import { ToastContainer, toast } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 
 const steps = ['Message source', 'Hazard Info', 'Impact Statement', 'Protective Action', 'Expiration', 'Edit & Finalize'];
+var dupdata= [];
 
 function GetStepContent(step) {
 
@@ -31,6 +34,7 @@ function GetStepContent(step) {
   expiration_time:'',
   hazard_types:[]
 });
+dupdata = formData;
 switch (step) {
   case 0:
     return <Source formData={formData} setFormData={setFormData}/>;
@@ -55,7 +59,14 @@ function CreateMsg2({props}) {
   const [activeStep, setActiveStep] = useState(0);
 
   const handleNext = () => {
-    setActiveStep(activeStep + 1);
+    if((activeStep == 0 && dupdata.message_from == '') || (activeStep == 1 && (dupdata.hazard_category == '' || dupdata.hazard_radio_value == '' || dupdata.hazard_type_value == ''))){
+      toast.error('Please Fill all fields', {
+        position: toast.POSITION.TOP_RIGHT
+    });
+    }else{
+      setActiveStep(activeStep + 1);
+    }
+    
   };
 
   const handleBack = () => {
@@ -125,6 +136,7 @@ function CreateMsg2({props}) {
               </div>
             )}
           </div>
+          <ToastContainer />
           <Stepper className="stepNav" activeStep={activeStep} sx={{ pt: 3, pb: 5 }}>
           {steps.map((label) => (
             <Step key={label}>

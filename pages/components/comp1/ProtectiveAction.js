@@ -39,17 +39,6 @@ export default function ProtectiveAction({ formData, setFormData }){
                 <br></br>
                     <label>
                        <Example formData={formData} setFormData={setFormData}/>
-                        {/*
-                        Choose:
-                        <select style={mystyle} value={value} onChange={handleChange} data-live-search="true" >
-                            <option selected disabled hidden>Select </option>
-                            <option value="Earthquake: As foreshock in this location shelter in place could include curfew?" >Earthquake: As foreshock in this location shelter in place could include curfew? </option>
-                            <option value="Earthquake: As foreshock in this location evacuate leave building now">Earthquake: As foreshock in this location evacuate leave building now</option>
-                            <option value="Earthquake: As foreshock in this location avoid do not enter building">Earthquake: As foreshock in this location avoid do not enter building</option>
-                            <option value="Earthquake: As foreshock in this location rearrange household items">Earthquake: As foreshock in this location rearrange household items</option>
-                            <option value=" Earthquake: Post initiation early warning in this location shelter in place could include curfew?now"> Earthquake: Post initiation early warning in this location shelter in place could include curfew?now</option>
-                        </select>
-    */}
                     </label>
 
                     <br></br>
@@ -73,13 +62,13 @@ export default function ProtectiveAction({ formData, setFormData }){
                             fontSize:".9em",
                             height:"218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                            spellCheck="true">
+
+                        >
+                          {formData.preview_message} {formData.hazard.protectiveaction[0].text}
                         </p>
-                        
-                        <button>
-                        Save
-                        </button>
+                        <p align="right">{formData.preview_message.length + formData.hazard.protectiveaction[0].text.length +1} {` of 90 Characters Used `} </p>
                 </Grid>
+               
             </Grid>
         </div>
         </div>
