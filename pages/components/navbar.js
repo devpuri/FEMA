@@ -16,6 +16,13 @@ const Navbar = () => {
         authListener();
       }, []);
 
+      const  signOut =  async () =>{
+        try {
+         await Auth.signOut();
+        } catch (error) {
+            console.log('error signing out: ', error);
+        }
+    }
     async function authListener() {
         Hub.listen("auth", (data) => {
             switch (data.payload.event) {
@@ -49,8 +56,8 @@ const Navbar = () => {
           <Link style={{marginRight:"1rem"}} href='/profile'>
             Profile
           </Link>
-          <Link href='/my-posts'>
-            My Msgs
+          <Link href='/' onClick={signOut}>
+            Sign Out
           </Link>
         </div>
       )}

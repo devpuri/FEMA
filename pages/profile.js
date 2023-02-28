@@ -1,6 +1,7 @@
 import { withAuthenticator, AmplifySignOut } from "@aws-amplify/ui-react";
 import { Auth } from "aws-amplify";
 import { useState, useEffect } from "react";
+import { Button } from "react-bootstrap";
 
 function Profile() {
     const [user, setUser] = useState(null);
@@ -12,6 +13,8 @@ function Profile() {
       const user = await Auth.currentAuthenticatedUser();
       setUser(user);
     }
+     
+  
     if (!user) return null;
     return (
         <div>
@@ -27,7 +30,7 @@ function Profile() {
           <p className='text-sm text-gray-500 mb-6'>
             Email: {user.attributes.email}
           </p>
-          <AmplifySignOut />
+          
         </div>
       );
   }
