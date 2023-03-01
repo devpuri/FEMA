@@ -8,6 +8,7 @@ import Image from 'next/image'
 import homeImage from '../public/homeImage.png'
 import DSHSeal from '../public/DHSseal.png'
 import styles from "../styles/index.module.css"
+import { withAuthenticator, AmplifySignOut } from "@aws-amplify/ui-react";
 
 import { MdKeyboardArrowDown } from "react-icons/md";
 function Dashboard(){
@@ -130,5 +131,5 @@ function Dashboard(){
     );
   };
   
-  export default Dashboard;
+  export default  withAuthenticator(Dashboard);
   

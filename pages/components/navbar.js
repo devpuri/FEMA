@@ -51,7 +51,7 @@ const Navbar = () => {
       <h6 className="navText">Message Design Dashboard Prototype</h6>
       {signedUser && (
         <div className="navLinks">
-          <Link style={{marginRight:"1rem"}} href='dashboard'>
+          <Link style={{marginRight:"1rem"}} href='/dashboard'>
             Dashboard
           </Link>
           <Link style={{marginRight:"1rem"}} href='/profile'>

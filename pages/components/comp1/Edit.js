@@ -6,7 +6,6 @@ import iPhone from '../../../public/Iphone.png'
 import Button from 'react-bootstrap/Button';
 import Image from 'next/image'
 import infoIcon from "../../../public/info_Icon.png";
-import { TextBoxComponent } from '@syncfusion/ej2-react-inputs';
 
 import { EditText, EditTextarea } from 'react-edit-text';
 import { withAuthenticator } from "@aws-amplify/ui-react";
