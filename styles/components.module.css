@@ -1,13 +1,12 @@
 .sourceMaingrid{
+  margin-top: 3rem;
     display: flex;
-    gap: 30%;
+    gap: 15%;
     
   }
-.messagePrev{
-    margin-bottom: 2rem;
-}
+
 .headingContainer{
-    margin-top: 10rem;
+    margin-top: 5rem;
     margin-left: 2rem;
 }
 .previewContainer{
@@ -31,6 +30,7 @@
   .hazardHeading{
       font-size: 1.4rem;
       color: #34517F;
+      text-align: center;
   }
   .hazardMainContainer{
     display: grid;
@@ -41,7 +41,7 @@
 
   .hazardContainer{
     display: grid;
-    grid-template-rows: 5rem 17rem 3rem;
+    grid-template-rows: 6rem 17rem 3rem;
   }
 
   .hazardAndType{
@@ -64,7 +64,12 @@
     flex-direction: row;
   }
   .HazardTimeHeading{
-    margin-right: 2rem;
+    padding-right: 2rem;
+  }
+  .hazardPreview{
+    display: grid;
+    grid-template-rows: 60px auto auto;
+    justify-items: center;
   }
 }
 

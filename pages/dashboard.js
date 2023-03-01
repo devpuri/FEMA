@@ -46,14 +46,14 @@ function Dashboard(){
             <Grid container spacing={7} alignItems="center" justifyContent="center" >
               <Grid item xs={4}>
                <a href="/create-msg1">
-                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem",}}>
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "287px"}}>
                     <p style={{textAlign:"center", color:"#fff"}}>Create New 90-Character WEA</p>
                   </div>
               </a> 
               </Grid>
               <Grid item xs={4}>
                 <a href="/create-msg2">
-                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem",}}>
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "287px"}}>
                     <p href="/Firstpage" style={{textAlign:"center", color:"#fff"}}>Create New 360-Character WEA</p>
                   </div>
                 </a>

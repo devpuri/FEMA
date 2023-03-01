@@ -65,20 +65,25 @@ export default function Expiration({ formData, setFormData }){
                     </div>
                     <br></br>
                 </Grid>
-                <div >
-                    <label>Message preview: </label>
 
-                    <p className="masterText" 
 
-                            type="text"
-                            rows={7}
-                            maxLength='550'
-                            placeholder="Start Building a messages with dropdowns"
-                            style={{ width: "352px", 
-                            fontSize:".9em",
-                            height:"218px",
-                            backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-                        >
+                <div className='msgPrev' style={{display: "grid",alignContent:"start" , justifyItems: "center", marginTop:"3rem"}} textAlign="center">
+                    <label text-align="center" style={{ fontSize: "20px", marginBottom:"2rem"}}>
+                    Message preview: 
+                    </label>
+                    <p 
+                    type="text"
+                    rows={7}
+                    maxLength='180'
+                    className="masterText" 
+                    placeholder="Start Building a messages with dropdowns"
+                    style={{ 
+                    width: "485px",
+                    height: "218px",
+                    fontSize:".9em",
+                    height:"218px",
+                    backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
+                    spellCheck="true">       
                              {formData.preview_message} {formData.hazard.protectiveaction[0].text} {formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US')}-{formData.expiration_time != '' && formData.expiration_time}
                         </p>
                        

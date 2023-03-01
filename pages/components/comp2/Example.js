@@ -4,7 +4,6 @@ import { colourOptions } from "./color.js";
 import { default as ReactSelect } from "react-select";
 import { components } from "react-select";
 //import "./styles.css";
-import EasyEdit, { Types } from 'react-easy-edit';
 import { useEffect, useState } from "react";
 //import parse from 'html-react-parser';
 

@@ -1,37 +1,39 @@
-import * as React from 'react';
-import Grid from '@mui/material/Grid';
-import { useState } from 'react';
-import Example from './Example';
-import { EditText, EditTextarea } from 'react-edit-text';
-import Image from 'next/image' //Importing image component
-import infoIcon from '../../../public/info_Icon.png' //Importing info icon
+import * as React from "react";
+import Grid from "@mui/material/Grid";
+import { useState } from "react";
+import Example from "./Example";
+import { EditText, EditTextarea } from "react-edit-text";
+import Image from "next/image"; //Importing image component
+import infoIcon from "../../../public/info_Icon.png"; //Importing info icon
 
-export default function ProtectiveAction({ formData, setFormData }){
-    const mystyle = {
-        color: "white",
-        padding: "10px",
-        background: "darkgray",
-        fontFamily: "Arial",
-        width: "300px"
-    };
+export default function ProtectiveAction({ formData, setFormData }) {
+  const mystyle = {
+    color: "white",
+    padding: "10px",
+    background: "darkgray",
+    fontFamily: "Arial",
+    width: "300px",
+  };
 
-    const messageStyle = {
-        fontSize: '1.5rem',
-        color: '#34517F',
-        margin:"1rem"
-    }
-   
+  const messageStyle = {
+    fontSize: "1.5rem",
+    color: "#34517F",
+    margin: "1rem",
+  };
 
-    return (
-        <div>
+  return (
+    <div>
+      <div style={{marginTop:"3rem"}}>
+        <div style={{display:"grid", gridTemplateColumns:"3fr 1fr"}}>
         <div>
             <br></br>
             <h6 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>Which protective action do you want to recommend?</h6>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
-              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
-              Select the most important action people at greatest risk should take to protect themselves
-              </div>
+            <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+            <div className="tooltipText">
+                Select the most important action people at greatest risk should take
+                to protect themselves
+            </div>
             </div>
             <Grid container spacing={3}>
 
@@ -70,6 +72,8 @@ export default function ProtectiveAction({ formData, setFormData }){
                 </Grid>
                
             </Grid>
+        </div>
+        </div>
         </div>
         </div>
     );

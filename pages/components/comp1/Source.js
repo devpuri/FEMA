@@ -22,7 +22,7 @@ export default function Source({ formData, setFormData }) {
   return (
     <div>
       <div>
-        <Grid className={styles.sourceMaingrid}>
+        <div className={styles.sourceMaingrid}>
           <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
             <h6
               style={{
@@ -76,41 +76,32 @@ export default function Source({ formData, setFormData }) {
             </label>
           </Grid>
 
-          <Grid className={styles.previewContainer} textAlign="center">
-
-            <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px" }}>
+          <div className={styles.previewContainer} textAlign="center">
+            <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview:{" "}
             </label>
-
-            <Card
-              style={{
-                backgroundColor: "white",
-                borderColor: "white",
-                width: 400,
-              }}>
-              <textarea
+              <p
                 type="text"
                 rows={7}
                 maxLength="180"
                 className="full_height_Width"
                 placeholder="Start Building a messages with dropdowns"
-                value ={formData.preview_message}
+                
                 style={{
-                  width: "inherit",
+                  width: "485px",
+                  height: "218px",
                   backgroundColor: "#E5E5E5",
                   border: "none",
                   padding: "1.5rem",
                   borderRadius: ".5rem",
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
-              >
-              </textarea>
-            </Card>
-            <p align="right"> {formData.preview_message.length}{` of 90 Characters Used `} </p>
-          </Grid>
-        </Grid>
+              >{formData.preview_message}
+              </p>
+              <p align="right">{formData.preview_message.length} {` of 90 Characters Used `} </p>
+          </div>
       </div>
-     
+     </div>
     </div>
   );
 }

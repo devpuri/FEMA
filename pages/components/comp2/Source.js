@@ -28,8 +28,7 @@ const messageChange = (e) => {
 
   return (
     <div>
-      <div>
-        <Grid className={styles.sourceMaingrid}>
+        <div className={styles.sourceMaingrid}>
           <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
             <h6
               style={{
@@ -37,7 +36,7 @@ const messageChange = (e) => {
                 color: "#34517F",
               }}
             >
-              Who is the message coming from?
+            What is the name of the organization issuing the alert/warning?
             </h6>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
@@ -48,8 +47,7 @@ const messageChange = (e) => {
                 choices
               </div>
             </div>
-          </Grid>
-          <label style={{fontWeight:"500", fontSize:"1.1rem"}}>
+                    <label style={{fontWeight:"500", fontSize:"1.1rem"}}>
                         <br></br>
                         <br></br>
                         <select style={mystyle} data-live-search="true" onChange={messageChange} value={formData.message_from}>
@@ -86,24 +84,14 @@ const messageChange = (e) => {
                     
                 </Grid>
 
-          <Grid className={styles.previewContainer}  textAlign="center">
-            <br></br>
-            <br></br>
+          <div className={styles.previewContainer}  textAlign="center">
+              <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
+                Message preview:{" "}
+              </label>
 
-            <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px" }}>
-              Message preview:{" "}
-            </label>
-            <br></br>
-            <br></br>
 
-            <Card
-              style={{
-                backgroundColor: "white",
-                borderColor: "white",
-                width: 400,
-              }}
-            >
-              <textarea
+              <div>
+              <p
                 type="text"
                 rows={7}
                 maxLength="180"
@@ -111,7 +99,8 @@ const messageChange = (e) => {
                 value ={formData.message_from}
                 placeholder="Start Building a messages with dropdowns"
                 style={{
-                  width: "inherit",
+                  width: "485px",
+                  height: "218px",
                   backgroundColor: "#E5E5E5",
                   border: "none",
                   padding: "1.5rem",
@@ -119,11 +108,11 @@ const messageChange = (e) => {
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
-              </textarea>
-            </Card>
-            <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
-          </Grid>
-        </div>
+              </p>  
+              <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
+              </div>
+            </div>
+          </div>
       </div>
   );
 }
