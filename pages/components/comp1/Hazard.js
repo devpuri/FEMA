@@ -56,9 +56,9 @@ const handleHazardChange = (obj) => {
 
         <div className={styles.hazardContainer}>
           <div className={styles.hazardHeading}>
-            <h7>
+            <h6>
             What is the threat, hazard, or event that is leading to this alert/warning being issued?
-            </h7>
+            </h6>
           
           {/* <div className="tooltip" style={{ marginLeft: "20px" }}>
             <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>

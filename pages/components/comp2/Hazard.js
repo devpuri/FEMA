@@ -60,9 +60,9 @@ export default function Hazard({ formData, setFormData }){
         <br></br>
         <br></br>
         
-        <h7 style={{textAlign:"center", fontSize:"1.4rem", color: '#34517F', padding:"0 0 0 5rem"}} >
+        <h6 style={{textAlign:"center", fontSize:"1.4rem", color: '#34517F', padding:"0 0 0 5rem"}} >
         What is the event/thing that precipitated the warning?
-        </h7>
+        </h6>
         <br></br>
         <br></br>
       <Grid container spacing={3}>

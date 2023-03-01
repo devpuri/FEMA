@@ -46,7 +46,7 @@ export default function Expiration({ formData, setFormData }){
                     <br></br>
 
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <h7 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>When does this message expire?</h7>
+                        <h6 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>When does this message expire?</h6>
                         <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                             <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                             <div className="tooltipText">

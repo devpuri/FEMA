@@ -13,6 +13,7 @@ Amplify.configure(awsExports);
 const Navbar = () => {
     const [signedUser, setSignedUser] = useState(false);
     useEffect(() => {
+
         authListener();
       }, []);
 

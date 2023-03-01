@@ -33,7 +33,7 @@ export default function Expiration({ formData, setFormData }){
    
     return (
         <div>
-            <h7 style={messageStyle}>When does this message expire?</h7>
+            <h6 style={messageStyle}>When does this message expire?</h6>
            
           
             <Grid container spacing={3}>

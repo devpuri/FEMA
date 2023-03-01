@@ -31,14 +31,14 @@ const messageChange = (e) => {
       <div>
         <Grid className={styles.sourceMaingrid}>
           <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
-            <h7
+            <h6
               style={{
                 fontSize: "1.5rem",
                 color: "#34517F",
               }}
             >
               Who is the message coming from?
-            </h7>
+            </h6>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">

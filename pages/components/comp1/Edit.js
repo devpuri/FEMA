@@ -31,10 +31,10 @@ export default function Edit({ formData, setFormData }){
         <div>
             <Grid container spacing={1}>
             <Grid item xs={6}>
-                    <h7 style={{
+                    <h6 style={{
         fontSize: '1.5rem',
         color: '#34517F',
-        margin:"1rem"}}>Edit and Review Message</h7>
+        margin:"1rem"}}>Edit and Review Message</h6>
                       <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">

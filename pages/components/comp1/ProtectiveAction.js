@@ -26,7 +26,7 @@ export default function ProtectiveAction({ formData, setFormData }){
         <div>
         <div>
             <br></br>
-            <h7 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>Which protective action do you want to recommend?</h7>
+            <h6 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>Which protective action do you want to recommend?</h6>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">

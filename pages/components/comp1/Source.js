@@ -24,14 +24,14 @@ export default function Source({ formData, setFormData }) {
       <div>
         <Grid className={styles.sourceMaingrid}>
           <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
-            <h7 
+            <h6
               style={{
                 fontSize: "1.5rem",
                 color: "#34517F",
               }}
             >
               What is the name of the organization issuing the alert/warning?
-            </h7>
+            </h6>
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText">
@@ -44,7 +44,7 @@ export default function Source({ formData, setFormData }) {
               <br></br>
               <select className={styles.sourceSelect} data-live-search="true" onChange={messageChange} value={formData.message_from}>
               
-                <option selected value="Albany">Albany</option>
+                <option value="Albany">Albany</option>
                 <option value="Belmont">Belmont</option>
                 <option value="Binghamton">Binghamton</option>
                 <option value="City of Houston">City of Houston</option>

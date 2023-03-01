@@ -17,9 +17,9 @@ export default function ProtectiveAction({ formData, setFormData }) {
         <div className={styles.protectiveActionMain}>
           <Grid>
             <div className={styles.protectiveActionHeading}>
-              <h7 style={messageStyle}>
+              <h6 style={messageStyle}>
                 What protective actions do you want to recommend?
-              </h7>
+              </h6>
             </div>
             <br></br>
             <label>
