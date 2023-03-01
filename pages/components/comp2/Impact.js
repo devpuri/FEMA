@@ -13,12 +13,6 @@ export default function Impact({ formData, setFormData }){
     text = formData.hazard_type_value.impact.filter(imp => (imp.timing == formData.hazard_radio_value || imp.timing =='all')).map(filteredImp => (filteredImp.text ));
   }
 
-  /*{formData.hazard_type_value.impact.filter(imp => (imp.timing == formData.hazard_radio_value || imp.timing =='all')).map(filteredImp => (
-    <li>
-    {filteredImp.text}
-  </li>
-))
-}*/
   return (
       <div>
       <h1> Impact page

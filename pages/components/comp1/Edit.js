@@ -1,7 +1,6 @@
 import * as React from 'react';
 import Grid from '@mui/material/Grid';
 import { useState } from 'react';
-import Example from './Example';
 import { EditText, EditTextarea } from 'react-edit-text';
 
 import iPhone from '../../../public/Iphone.png'
@@ -11,9 +10,9 @@ import infoIcon from "../../../public/info_Icon.png";
 
 export default function Edit({ formData, setFormData }){
     var text = formData.preview_message +' '+ formData.hazard.protectiveaction[0].text +' ' +(formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US'))+'-' + (formData.expiration_time != '' && formData.expiration_time);
-    const [count, setCount] = React.useState(text.length);
+    const [count, setCount] = useState(text.length);
     const [editText, setEditText] = useState(text);
-    
+
     const messageStyle = {
         fontSize: '1.5rem',
         color: '#34517F',
@@ -24,7 +23,9 @@ export default function Edit({ formData, setFormData }){
          setEditText(obj.target.value);
          setCount(obj.target.value.length);
          setFormData({ ...formData, final_text_edit: obj.target.value });
+         
       };
+
 
     return (
         <div>
@@ -63,12 +64,8 @@ export default function Edit({ formData, setFormData }){
               >
               </textarea>
                     </div>
-                        
-                    <p align="right"> {count}{` of 90 Characters Used `} </p>
-               
                     <br></br>
                     <p align="centre"> {count} of 90 Characters Used  </p>
-                    <p align="centre"> {`Grade Level : 5th Grade - Good`} </p>
                     <br></br>
                     <br></br>
                     <Button align="centre" primary >COPY</Button>

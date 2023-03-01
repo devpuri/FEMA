@@ -108,6 +108,7 @@ const messageChange = (e) => {
                 rows={7}
                 maxLength="180"
                 className="full_height_Width"
+                value ={formData.message_from}
                 placeholder="Start Building a messages with dropdowns"
                 style={{
                   width: "inherit",
@@ -118,11 +119,9 @@ const messageChange = (e) => {
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
-                {/* {`You selected ${value}`} */}
               </textarea>
             </Card>
-
-            <Button>Save</Button>
+            <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
           </Grid>
         </div>
       </div>

@@ -134,17 +134,9 @@ export default function Hazard({ formData, setFormData }){
                             height:"218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
                         >
-                       Sacramento County 
-                        </p>
-                    <button
-                        >
-                          Save
-                        </button>
-                        
-                       
-                    {/*<Button primary onClick={() => sourcetochild(userValue)}>Save</Button>*/}
-                    {/*<input type="button" value="Spell Check in a Dialog" onclick="$Spelling.SpellCheckInWindow('myTextArea')" />*/}
-
+                      {formData.message_from}
+                      </p>
+                      <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
                 </Grid>
                 <Grid item xs={12}>
                 <label style={{fontSize: "1.1rem",
