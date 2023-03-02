@@ -85,35 +85,12 @@ input[type=time]::-webkit-inner-spin-button {
 
 
 
-.navMain p{
-  color: white;
-}
+
 
 .stepNav{
   position: absolute;
   bottom: 5px;
   width: 85%;
-
-}
-
-
-.navMain {
-  display: grid;
-  grid-template-columns: 25rem 15rem;
-  padding: 1rem;
-  background-color: #005287;
-  color: white;
-  justify-content: space-between;
-}
-
-.navLinks {
-  display: flex;
-  flex-direction: row;
-
-}
-
-.navLink {
-  margin-left: 1rem;
 
 }
 
