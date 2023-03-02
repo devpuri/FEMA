@@ -226,8 +226,8 @@ export default function Hazard({ formData, setFormData }) {
           </div>
         </div>
 
-        <div className={styles.hazardPreview} textAlign="center">
-          <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
+        <div className={styles.hazardPreview} >
+          <label className={styles.messagePrev}  style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview:{" "}
             </label>
           <p
@@ -248,7 +248,7 @@ export default function Hazard({ formData, setFormData }) {
           >
            {formData.preview_message}
           </p>
-          <p align="right">{formData.preview_message.length} {` of 90 Characters Used `} </p>
+          <p style={{justifySelf:"end"}}>{formData.preview_message.length} {` of 90 Characters Used `} </p>
 
         </div>
       </div>

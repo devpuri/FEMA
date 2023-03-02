@@ -24,6 +24,7 @@ export default function Source({ formData, setFormData }) {
       <div>
         <div className={styles.sourceMaingrid}>
           <Grid className={styles.headingContainer} style={{ textAlign: "center" }}>
+              
             <h6
               style={{
                 fontSize: "1.5rem",
@@ -31,14 +32,15 @@ export default function Source({ formData, setFormData }) {
               }}
             >
               What is the name of the organization issuing the alert/warning?
-            </h6>
-            <div className="tooltip" style={{ marginLeft: "20px" }}>
-              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
-              Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
+            
+              <div className="tooltip" style={{ marginLeft: "20px" }}>
+                <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+                <div className="tooltipText">
+                  Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
 
+                </div>
               </div>
-            </div>
+            </h6>
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
               <br></br>
               <br></br>
@@ -76,7 +78,7 @@ export default function Source({ formData, setFormData }) {
             </label>
           </Grid>
 
-          <div className={styles.previewContainer} textAlign="center">
+          <div className={styles.previewContainer}>
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview:{" "}
             </label>
@@ -98,7 +100,7 @@ export default function Source({ formData, setFormData }) {
                 }}
               >{formData.preview_message}
               </p>
-              <p align="right">{formData.preview_message.length} {` of 90 Characters Used `} </p>
+              <p style={{justifySelf:"end"}}>{formData.preview_message.length} {` of 90 Characters Used `} </p>
           </div>
       </div>
      </div>

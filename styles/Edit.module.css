@@ -1,0 +1,25 @@
+.editMainDiv{
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.editLeftDiv{
+    text-align: center;
+    margin-top: 3rem; 
+    display: grid;
+    justify-content: center;
+}
+
+.editPreviewDiv{
+    background-color: white;
+    border-color: white;
+    width: 600px;
+    border-left-color: #34517F;
+    border-left-width: .4rem;
+}
+
+.editHeading{
+    font-size: 1.5rem;
+    color: #34517F;
+    margin: 1rem;
+}

@@ -40,31 +40,30 @@ export default function Expiration({ formData, setFormData }){
     }
     return (
 
-            <Grid className={styles.expirationMain}>
+            <div className={styles.expirationMain}>
 
-                <Grid >
-                    <br></br>
+                <div style={{marginTop:"6rem"}}>
 
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <h6 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>When does this message expire?</h6>
-                        <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
+                        <h6 style={{fontSize: '1.5rem', color: '#34517F'}}>When does this message expire?
+                        <div className="tooltip" style={{ margin: "0 0 0 20px" }}>
                             <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
                             <div className="tooltipText">
                             NOTE: Select a Expiration for the message. Select Skip if expiration is not needed
+                            </div>
                         </div>
-                  </div>
+                        </h6>
                     </div>
                     
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
                         <Calendar style={{borderRadius:"2rem"}} onChange={(e)=>onChangeDate(e)} value={formData.expiration_date} />
                     </div>
 
-                    <br></br>
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
                         <input type="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)} />
                     </div>
                     <br></br>
-                </Grid>
+                </div>
 
 
                 <div className='msgPrev' style={{display: "grid",alignContent:"start" , justifyItems: "center", marginTop:"3rem"}} textAlign="center">
@@ -88,8 +87,8 @@ export default function Expiration({ formData, setFormData }){
                         </p>
                        
                     
-                        <p align="right"> {charCount()}{` of 90 Characters Used `} </p>
+                        <p style={{justifySelf:"end"}}> {charCount()}{` of 90 Characters Used `} </p>
                 </div>
-            </Grid>
+            </div>
     );
 }

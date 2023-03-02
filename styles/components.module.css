@@ -7,7 +7,7 @@
 
 .headingContainer{
     margin-top: 5rem;
-    margin-left: 2rem;
+    margin-left: 1rem;
 }
 .previewContainer{
     display: grid;
@@ -41,7 +41,8 @@
 
   .hazardContainer{
     display: grid;
-    grid-template-rows: 6rem 17rem 3rem;
+    grid-template-rows: 6rem 14rem 3rem;
+    margin-top: 3rem;
   }
 
   .hazardAndType{
@@ -52,7 +53,7 @@
   .hazardAndType{
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-column-gap: 7rem;
+    grid-column-gap: 6rem;
   }
 
   .hazardTimeMainLabel{
@@ -68,8 +69,9 @@
   }
   .hazardPreview{
     display: grid;
-    grid-template-rows: 60px auto auto;
+    grid-template-rows: auto auto auto;
     justify-items: center;
+    align-content: baseline;
   }
 }
 

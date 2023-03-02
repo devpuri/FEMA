@@ -5,6 +5,7 @@ import Example from "./Example";
 import { EditText, EditTextarea } from "react-edit-text";
 import Image from "next/image"; //Importing image component
 import infoIcon from "../../../public/info_Icon.png"; //Importing info icon
+import styles from "../../../styles/components.module.css" //Importing component styles
 
 export default function ProtectiveAction({ formData, setFormData }) {
   const mystyle = {
@@ -24,10 +25,9 @@ export default function ProtectiveAction({ formData, setFormData }) {
   return (
     <div>
       <div style={{marginTop:"3rem"}}>
-        <div style={{display:"grid", gridTemplateColumns:"3fr 1fr"}}>
+        <div style={{display:"grid", gridTemplateColumns:"2fr 1fr", justifyContent:"space-between"}}>
         <div>
-            <br></br>
-            <h6 style={{fontSize: '1.5rem', color: '#34517F', margin:"1rem"}}>Which protective action do you want to recommend?</h6>
+            <h6 style={{fontSize: '1.5rem', color: '#34517F', marginTop:"3rem"}}>Which protective action do you want to recommend?
             <div className="tooltip" style={{ marginLeft: "20px" }}>
             <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
             <div className="tooltipText">
@@ -35,25 +35,19 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 to protect themselves
             </div>
             </div>
-            <Grid container spacing={3}>
-
-                <Grid item xs={8} >
-                <br></br>
-                    <label>
+            </h6>
+            <label>
                        <Example formData={formData} setFormData={setFormData}/>
                     </label>
+            
+        </div>
+            <div >
 
-                    <br></br>
-                    <br></br>
-                    
-                    <div style={{borderStyle: "solid",borderWidth:"0px", borderColor: '#34517F', padding:".5rem", borderRadius:".2rem", width:"40rem"}}>
-                        <label>
-                        </label>
-                    </div>
-                </Grid>
+            <div className={styles.previewContainer} textAlign="center">
+                    <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
+                        Message preview: 
 
-                <Grid item xs={4} >
-                    <label>Message preview: </label>
+                    </label>
                     <p className="masterText" 
                             
                             type="text"
@@ -62,17 +56,17 @@ export default function ProtectiveAction({ formData, setFormData }) {
                             placeholder="Start Building a messages with dropdowns"
                             style={{ width: "inherit", 
                             fontSize:".9em",
-                            height:"218px",
+                            width: "485px",
+                            height: "218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
 
                         >
                           {formData.preview_message} {formData.hazard.protectiveaction[0].text}
                         </p>
-                        <p align="right">{formData.preview_message.length + formData.hazard.protectiveaction[0].text.length +1} {` of 90 Characters Used `} </p>
-                </Grid>
+                        <p style={{justifySelf:"end"}}>{formData.preview_message.length + formData.hazard.protectiveaction[0].text.length +1} {` of 90 Characters Used `} </p>
+                </div>
                
-            </Grid>
-        </div>
+            </div>
         </div>
         </div>
         </div>
