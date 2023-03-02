@@ -1,0 +1,18 @@
+.logoAndTitle{
+    display: grid;
+    grid-template-columns: auto auto;
+    align-content: center;
+    text-align: center;
+}
+
+.navText{
+    margin-left: 1rem;
+    font-size: 1.2em;
+    padding-top: .5rem;
+    width: 100%;
+}
+
+.navLinks{
+    padding-top: .5rem;
+    margin-left: auto;
+}

@@ -98,18 +98,12 @@ input[type=time]::-webkit-inner-spin-button {
 
 
 .navMain {
-  display: flex;
-  flex-direction: row;
+  display: grid;
+  grid-template-columns: 25rem 15rem;
   padding: 1rem;
   background-color: #005287;
   color: white;
-}
-
-.navText {
-  margin-right: auto;
-  margin-left: 1rem;
-  font-size: 1.2em;
-
+  justify-content: space-between;
 }
 
 .navLinks {
