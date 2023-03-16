@@ -1,16 +1,11 @@
 import { withAuthenticator } from "@aws-amplify/ui-react";
 import { useState, useRef, React } from "react";
-import { API } from "aws-amplify";
-import { useRouter } from "next/router";
-import { v4 as uuid } from "uuid";
-import { createMessage } from "../src/graphql/mutations";
 import Hazard from "./components/comp2/Hazard";
 import Impact from "./components/comp2/Impact";
 import Source from "./components/comp2/Source";
 import Expiration from "./components/comp2/Expiration";
 import Edit from "./components/comp2/Edit";
 import ProtectiveAction from "./components/comp2/ProtectiveAction";
-import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
 import Stepper from "@mui/material/Stepper";
 import Step from "@mui/material/Step";

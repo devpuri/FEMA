@@ -8,7 +8,6 @@ export const getMessage = /* GraphQL */ `
       eventType
       firstName
       lastName
-      userName
       email
       password
       sources
@@ -37,7 +36,6 @@ export const listMessages = /* GraphQL */ `
         eventType
         firstName
         lastName
-        userName
         email
         password
         sources
@@ -58,14 +56,14 @@ export const listMessages = /* GraphQL */ `
 `;
 export const msgsByUsername = /* GraphQL */ `
   query MsgsByUsername(
-    $userName: String!
+    $username: String!
     $sortDirection: ModelSortDirection
     $filter: ModelMessageFilterInput
     $limit: Int
     $nextToken: String
   ) {
     msgsByUsername(
-      userName: $userName
+      username: $username
       sortDirection: $sortDirection
       filter: $filter
       limit: $limit
@@ -76,7 +74,6 @@ export const msgsByUsername = /* GraphQL */ `
         eventType
         firstName
         lastName
-        userName
         email
         password
         sources

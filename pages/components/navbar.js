@@ -1,6 +1,5 @@
 import Link from "next/link";
 import React from "react";
-// import "../../configureAmplify";
 import { Amplify } from "aws-amplify";
 import awsExports from "../../src/aws-exports";
 import "@aws-amplify/ui-react/styles.css";

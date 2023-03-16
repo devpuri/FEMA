@@ -1,15 +1,11 @@
 
 import { Grid } from "@mui/material";
-import { listMddmessages } from "./../src/graphql/queries";
 import { useState, useEffect } from "react";
-import { API } from "aws-amplify";
-import { listMessages } from "./../src/graphql/queries";
-import Image from 'next/image'
-import homeImage from '../public/homeImage.png'
-import DSHSeal from '../public/DHSseal.png'
-import styles from "../styles/index.module.css"
+import { API,  graphqlOperation } from "aws-amplify";
+import { Auth } from "aws-amplify";
+import { listMessages, msgsByUsername } from "./../src/graphql/queries";
 
-import { MdKeyboardArrowDown } from "react-icons/md";
+
 function Dashboard(){
   const [msgs, setMsgs] = useState([]);
 
@@ -18,14 +14,26 @@ function Dashboard(){
   }, []);
 
   async function fetchMsgs() {
-    const msgData = await API.graphql({
-      query: listMessages
+    const  username2  = await Auth.currentAuthenticatedUser();
+    console.log(username2.attributes.sub + "::"+ username2.username);
+   // const msgData2 = await API.graphql(graphqlOperation(msgsByUsername, { username: username2.username }));
+   const msgData3 = await API.graphql({
+     query: msgsByUsername,
+     variables: { username: username2.attributes.sub + "::"+ username2.username }   
     });
-    setMsgs(msgData.data.listMessages.items)
-    console.log(msgData.data.listMessages.items)
+    console.log(msgData3)
+
+    //  const msgData = await API.graphql({
+    //   query: listMessages 
+    //  });
+    //  console.log(msgData)
+    //setMsgs(msgData2.data.msgsByUsername.items)
+
+    //console.log(msgData2.data.msgsByUsername.items);
   }
 
     return (
+      
         <div style={{margin:"1rem"}}>
         <Grid container  spacing={2}>
       
@@ -70,11 +78,16 @@ function Dashboard(){
               <Grid item xs={1}>
                 <p style={{ color:"#000"}}>360</p>
               </Grid>
-              <Grid item xs={3}>
-                <p style={{ color:"#000"}}>Albany EM: Earthquake.</p>
-              </Grid>
               <Grid item xs={8}>
-                <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
+              <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
+
+              </Grid>
+              <Grid item xs={3}>
+              <a href="/editdash">
+              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
+                <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
+              </div>
+          </a> 
             </Grid>
           </Grid>
           <br></br>
@@ -82,11 +95,13 @@ function Dashboard(){
               <Grid item xs={1}>
                 <p style={{ color:"#000"}}>360</p>
               </Grid>
-              <Grid item xs={3}>
-                <p style={{ color:"#000"}}>Albany EM: Earthquake.</p>
-              </Grid>
               <Grid item xs={8}>
-                <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
+              <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
+              </Grid>
+              <Grid item xs={3}>
+              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
+                <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
+              </div>
             </Grid>
           </Grid>
           <br></br>
@@ -95,27 +110,26 @@ function Dashboard(){
           {
             msgs.map((message , index)=> (
               <div>
-              <p key={index}>{message.city}</p>
+             
               </div>
             ))
           }
               </Grid>
-          <Grid item xs={3}>
+          <Grid item xs={8}>
           {
             msgs.map((message , index)=> (
               <div>
-              <p key={index}>{message.createdAt}</p>
+              <p key={index}>{message.state}</p>
               </div>
             ))
           }
             </Grid>
-              <Grid item xs={8}>
+              <Grid item xs={3}>
               {
                 msgs.map((message , index)=> (
-                  <div>
-                  
-                  <p key={index}>{message.state}</p>
-                  </div>
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
+                  <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
+                </div>
                 ))
               }</Grid>
             

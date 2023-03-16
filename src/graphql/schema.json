@@ -80,7 +80,7 @@
           "name" : "msgsByUsername",
           "description" : null,
           "args" : [ {
-            "name" : "userName",
+            "name" : "username",
             "description" : null,
             "type" : {
               "kind" : "NON_NULL",
@@ -198,7 +198,7 @@
           "isDeprecated" : false,
           "deprecationReason" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "args" : [ ],
           "type" : {
@@ -519,7 +519,7 @@
           },
           "defaultValue" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "type" : {
             "kind" : "INPUT_OBJECT",
@@ -1112,7 +1112,7 @@
           },
           "defaultValue" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "type" : {
             "kind" : "SCALAR",
@@ -1267,7 +1267,7 @@
           },
           "defaultValue" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "type" : {
             "kind" : "INPUT_OBJECT",
@@ -1454,7 +1454,7 @@
           },
           "defaultValue" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "type" : {
             "kind" : "SCALAR",
@@ -1736,7 +1736,7 @@
           },
           "defaultValue" : null
         }, {
-          "name" : "userName",
+          "name" : "username",
           "description" : null,
           "type" : {
             "kind" : "INPUT_OBJECT",

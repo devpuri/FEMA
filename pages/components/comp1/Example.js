@@ -1,7 +1,4 @@
 import React, { Component } from "react";
-import ReactDOM from "react-dom";
-import { colourOptions } from "./color.js";
-import { default as ReactSelect } from "react-select";
 import { components } from "react-select";
 
 const Option = (props) => {

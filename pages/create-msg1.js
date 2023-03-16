@@ -1,9 +1,5 @@
 import { withAuthenticator } from "@aws-amplify/ui-react";
 import { useState, useRef, React } from "react";
-import { API } from "aws-amplify";
-import { useRouter } from "next/router";
-import { v4 as uuid } from "uuid";
-import { createMessage } from "../src/graphql/mutations";
 
 import { ToastContainer, toast } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
@@ -17,12 +13,9 @@ import Button from "@mui/material/Button";
 import Stepper from "@mui/material/Stepper";
 import Step from "@mui/material/Step";
 import StepLabel from "@mui/material/StepLabel";
-import { TbChevronRight } from "react-icons/tb";
-import { TbChevronLeft } from "react-icons/tb";
 import Image from 'next/image' //Importing image component
 import nextArrow from "../public/nextArrow.svg"
 import backArrow from "../public/backArrow.svg"
-// import styles from "../styles/wea-90.css"
 
 const steps = [
   "ToastContainer source",

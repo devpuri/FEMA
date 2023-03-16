@@ -1,13 +1,5 @@
 import React, { Component } from "react";
-import ReactDOM from "react-dom";
-import { colourOptions } from "./color.js";
-import { default as ReactSelect } from "react-select";
 import { components } from "react-select";
-//import "./styles.css";
-import { useEffect, useState } from "react";
-//import parse from 'html-react-parser';
-
-//import "./style.css';
 
 const save = (value) => {
   alert(value);

@@ -1,8 +1,6 @@
 import * as React from "react";
 import Grid from "@mui/material/Grid";
-import { useState } from "react";
 import Example from "./Example";
-import { EditText, EditTextarea } from "react-edit-text";
 import styles from "../../../styles/components.module.css";
 
 export default function ProtectiveAction({ formData, setFormData }) {

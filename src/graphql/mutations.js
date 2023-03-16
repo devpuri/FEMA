@@ -11,7 +11,6 @@ export const createMessage = /* GraphQL */ `
       eventType
       firstName
       lastName
-      userName
       email
       password
       sources
@@ -38,7 +37,6 @@ export const updateMessage = /* GraphQL */ `
       eventType
       firstName
       lastName
-      userName
       email
       password
       sources
@@ -65,7 +63,6 @@ export const deleteMessage = /* GraphQL */ `
       eventType
       firstName
       lastName
-      userName
       email
       password
       sources

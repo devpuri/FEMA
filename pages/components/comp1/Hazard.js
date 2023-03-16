@@ -1,12 +1,9 @@
 import * as React from "react";
-import Grid from "@mui/material/Grid";
 
 import { useState } from "react";
-import Button from "react-bootstrap/Button";
 import { useEffect } from "react";
 import Select from "react-select";
 import data from "./90charimport.json";
-import { CardText } from "reactstrap";
 import Image from "next/image";
 import infoIcon from "../../../public/info_Icon.png";
 import styles from "../../../styles/components.module.css";

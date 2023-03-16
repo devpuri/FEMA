@@ -1,8 +1,4 @@
-import { Divider } from '@mui/material'; //Importing the divider component from material UI library
-import Grid from '@mui/material/Grid'; //Importing Grid component for layout and content alignment
-import { Card, Col, Form, Row } from 'react-bootstrap'; //Importing components from react-bootstrap library
-import { useState } from 'react'; // Importing useState hook to manage local state
-import Button from 'react-bootstrap/Button';    //Importing button component from bootstrap
+import Grid from '@mui/material/Grid'; 
 import * as React from 'react'; //Importing the React library
 import Image from 'next/image' //Importing image component
 import infoIcon from '../../../public/info_Icon.png' //Importing info icon
