@@ -109,7 +109,9 @@ export default function Home() {
             </p>
           </div>
 
-          <p>More information:
+          <div>
+          
+          <p>More information:</p>
           
           <ul style={{listStyleType: "circle"}}>
             <li>
@@ -125,7 +127,7 @@ export default function Home() {
           <br />
           <br />
             
-            Have questions? Contact us.
+          <p> Have questions? Contact us.</p>
             <ul style={{listStyleType: "circle"}}>
             <li>
             For questions about the project: gburke2@albany.edu (G. Brian Burke)
@@ -134,8 +136,11 @@ export default function Home() {
             For questions about the evaluation: tchen9@albany.edu (Tzuhao Chen)
             </li>
           </ul>
+
             
-             </p>
+          </div>
+            
+             
 
         </div>
 

@@ -146,7 +146,7 @@ export default function Hazard({ formData, setFormData }) {
                   backgroundColor: "#fff",
                   fontSize: ".9rem",
                 }}
-                htmlFor="male"
+                htmlFor="after"
               >
                 Has happened
               </label>
@@ -170,7 +170,7 @@ export default function Hazard({ formData, setFormData }) {
                   backgroundColor: "#fff",
                   fontSize: ".9rem",
                 }}
-                htmlFor="female"
+                htmlFor="isHappening"
               >
                 Is Happening
               </label>
@@ -194,7 +194,7 @@ export default function Hazard({ formData, setFormData }) {
                   backgroundColor: "#fff",
                   fontSize: ".9rem",
                 }}
-                htmlFor="female"
+                htmlFor="before"
               >
                 About to happen
                 </label>
