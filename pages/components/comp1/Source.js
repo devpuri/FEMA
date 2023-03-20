@@ -31,9 +31,9 @@ export default function Source({ formData, setFormData }) {
             
               <div className="tooltip" style={{ marginLeft: "20px" }}>
                 <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-                <div className="tooltipText">
-                  Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
 
+                <div className="tooltipText" style={{fontSize:".7em"}}>
+                  Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
                 </div>
               </div>
             </h6>

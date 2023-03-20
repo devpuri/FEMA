@@ -115,7 +115,7 @@ export default function Hazard({ formData, setFormData }) {
           <div className={styles.hazardTime}>
             <div className={styles.hazardTimeMainLabel}>
             <div className={styles.HazardTimeHeading}>The Hazard:
-            <div className="tooltip" style={{ padding: "0px 0 0 20px", margin: " 10px 0 0 0" }}>
+            <div className="tooltip" style={{ marginLeft: "1rem" }}>
                   <Image
                     alt="N/A"
                     style={{ width: "21px" }}
@@ -126,7 +126,7 @@ export default function Hazard({ formData, setFormData }) {
                   </div>
                 </div>
                 </div>
-            <form style={{ margin: "-5px 30px" }}>
+            <form>
               <input
                 type="radio"
                 value="after"

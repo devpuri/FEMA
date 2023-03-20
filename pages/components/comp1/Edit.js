@@ -33,8 +33,6 @@ function Edit({ formData, setFormData }) {
   const [count, setCount] = useState(text.length);
   const [editText, setEditText] = useState(text);
 
-  
-
   const handleTextChange = (obj) => {
     setEditText(obj.target.value);
     setCount(obj.target.value.length);
@@ -44,9 +42,8 @@ function Edit({ formData, setFormData }) {
     alert(editText);
   };
 
- 
   const [msg, setMsg] = useState(initialState);
-  console.log(msg)
+  console.log(msg);
   const { state } = msg;
   const router = useRouter();
 
@@ -61,7 +58,7 @@ function Edit({ formData, setFormData }) {
     if (!state) return;
     const id = uuid();
     msg.id = id;
-console.log(msg);
+    console.log(msg);
 
     await API.graphql({
       query: createMessage,
@@ -78,31 +75,31 @@ console.log(msg);
             Edit and Review Message
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
+              <div className="tooltipText" style={{fontSize:".7em"}}>
                 Check the message to confirm that you have a complete message.
               </div>
             </div>
           </h6>
           <br></br>
-          <div className={styles.editPreviewDiv}  >
-          <SimpleMDE
-          value={msg.state}
-          onChange={(value) => setMsg({ ...msg, state: value })}
-        />
+          <div className={styles.editPreviewDiv}>
+            <SimpleMDE
+              value={msg.state}
+              onChange={(value) => setMsg({ ...msg, state: value })}
+            />
           </div>
-          <p style={{justifySelf:"end"}}> {count} of 90 Characters Used </p>
+          <p style={{ justifySelf: "end" }}> {count} of 90 Characters Used </p>
           <br></br>
           <br></br>
           <div>
-          <button
-          type='button'
-          className='mb-4 bg-blue-600 text-white 
-       font-semibold px-8 py-2 rounded-lg'
-          onClick={createNewMsg}
-        >
-          Update message
-        </button>{" "}
-            </div>
+            <button
+              type="button"
+              className="mb-4 bg-blue-600 text-white 
+       font-semibold px-8 py-2 rounded-lg"
+              onClick={createNewMsg}
+            >
+              Update message
+            </button>{" "}
+          </div>
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
@@ -143,4 +140,3 @@ console.log(msg);
   );
 }
 export default withAuthenticator(Edit);
-

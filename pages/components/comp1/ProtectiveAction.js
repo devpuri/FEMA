@@ -27,7 +27,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             <h6 style={{fontSize: '1.5rem', color: '#34517F', marginTop:"3rem"}}>Which protective action do you want to recommend?
             <div className="tooltip" style={{ marginLeft: "20px" }}>
             <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-            <div className="tooltipText">
+            <div className="tooltipText" style={{fontSize:".7em"}}>
                 Select the most important action people at greatest risk should take
                 to protect themselves
             </div>
