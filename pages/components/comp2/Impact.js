@@ -20,20 +20,22 @@ export default function Impact({ formData, setFormData }){
   { formData.impact_edit_text = text; } 
   const handleChange = (e) => { setFormData({ ...formData, impact_edit_text:e.currentTarget.value }); };
 
+  function charCount(){
+
+    var text = formData.message_from +' '+ formData.impact_edit_text;
+    var charLength = text.length;
+  return charLength;
+
+}
+
   return (
     <div style={{display:"flex", flexDirection:"row",gap:"4rem", marginTop:"3rem"}}>
-
       <div className="impactStatementHeading">
-        
-      
       <div className={styles.protectiveActionHeading}>
       <h6 style={messageStyle}> Impact page</h6>
       </div>
-
       <textarea name="postContent"  value = {formData.impact_edit_text} onChange={handleChange}/>
-          
       </div>
-
       <div className="impactStatementPreview">
       <div textAlign="center" style={{display:"grid", justifyItems:"center"}}>
           <label text-align="center" style={{ 
@@ -45,7 +47,6 @@ export default function Impact({ formData, setFormData }){
               rows={7}
               maxLength="550"
               className="masterText"
-              placeholder="Start Building a messages with dropdowns"
               style={{
                 width: "485px",
                 height: "218px",
@@ -58,8 +59,10 @@ export default function Impact({ formData, setFormData }){
                 height: "218px",
               }}
               spellCheck="true"
-            ></p>
-
+            >
+             {formData.message_from} {formData.impact_edit_text}
+            </p>
+            <p align="right">{charCount()}{` of 360 Charachter Used`}</p>
            </div>
       </div>
     </div>
