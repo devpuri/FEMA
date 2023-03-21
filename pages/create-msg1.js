@@ -1,8 +1,8 @@
 import { withAuthenticator } from "@aws-amplify/ui-react";
 import { useState, useRef, React } from "react";
 
-import { ToastContainer, toast } from 'react-toastify';
-import 'react-toastify/dist/ReactToastify.css';
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 import Hazard from "./components/comp1/Hazard";
 import Source from "./components/comp1/Source";
 import Expiration from "./components/comp1/Expiration";
@@ -13,9 +13,10 @@ import Button from "@mui/material/Button";
 import Stepper from "@mui/material/Stepper";
 import Step from "@mui/material/Step";
 import StepLabel from "@mui/material/StepLabel";
-import Image from 'next/image' //Importing image component
-import nextArrow from "../public/nextArrow.svg"
-import backArrow from "../public/backArrow.svg"
+import Image from "next/image"; //Importing image component
+import nextArrow from "../public/nextArrow.svg";
+import backArrow from "../public/backArrow.svg";
+import Link from 'next/link';
 
 const steps = [
   "source",
@@ -25,7 +26,7 @@ const steps = [
   "Edit & Finalize",
 ];
 
-var dupdata= [];
+var dupdata = [];
 function GetStepContent(step) {
   //Sk-1 flow variables
   const [formData, setFormData] = useState({
@@ -52,7 +53,7 @@ function GetStepContent(step) {
     case 3:
       return <Expiration formData={formData} setFormData={setFormData} />;
     case 4:
-      return <Edit formData={formData} setFormData={setFormData}/>;
+      return <Edit formData={formData} setFormData={setFormData} />;
     default:
       throw new Error("Unknown step");
   }
@@ -62,14 +63,19 @@ function CreateMsg2({ props }) {
   const [activeStep, setActiveStep] = useState(0);
 
   const handleNext = () => {
-    if((activeStep == 0 && dupdata.message_from == '') || (activeStep == 1 && (dupdata.hazard == '' || dupdata.hazard_type == '' || dupdata.hazard_radio_value == ''))){
-      toast.error('Please Fill all fields', {
-        position: toast.POSITION.TOP_RIGHT
-    });
-    }else{
+    if (
+      (activeStep == 0 && dupdata.message_from == "") ||
+      (activeStep == 1 &&
+        (dupdata.hazard == "" ||
+          dupdata.hazard_type == "" ||
+          dupdata.hazard_radio_value == ""))
+    ) {
+      toast.error("Please Fill all fields", {
+        position: toast.POSITION.TOP_RIGHT,
+      });
+    } else {
       setActiveStep(activeStep + 1);
     }
-    
   };
 
   const handleBack = () => {
@@ -103,7 +109,7 @@ function CreateMsg2({ props }) {
     }
    */
   return (
-    <div className="bigContainer" style={{margin:"2rem 1rem 0 1rem"}}>
+    <div className="bigContainer" style={{ margin: "2rem 1rem 0 1rem" }}>
       {/* <h6 className='text-3xl font-semibold tracking-wide mt-6'>
           Message Design Dashboard
           </h6> */}
@@ -133,10 +139,19 @@ function CreateMsg2({ props }) {
           </h1>
         </div>
       </div>
-      
-      <div className="everythingContainer" style={{display:"grid", gridTemplateColumns:"auto auto auto", height:"70vh"}}>
-      
-        <div className="BackStep" style={{alignSelf:"center", marginRight:"2rem"}}>
+
+      <div
+        className="everythingContainer"
+        style={{
+          display: "grid",
+          gridTemplateColumns: "auto auto auto",
+          height: "70vh",
+        }}
+      >
+        <div
+          className="BackStep"
+          style={{ alignSelf: "center", marginRight: "2rem" }}
+        >
           {activeStep !== 0 && (
             <Button onClick={handleBack}>
               <Image src={backArrow} height={30} width={30} />
@@ -152,17 +167,24 @@ function CreateMsg2({ props }) {
             <div>{GetStepContent(activeStep)}</div>
           )}
         </div>
-        <div className="NextStep" style={{alignSelf:"center", marginLeft:".5rem"}}>
-          <Button onClick={handleNext} >
-            {activeStep === steps.length - 1 ? (
+        <div
+          className="NextStep"
+          style={{ alignSelf: "center", marginLeft: ".5rem" }}
+        >
+          {activeStep === steps.length - 1 ? (
+            <Link href="/components/preview">
+              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem"}}>
+                <p style={{textAlign:"center", color:"#fff"}}>Preview</p>
+              </div>
+            </Link>
+          ) : (
+            <Button onClick={handleNext}>
               <Image src={nextArrow} height={30} width={30} />
-            ) : (
-              <Image src={nextArrow} height={30} width={30} />
-            )}
-          </Button>
-        </div>  
+            </Button>
+          )}
+        </div>
       </div>
-      <ToastContainer/>
+      <ToastContainer />
       <Stepper
         className="stepNav"
         activeStep={activeStep}
