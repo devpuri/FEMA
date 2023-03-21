@@ -2,7 +2,8 @@ import * as React from "react";
 import Grid from "@mui/material/Grid";
 import Example from "./Example";
 import styles from "../../../styles/components.module.css";
-
+var checked = []
+var text =  []
 export default function ProtectiveAction({ formData, setFormData }) {
   const messageStyle = {
     fontSize: "1.5rem",
@@ -10,7 +11,71 @@ export default function ProtectiveAction({ formData, setFormData }) {
     margin: "1rem",
   };
 
-  return (
+  const getData = ()=>{
+    
+    var data =[]
+    text =[]
+    checked = []
+    var i =0;
+    
+    for(let t = 0; t <  formData.hazard_type_value.protectiveaction.length; t++){
+      const c = formData.hazard_type_value.protectiveaction[t];
+      if(c.timing == formData.hazard_radio_value || c.timing =='all'){
+        data.push({value: c.text, label: c.text, id:i++})
+        checked.push(false);
+        text.push(null);
+      }
+      
+    }
+    if(data.length == 0 ){
+      data.push({value: "No Template Option Available", label: "No Template Option Available", id:0})
+    }
+    
+    setIsChecked(checked)
+    return (data)
+
+  }
+  const [isChecked, setIsChecked] = React.useState([]);
+
+  const [options,setOptions] = React.useState(getData);
+
+  const [textField, setTextField] = React.useState([]);
+  const [val, setvalue] = React.useState();
+  console.log(options)
+
+  const handleChange = (e) => {
+    if(checked[e.target.id] == true){
+      text[e.target.id] = null;
+    } else {
+      text[e.target.id] = e.target.value;
+    }
+    checked[e.target.id] = ! checked[e.target.id]
+    setIsChecked(checked)
+    setTextField(text);
+    var option = "";
+    for (var k = 0;k< text.length;k++){
+      if(text[k]!=null){
+        option = option +" "+text[k];
+      }
+    }
+
+    setvalue(option)
+    
+  };
+  const handleChangeText = (e) =>{
+    setvalue(e.target.value);
+    setFormData({ ...formData, protective_actions_edit_text: e.target.value});
+
+    
+  }
+  function charCount(){
+
+    var text = formData.message_from +' '+ formData.impact_edit_text +' ' +val;
+    var charLength = text.length;
+  return charLength;
+
+}
+   return (
     <div>
         <div className={styles.protectiveActionMain}>
           <Grid>
@@ -21,7 +86,44 @@ export default function ProtectiveAction({ formData, setFormData }) {
             </div>
             <br></br>
             <label>
-              <Example formData={formData} setFormData={setFormData} />
+            <div>
+      <div>
+          {options.map((number) =>
+          
+            <div>
+        <input
+          type="checkbox"
+          id={number.id}
+          name={number.label}
+          value={number.value}
+          onChange={handleChange}
+        />
+       <label for={number.id}>{number.value}</label> 
+      </div>
+      )}
+          </div>
+        <div>
+          
+          <textarea
+              rows={7}
+              maxLength="550"
+              value ={val} 
+              className="masterText"
+              onChange ={handleChangeText}
+              style={{
+                width: "485px",
+                height: "218px",
+                border: "none",
+                padding: "1.5rem",
+                borderRadius: ".5rem",
+                boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
+                fontSize: ".9em",
+                height: "218px",
+              }}
+              spellCheck="true"
+            ></textarea>
+          </div>  
+          </div>
             </label>
 
             <br></br>
@@ -51,7 +153,6 @@ export default function ProtectiveAction({ formData, setFormData }) {
               rows={7}
               maxLength="550"
               className="masterText"
-              placeholder="Start Building a messages with dropdowns"
               style={{
                 width: "485px",
                 height: "218px",
@@ -64,8 +165,10 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 height: "218px",
               }}
               spellCheck="true"
-            ></p>
-
+            > 
+            {formData.message_from} {formData.impact_edit_text} {val}
+            </p>
+              <p align="right"> {charCount()} of 360 Characters Used</p>
            </div>
         </div>
         </div>

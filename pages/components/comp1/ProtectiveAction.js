@@ -13,10 +13,12 @@ export default function ProtectiveAction({ formData, setFormData }) {
     width: "300px",
   };
 
-  const messageStyle = {
-    fontSize: "1.5rem",
-    color: "#34517F",
-    margin: "1rem",
+  if(formData.protective_actions_edittext == ''){
+    formData.protective_actions_edittext = formData.hazard.protectiveaction[0].text;
+  }
+
+  const handleChange = (e) => {
+    setFormData({ ...formData, protective_actions_edittext:e.currentTarget.value });
   };
 
   return (
@@ -33,10 +35,10 @@ export default function ProtectiveAction({ formData, setFormData }) {
             </div>
             </div>
             </h6>
-            <label>
+            {/* <label>
                        <Example formData={formData} setFormData={setFormData}/>
-                    </label>
-            
+                    </label> */}
+                  <textarea name="postContent"  value = {formData.protective_actions_edittext} onChange={handleChange}/>
         </div>
             <div >
 
@@ -46,23 +48,19 @@ export default function ProtectiveAction({ formData, setFormData }) {
 
                     </label>
                     <p className="masterText" 
-                            
                             type="text"
                             rows={7}
                             maxLength='550'
-                            placeholder="Start Building a messages with dropdowns"
                             style={{ width: "inherit", 
                             fontSize:".9em",
                             width: "485px",
                             height: "218px",
                             backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
-
                         >
-                          {formData.preview_message} {formData.hazard.protectiveaction[0].text}
+                          {formData.preview_message} {formData.protective_actions_edittext}
                         </p>
-                        <p style={{justifySelf:"end"}}>{formData.preview_message.length + formData.hazard.protectiveaction[0].text.length +1} {` of 90 Characters Used `} </p>
+                        <p style={{justifySelf:"end"}}>{formData.preview_message.length + formData.protective_actions_edittext.length +1} {` of 90 Characters Used `} </p>
                 </div>
-               
             </div>
         </div>
         </div>

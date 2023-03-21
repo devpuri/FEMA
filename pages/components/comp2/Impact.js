@@ -9,11 +9,16 @@ export default function Impact({ formData, setFormData }){
   }else{
     text = formData.hazard_type_value.impact.filter(imp => (imp.timing == formData.hazard_radio_value || imp.timing =='all')).map(filteredImp => (filteredImp.text ));
   }
+
   const messageStyle = {
     fontSize: "1.5rem",
     color: "#34517F",
     margin: "1rem",
   };
+
+  if(formData.impact_edit_text == '')
+  { formData.impact_edit_text = text; } 
+  const handleChange = (e) => { setFormData({ ...formData, impact_edit_text:e.currentTarget.value }); };
 
   return (
     <div style={{display:"flex", flexDirection:"row",gap:"4rem", marginTop:"3rem"}}>
@@ -25,16 +30,7 @@ export default function Impact({ formData, setFormData }){
       <h6 style={messageStyle}> Impact page</h6>
       </div>
 
-
-
-        {formData.hazard_type_value.impact
-          .filter(
-            (imp) =>
-              imp.timing == formData.hazard_radio_value || imp.timing == "all"
-          )
-          .map((filteredImp) => (
-            <li>{filteredImp.text}</li>
-          ))}
+      <textarea name="postContent"  value = {formData.impact_edit_text} onChange={handleChange}/>
           
       </div>
 

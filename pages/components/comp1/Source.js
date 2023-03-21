@@ -5,8 +5,6 @@ import infoIcon from '../../../public/info_Icon.png' //Importing info icon
 import styles from "../../../styles/components.module.css" //Importing component styles
 
 export default function Source({ formData, setFormData }) {
-  const data = "This is data from Child Component to the Parent Component.";
-
 
   //sk-1 onchange event of source
   const messageChange = (e) => {
@@ -40,40 +38,9 @@ export default function Source({ formData, setFormData }) {
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
               <br></br>
               <br></br>
-              <select className={styles.sourceSelect} data-live-search="true" onChange={messageChange} value={formData.message_from}>
-              
-                <option value="Albany">Albany</option>
-                <option value="Belmont">Belmont</option>
-                <option value="Binghamton">Binghamton</option>
-                <option value="City of Houston">City of Houston</option>
-                <option value="Cortland">Cortland</option>
-                <option value="Buffalo">Buffalo</option>
-                <option value="Poughkeepsie">Poughkeepsie</option>
-                <option value="Boston">Boston</option>
-                <option value="Malone">Malone</option>
-                <option value="Delhi">Delhi</option>
-                <option value="Catskill">Catskill</option>
-                <option value="New jersey">New jersey</option>
-                <option value="	Rochester">Rochester</option>
-                <option value="Oakland">Oakland</option>
-                <option value="San Andreas">San Andreas</option>
-                <option value="Nevada City">Nevada City</option>
-                <option value="Santa Ana">Santa Ana</option>
-                <option value="San Bernardino and San Diego">
-                  San Bernardino and San Diego
-                </option>
-                <option value="Hollister">Hollister</option>
-                <option value="San Francisco">San Francisco</option>
-                <option value="Redwood City">Redwood City</option>
-                <option value="California">California</option>
-                <option value="Ohio">Ohio</option>
-                <option value="Jackson">Jackson</option>
-                <option value="Oroville">Oroville</option>
-                <option value="Sacramento county">Sacramento county</option>
-              </select>
+              <input className={styles.sourceSelect} onChange={messageChange} value={formData.message_from}/>
             </label>
           </Grid>
-
           <div className={styles.previewContainer}>
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview:{" "}
@@ -83,8 +50,6 @@ export default function Source({ formData, setFormData }) {
                 rows={7}
                 maxLength="180"
                 className="full_height_Width"
-                placeholder="Start Building a messages with dropdowns"
-                
                 style={{
                   width: "485px",
                   height: "218px",

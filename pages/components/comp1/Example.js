@@ -15,14 +15,24 @@ const Option = (props) => {
     </div>
   );
 };
-
 export default class Example extends Component {
   constructor(props) {
     super(props);
     this.state = {
-      optionSelected: null
+      textvalue: null
     };
+      if(this.props.formData.hazard.protectiveaction[0].text == ''){
+        this.state.textvalue = 'No Template Available';
+      }else{
+        this.state.textvalue = this.props.formData.hazard.protectiveaction[0].text;
+      }
+    
   }
+  handleChange = (selected) => {
+    this.setState({
+      textvalue: selected.value
+    });
+  };
   
 /*
   handleChange = (selected) => {
@@ -56,18 +66,9 @@ export default class Example extends Component {
     );
   }*/
   render() {
-   
-    let text ='';
-      if(this.props.formData.hazard.protectiveaction[0].text == ''){
-        text = 'No Template Available';
-      }else{
-        text = this.props.formData.hazard.protectiveaction[0].text;
-      }
-      // {this.props.formData.hazard.protectiveaction[0].text}
     return (
-      
       <div>
-        {text}
+      <input name="myInput" value = {this.state.textvalue} onChange={this.handleChange}/>
       </div>
     );
   }

@@ -37,6 +37,8 @@ function GetStepContent(step) {
     expiration_date: "",
     expiration_time: "",
     hazard_types: [],
+    impact_edit_text :"",
+    protective_actions_edit_text:""
   });
   dupdata = formData;
   switch (step) {

@@ -18,7 +18,7 @@ import nextArrow from "../public/nextArrow.svg"
 import backArrow from "../public/backArrow.svg"
 
 const steps = [
-  "ToastContainer source",
+  "source",
   "Hazard Info",
   "Protective Action",
   "Expiration",
@@ -34,6 +34,7 @@ function GetStepContent(step) {
     hazard_radio_value :'',
     hazard_type :'',
     protective_actions :[],
+    protective_actions_edittext:'',
     expiration_date:'',
     expiration_time:'',
     hazard_values:[],

@@ -11,8 +11,6 @@ import styles from "../../../styles/components.module.css";
 export default function Hazard({ formData, setFormData }) {
   const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
-  const [langList, setLangList] = useState([]);
-  //const [link, setLink] = useState("");
 
   //sk -1 handle change event of the country dropdown
   const handleCountryChange = (obj) => {
@@ -25,17 +23,16 @@ export default function Hazard({ formData, setFormData }) {
     });
   };
 
-  const [buttonText, setButtonText] = useState(" ");
 
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
-    setFormData({ ...formData, hazard_type_value: obj });
+    setFormData({ ...formData, hazard_type_value: obj,impact_edit_text :"" });
   };
   // sk-1 handle change event of the  hazard radio value
   const handleHazardChange = (obj) => {
     var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value });
+    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value,impact_edit_text :"" });
   };
 
   // generate the link when both dropdowns are selected
@@ -46,8 +43,6 @@ export default function Hazard({ formData, setFormData }) {
   }, [country, lang]);
 
   // above this code change
-
-  const [value, setValue] = useState(null);
 
   return (
     <div>
@@ -74,8 +69,7 @@ export default function Hazard({ formData, setFormData }) {
                 <br></br>
                 <Select
                   placeholder="Select Category"
-                  color="#34517F"
-                  styles={{ color: "#34517F" }}
+                  styles={{ color: "white" }}
                   value={formData.hazard_category}
                   options={data}
                   onChange={handleCountryChange}
@@ -102,6 +96,7 @@ export default function Hazard({ formData, setFormData }) {
                 <br></br>
                 <Select
                   placeholder="Select Type"
+                  styles={{ color: "white" }}
                   value={formData.hazard_type_value}
                   options={formData.hazard_types}
                   onChange={handleLanguageChange}
@@ -202,18 +197,15 @@ export default function Hazard({ formData, setFormData }) {
             </div>
           </div>
         </div>
-
         <div className={styles.hazardPreview} textAlign="center">
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview: 
             </label>
-
             <p
               type="text"
               rows={7}
               maxLength="180"
               className="masterText"
-              placeholder="Start Building a messages with dropdowns"
               style={{
                 width: "485px",
                 height: "218px",

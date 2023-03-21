@@ -46,36 +46,7 @@ const messageChange = (e) => {
                     <label style={{fontWeight:"500", fontSize:"1.1rem"}}>
                         <br></br>
                         <br></br>
-                        <select style={mystyle} data-live-search="true" onChange={messageChange} value={formData.message_from}>
-                            <option selected value = "Select an option">Select an option</option>
-                            <option value="Albany" >Albany</option>
-                            <option value="Belmont">Belmont</option>
-                            <option value="Binghamton">Binghamton</option>
-                            <option value="City of Houston">City of Houston</option>
-                            <option value="Cortland">Cortland</option>
-                            <option value="Buffalo">Buffalo</option>
-                            <option value="Poughkeepsie" >Poughkeepsie</option>
-                            <option value="Boston">Boston</option>
-                            <option value="Malone">Malone</option>
-                            <option value="Delhi">Delhi</option>
-                            <option value="Catskill">Catskill</option>
-                            <option value="New jersey">New jersey</option>
-                            <option value="	Rochester" >Rochester</option>
-                            <option value="Oakland">Oakland</option>
-                            <option value="San Andreas">San Andreas</option>
-                            <option value="Nevada City">Nevada City</option>
-                            <option value="Santa Ana">Santa Ana</option>
-                            <option value="San Bernardino and San Diego">San Bernardino and San Diego</option>
-                            <option value="Hollister" >Hollister</option>
-                            <option value="San Francisco">San Francisco</option>
-                            <option value="Redwood City">Redwood City</option>
-                            <option value="California">California</option>
-                            <option value="Ohio">Ohio</option>
-                            <option value="Jackson">Jackson</option>
-                            <option value="Oroville" >Oroville</option>
-                            <option value="Sacramento county">Sacramento county</option>
-
-                        </select>
+                        <input style={mystyle} onChange={messageChange} value={formData.message_from}/>
                     </label>
                     
                 </Grid>
@@ -84,16 +55,12 @@ const messageChange = (e) => {
               <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
                 Message preview:{" "}
               </label>
-
-
               <div>
               <p
                 type="text"
                 rows={7}
                 maxLength="180"
                 className="full_height_Width"
-                value ={formData.message_from}
-                placeholder="Start Building a messages with dropdowns"
                 style={{
                   width: "485px",
                   height: "218px",
@@ -104,6 +71,7 @@ const messageChange = (e) => {
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
+                {formData.message_from}
               </p>  
               <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
               </div>

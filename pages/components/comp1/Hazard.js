@@ -11,8 +11,7 @@ import styles from "../../../styles/components.module.css";
 export default function Hazard({ formData, setFormData }) {
   const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
-  //const [langList, setLangList] = useState([]);
-  //const [link, setLink] = useState("");
+
 
   // handle change event of the country dropdown
   const handleCountryChange = (obj) => {
@@ -22,17 +21,15 @@ export default function Hazard({ formData, setFormData }) {
     setFormData({ ...formData, hazard_type: obj, hazard_values: obj["htype"] });
   };
 
-  const [buttonText, setButtonText] = useState(" ");
-
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
-    setFormData({ ...formData, hazard: obj });
+    setFormData({ ...formData, hazard: obj,protective_actions_edittext :'' });
   };
   // handle change event of the hazard radio
   const handleHazardChange = (obj) => {
     var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value });
+    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :''});
   };
   // generate the link when both dropdowns are selected
   useEffect(() => {
@@ -53,28 +50,6 @@ export default function Hazard({ formData, setFormData }) {
             <h6>
             What is the threat, hazard, or event that is leading to this alert/warning being issued?
             </h6>
-          
-          {/* <div className="tooltip" style={{ marginLeft: "20px" }}>
-            <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-            <div className="tooltipText">
-              NOTE: This is the text to include in the info box. It will likely be a
-              short paragraph of guidance directing the user what to do next or
-              things to consider while making message creation choices
-=======
-            <div className={styles.hazardHeading}>
-              <h7>
-                What is the threat, hazard, or event that is leading to this
-                alert/warning being issued?
-              </h7>
-
-              {/* <div className="tooltip" style={{ marginLeft: "20px" }}>
-              <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
-              <div className="tooltipText">
-                NOTE: This is the text to include in the info box. It will likely be a
-                short paragraph of guidance directing the user what to do next or
-                things to consider while making message creation choices
-              </div>
-            </div> */}
             </div>
 
           <div className={styles.hazardAndType}>
@@ -232,7 +207,6 @@ export default function Hazard({ formData, setFormData }) {
             rows={7}
             maxLength="180"
             className="full_height_Width"
-            placeholder="Start Building a messages with dropdowns"
             style={{
               width: "485px",
               height: "218px",
