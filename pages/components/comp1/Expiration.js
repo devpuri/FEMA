@@ -3,6 +3,9 @@ import Calendar from 'react-calendar'
 import styles from "../../../styles/components.module.css"
 import infoIcon from "../../../public/info_Icon.png";
 import Image from 'next/image'
+import TimePicker from "rc-time-picker";
+import 'rc-time-picker/assets/index.css';
+import Button from 'react-bootstrap/Button';
 
 export default function Expiration({ formData, setFormData }){
 
@@ -11,6 +14,8 @@ export default function Expiration({ formData, setFormData }){
         color: '#34517F',
         margin:"1rem"
     }
+    const [time,setTime] = React.useState();
+
     //sk-1 onchange event Date Change
     const onChangeDate = e => {
         const newDate = new Date(e);
@@ -22,6 +27,18 @@ export default function Expiration({ formData, setFormData }){
         setFormData({ ...formData, expiration_time : e.target.value });
         
     };
+
+    const onChange = e => {
+        setFormData({ ...formData, expiration_time : e==null?'':e.format('LT') });
+        setTime(e==null?'':e.format('LT'))
+      };
+
+      const onClickPrimary = e =>{
+        setFormData({ ...formData, expiration_time : '',expiration_date : ''});
+        setTime('');
+
+      }
+
     function charCount(){
 
         var text = formData.preview_message +' '+ formData.hazard.protectiveaction[0].text +' ' +(formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US'))+'-' + (formData.expiration_time != '' && formData.expiration_time);
@@ -51,8 +68,18 @@ export default function Expiration({ formData, setFormData }){
                     </div>
 
                     <div style={{ display: "flex", alignContent: "center", justifyContent: "center"}}>
-                        <input type="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)} />
-                    </div>
+<div>
+                    <p>Selected Time: {time || '-'}</p>
+      <TimePicker
+        placeholder="Select Time"
+        use12Hours
+        showSecond={false}
+        focusOnOpen={true}
+        format="hh:mm A"
+        onChange={onChange}
+      />
+      <Button variant="primary" onClick = {onClickPrimary}>Clear Date and Time</Button>{ ' '}
+                    </div>                    </div>
                     <br></br>
                 </div>
 
