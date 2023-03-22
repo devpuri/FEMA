@@ -56,7 +56,7 @@ export default function Hazard({ formData, setFormData }) {
             <div className={styles.hazardType}>
               <label>
                 Hazard Category:
-                <div className="tooltip" style={{ padding: "0px 0 0 20px", margin: " 10px 0 0 0" }}>
+                <div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <Image
                     alt="N/A"
                     style={{ width: "21px" }}
@@ -109,16 +109,16 @@ export default function Hazard({ formData, setFormData }) {
 
           <div className={styles.hazardTime}>
             <div className={styles.hazardTimeMainLabel}>
-            <div className={styles.HazardTimeHeading}>The Hazard:
-            <div className="tooltip" style={{ marginLeft: "1rem" }}>
-                  <Image
-                    alt="N/A"
-                    style={{ width: "21px" }}
-                    src={infoIcon}
-                  ></Image>
-                  <div className="tooltipText">
-                    NOTE: Select the Hazard timing
-                  </div>
+              <div className={styles.HazardTimeHeading}>The Hazard:
+                <div className="tooltip" style={{ marginLeft: ".5rem" }}>
+                    <Image
+                      alt="N/A"
+                      style={{ width: "21px" }}
+                      src={infoIcon}
+                    ></Image>
+                    <div className="tooltipText">
+                      NOTE: Select the Hazard timing
+                    </div>
                 </div>
                 </div>
             <form>
@@ -169,9 +169,53 @@ export default function Hazard({ formData, setFormData }) {
                Is happening / Has happened
               </label>
 
-              
+              <input
+                type="radio"
+                value="isHappening"
+                id="isHappening"
+                name="gender"
+                checked={formData.hazard_radio_value === "isHappening"}
+                onChange={handleHazardChange}
+              />
+              <label
+                style={{
+                  margin: "0px 10px",
+                  padding: "9px 10px",
+                  borderRadius: "5px",
+                  border: "solid .2px",
+                  borderColor: "#34517F",
+                  color: "#34517F",
+                  backgroundColor: "#fff",
+                  fontSize: ".9rem",
+                }}
+                htmlFor="isHappening"
+              >
+                Is Happening
+              </label>
 
-             
+              <input
+                type="radio"
+                value="before"
+                id="before"
+                name="gender"
+                checked={formData.hazard_radio_value === "before"}
+                onChange={handleHazardChange}
+              />
+              <label
+                style={{
+                  margin: "0px 10px",
+                  padding: "9px 10px",
+                  borderRadius: "5px",
+                  border: "solid .2px",
+                  borderColor: "#34517F",
+                  color: "#34517F",
+                  backgroundColor: "#fff",
+                  fontSize: ".9rem",
+                }}
+                htmlFor="before"
+              >
+                About to happen
+                </label>
                 </form>
             </div>
           </div>

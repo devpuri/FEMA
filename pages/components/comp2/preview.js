@@ -87,7 +87,7 @@ export default function Preview() {
                     }}
                     spellCheck="true"
                   >
-                    kjbnkj
+                    kjnbk
                   </p>
                 </div>
               </div>

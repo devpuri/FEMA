@@ -1,19 +1,21 @@
-.sourceMaingrid{
+.sourceMaingrid {
   margin-top: 3rem;
-    display: flex;
-    gap: 15%;
-    
-  }
+  display: flex;
+  gap: 15%;
 
-.headingContainer{
-    margin-top: 3.5rem;
-    margin-left: 1rem;
 }
-.previewContainer{
-    display: grid;
-    justify-items: center;
+
+.headingContainer {
+  margin-top: 3.5rem;
+  margin-left: 1rem;
 }
-.sourceSelect{
+
+.previewContainer {
+  display: grid;
+  justify-items: center;
+}
+
+.sourceSelect {
   border: 1px solid #34517F;
   border-radius: 3px;
   color: #34517F;
@@ -25,49 +27,101 @@
 
 /* hazard page */
 
-@media screen and (min-width: 1230px) {
-  
-  .hazardHeading{
-      font-size: 1.4rem;
-      color: #34517F;
-      text-align: center;
+@media screen and (min-width: 1360px) {
+
+  .hazardHeading {
+    font-size: 1.4rem;
+    color: #34517F;
+    text-align: center;
   }
-  .hazardMainContainer{
+
+  .hazardMainContainer {
     display: grid;
     margin-top: 3rem;
     grid-template-columns: 2fr 1.3fr;
-    grid-column-gap: 5rem;
+    grid-column-gap: 4rem;
   }
 
-  .hazardContainer{
+  .hazardContainer {
     display: grid;
     grid-template-rows: 6rem 14rem 3rem;
     margin-top: 3rem;
   }
 
-  .hazardAndType{
+  .hazardAndType {
     display: flex;
     flex-direction: row;
+    gap: 1rem;
   }
 
-  .hazardAndType{
+  .hazardAndType {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-column-gap: 6rem;
   }
 
-  .hazardTimeMainLabel{
-    font-size:1.1rem;
+  .hazardTimeMainLabel {
+    font-size: 1.1rem;
     color: #34517F;
     text-align: center;
     padding: 1rem 0 0rem 0;
     display: flex;
     flex-direction: row;
   }
-  .HazardTimeHeading{
-    padding-right: 2rem;
+
+  .HazardTimeHeading {
+    padding-right: 1rem;
   }
-  .hazardPreview{
+
+  .hazardPreview {
+    display: grid;
+    grid-template-rows: auto auto auto;
+    justify-items: center;
+    align-content: baseline;
+  }
+}
+
+@media screen and (max-width: 1360px) {
+  .hazardHeading {
+    font-size: 1.4rem;
+    color: #34517F;
+    text-align: center;
+  }
+
+  .hazardMainContainer {
+    display: grid;
+    margin-top: 3rem;
+    grid-template-columns: 2fr 1.3fr;
+    grid-column-gap: 2rem;
+  }
+
+  .hazardContainer {
+    display: grid;
+    grid-template-rows: 6rem 14rem 3rem;
+    margin-top: 3rem;
+  }
+
+  .hazardAndType {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+
+  .hazardTimeMainLabel {
+    font-size: 1.1rem;
+    color: #34517F;
+    text-align: center;
+    padding: 1rem 0 0rem 0;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .HazardTimeHeading {
+    padding-right: 1rem;
+  }
+
+  .hazardPreview {
     display: grid;
     grid-template-rows: auto auto auto;
     justify-items: center;
@@ -77,57 +131,45 @@
 
 @media screen and (max-width: 1230px) {
 
-  .hazardHeading{
+  .hazardHeading {
     font-size: 1.4rem;
     color: #34517F;
-}
-.hazardMainContainer{
-  display: grid;
-  margin-top: 3rem;
-  grid-template-columns: 2fr 1.3fr;
-  grid-column-gap: 5rem;
-}
+  }
 
-.hazardContainer{
-  display: grid;
-  grid-template-rows: 5rem 17rem 3rem;
-}
 
-.hazardAndType{
-  display: flex;
-  flex-direction: row;
-}
+  .hazardContainer {
+    display: grid;
+    grid-template-rows: 5rem 14rem 3rem;
+  }
 
-.hazardAndType{
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  grid-column-gap: 7rem;
-}
 
-.hazardTimeMainLabel{
-  font-size:1.1rem;
-  color: #34517F;
-  text-align: center;
-  padding: 1rem 0 0rem 0;
-  display: flex;
-  flex-direction: column;
-}
-.HazardTimeHeading{
-  margin-bottom: 1rem;
-}
-
-}
-@media screen and (max-width: 1100px) {
-  
-  .hazardMainContainer{
+  .hazardTimeMainLabel {
+    font-size: 1.1rem;
+    color: #34517F;
+    text-align: center;
+    padding: 1rem 0 0rem 0;
     display: flex;
     flex-direction: column;
   }
 
-  .hazardAndType{
+  .HazardTimeHeading {
+    margin-bottom: 1rem;
+  }
+
+}
+
+@media screen and (max-width: 1100px) {
+
+  .hazardMainContainer {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .hazardAndType {
     height: 5rem;
   }
-  .hazardContainer{
+
+  .hazardContainer {
     display: grid;
     grid-template-rows: 5rem 7rem 7rem;
   }
@@ -135,50 +177,55 @@
 }
 
 
-.protectiveActionHeading{
-    margin: 2rem 0 0 0;
+.protectiveActionHeading {
+  margin: .5rem 0 0 0;
 }
 
-.protectiveActionMain{
+.protectiveActionMain {
   margin-top: 3rem;
-    display: grid;
-    grid-template-columns: 2fr 1fr;
-    gap: 2rem;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
 }
 
-.expirationMain{
+.expirationMain {
   display: grid;
   grid-template-columns: 2fr 1fr;
 }
-  
-  @media screen and (max-width: 1100px) {
-    .sourceMaingrid{
-      display: grid;
-      grid-row: 10rem 10rem;
-      height: 7rem;
-      margin: 2rem 0;
-    }
-    .headingContainer{
-      margin-top: 2rem;
-    }
-    Grid .previewContainer{
-      display: grid;
-      grid-row: 20rem 5rem;
-    }
-    .messagePrev{
-        margin-top: 2rem;
-        margin-bottom: 1rem;
-    }
-    .protectiveActionMain{
-        display: flex;
-        flex-direction: column;
-        align-items: center;
 
-    }
-    div .expirationMain{
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-
-    }
+@media screen and (max-width: 1100px) {
+  .sourceMaingrid {
+    display: grid;
+    grid-row: 10rem 10rem;
+    height: 7rem;
+    margin: 2rem 0;
   }
+
+  .headingContainer {
+    margin-top: 2rem;
+  }
+
+  Grid .previewContainer {
+    display: grid;
+    grid-row: 20rem 5rem;
+  }
+
+  .messagePrev {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .protectiveActionMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+
+  div .expirationMain {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+  }
+}
