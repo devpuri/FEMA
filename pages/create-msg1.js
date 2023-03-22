@@ -7,6 +7,7 @@ import Hazard from "./components/comp1/Hazard";
 import Source from "./components/comp1/Source";
 import Expiration from "./components/comp1/Expiration";
 import Edit from "./components/comp1/Edit";
+import Preview from "./components/comp1/Preview";
 import ProtectiveAction from "./components/comp1/ProtectiveAction";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -19,11 +20,13 @@ import backArrow from "../public/backArrow.svg";
 import Link from 'next/link';
 
 const steps = [
-  "source",
+  "Source",
   "Hazard Info",
   "Protective Action",
   "Expiration",
   "Edit & Finalize",
+  "Preview"
+
 ];
 
 var dupdata = [];
@@ -54,6 +57,8 @@ function GetStepContent(step) {
       return <Expiration formData={formData} setFormData={setFormData} />;
     case 4:
       return <Edit formData={formData} setFormData={setFormData} />;
+    case 5:
+      return <Preview formData={formData} setFormData={setFormData} />;
     default:
       throw new Error("Unknown step");
   }
@@ -171,17 +176,11 @@ function CreateMsg2({ props }) {
           className="NextStep"
           style={{ alignSelf: "center", marginLeft: ".5rem" }}
         >
-          {activeStep === steps.length - 1 ? (
-            <Link href="/components/preview">
-              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem"}}>
-                <p style={{textAlign:"center", color:"#fff"}}>Preview</p>
-              </div>
-            </Link>
-          ) : (
+          {
             <Button onClick={handleNext}>
               <Image src={nextArrow} height={30} width={30} />
             </Button>
-          )}
+          }
         </div>
       </div>
       <ToastContainer />
@@ -201,3 +200,16 @@ function CreateMsg2({ props }) {
 }
 
 export default withAuthenticator(CreateMsg2);
+
+
+// {activeStep === steps.length - 1 ? (
+//   <Link href="/components/preview">
+//     <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem"}}>
+//       <p style={{textAlign:"center", color:"#fff"}}>Preview</p>
+//     </div>
+//   </Link>
+// ) : (
+//   <Button onClick={handleNext}>
+//     <Image src={nextArrow} height={30} width={30} />
+//   </Button>
+// )}

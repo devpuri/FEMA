@@ -41,9 +41,9 @@ export default function Expiration({ formData, setFormData }){
 
     function charCount(){
 
-        var text = formData.preview_message +' '+ formData.hazard.protectiveaction[0].text +' ' +(formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US'))+'-' + (formData.expiration_time != '' && formData.expiration_time);
+        var text = formData.preview_message +' '+ formData.protective_actions_edittext +' ' +(formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US'))+'-' + (formData.expiration_time != '' && formData.expiration_time);
         var charLength = text.length;
-      return charLength;
+        return charLength;
 
     }
     return (
@@ -101,10 +101,8 @@ export default function Expiration({ formData, setFormData }){
                     height:"218px",
                     backgroundColor:"#E5E5E5", border:"none", padding:"1.5rem", borderRadius:".5rem", boxShadow: '-3px 5px 6px -2px rgba(0,0,0,0.30)', }}
                     spellCheck="true">       
-                             {formData.preview_message} {formData.hazard.protectiveaction[0].text} {formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US')}-{formData.expiration_time != '' && formData.expiration_time}
+                             {formData.preview_message} {formData.protective_actions_edittext} {formData.expiration_date != '' && new Date(formData.expiration_date).toLocaleDateString('en-US')}-{formData.expiration_time != '' && formData.expiration_time}
                         </p>
-                       
-                    
                         <p style={{justifySelf:"end"}}> {charCount()}{` of 90 Characters Used `} </p>
                 </div>
             </div>

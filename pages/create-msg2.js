@@ -6,6 +6,7 @@ import Source from "./components/comp2/Source";
 import Expiration from "./components/comp2/Expiration";
 import Edit from "./components/comp2/Edit";
 import ProtectiveAction from "./components/comp2/ProtectiveAction";
+import Preview from "./components/comp2/Preview";
 import Button from "@mui/material/Button";
 import Stepper from "@mui/material/Stepper";
 import Step from "@mui/material/Step";
@@ -17,12 +18,13 @@ import backArrow from "../public/backArrow.svg"
 import "react-toastify/dist/ReactToastify.css";
 
 const steps = [
-  "Message source",
+  "Source",
   "Hazard Info",
   "Impact Statement",
   "Protective Action",
   "Expiration",
   "Edit & Finalize",
+  "Preview"
 ];
 var dupdata = [];
 
@@ -53,7 +55,9 @@ function GetStepContent(step) {
     case 4:
       return <Expiration formData={formData} setFormData={setFormData} />;
     case 5:
-      return <Edit />;
+      return <Edit formData={formData} setFormData={setFormData} />;
+    case 6:
+        return <Preview formData={formData} setFormData={setFormData} />;
     default:
       throw new Error("Unknown step");
   }

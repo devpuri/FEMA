@@ -9,6 +9,7 @@ export default function Impact({ formData, setFormData }){
   }else{
     text = formData.hazard_type_value.impact.filter(imp => (imp.timing == formData.hazard_radio_value || imp.timing =='all')).map(filteredImp => (filteredImp.text ));
   }
+<<<<<<< Updated upstream
 
   const messageStyle = {
     fontSize: "1.5rem",
@@ -31,6 +32,16 @@ export default function Impact({ formData, setFormData }){
   return (
     <div style={{display:"flex", flexDirection:"row",gap:"4rem", marginTop:"3rem"}}>
       <div className="impactStatementHeading">
+=======
+  if(formData.impact_edit_text == ''){
+    formData.impact_edit_text = text;
+  }
+  const handleChange = (e) => {
+    setFormData({ ...formData, impact_edit_text:e.currentTarget.value });
+  };
+  return (
+    <div>
+>>>>>>> Stashed changes
       <div className={styles.protectiveActionHeading}>
       <h6 style={messageStyle}> Impact page</h6>
       </div>
@@ -65,6 +76,10 @@ export default function Impact({ formData, setFormData }){
             <p align="right">{charCount()}{` of 360 Charachter Used`}</p>
            </div>
       </div>
+<<<<<<< Updated upstream
+=======
+      <textarea name="postContent"  value = {formData.impact_edit_text} onChange={handleChange}/>
+>>>>>>> Stashed changes
     </div>
   );
 }

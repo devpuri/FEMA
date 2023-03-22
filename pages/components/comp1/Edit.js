@@ -13,23 +13,28 @@ import { createMessage } from "../../../src/graphql/mutations";
 import styles from "../../../styles/Edit.module.css";
 import dynamic from "next/dynamic";
 
-const SimpleMDE = dynamic(() => import("react-simplemde-editor"), {
-  ssr: false,
-});
-import "easymde/dist/easymde.min.css";
+
 
 const initialState = { state: "" };
 
 function Edit({ formData, setFormData }) {
-  var text =
+  var text ="";
+  if(formData.final_text_edit == ""){
+    text =
     formData.preview_message +
     " " +
-    formData.hazard.protectiveaction[0].text +
+    formData.protective_actions_edittext +
     " " +
     (formData.expiration_date != "" &&
       new Date(formData.expiration_date).toLocaleDateString("en-US")) +
     "-" +
     (formData.expiration_time != "" && formData.expiration_time);
+    formData.final_text_edit = text;
+  }else{
+    text = formData.final_text_edit;
+
+  }
+   
   const [count, setCount] = useState(text.length);
   const [editText, setEditText] = useState(text);
 
@@ -37,36 +42,34 @@ function Edit({ formData, setFormData }) {
     setEditText(obj.target.value);
     setCount(obj.target.value.length);
     setFormData({ ...formData, final_text_edit: obj.target.value });
-    //setMsg({...msg,[obj.target.name]: obj.target.value});
-    //console.log(formData);
-    alert(editText);
+
   };
 
-  const [msg, setMsg] = useState(initialState);
-  console.log(msg);
-  const { state } = msg;
-  const router = useRouter();
+  // const [msg, setMsg] = useState(initialState);
+  // console.log(msg);
+  // const { state } = msg;
+  // const router = useRouter();
 
-  function onChange(e) {
-    setMsg(() => ({
-      ...msg,
-      [e.target.name]: e.target.value,
-    }));
-  }
+  // function onChange(e) {
+  //   setMsg(() => ({
+  //     ...msg,
+  //     [e.target.name]: e.target.value,
+  //   }));
+  // }
   //state=editText;
-  async function createNewMsg() {
-    if (!state) return;
-    const id = uuid();
-    msg.id = id;
-    console.log(msg);
+  // async function createNewMsg() {
+  //   if (!state) return;
+  //   const id = uuid();
+  //   msg.id = id;
+  //   console.log(msg);
 
-    await API.graphql({
-      query: createMessage,
-      variables: { input: msg },
-      authMode: "AMAZON_COGNITO_USER_POOLS",
-    });
-    //router.push(`/msgs/${id}`);
-  }
+  //   await API.graphql({
+  //     query: createMessage,
+  //     variables: { input: msg },
+  //     authMode: "AMAZON_COGNITO_USER_POOLS",
+  //   });
+  //   //router.push(`/msgs/${id}`);
+  // }
   return (
     <div>
       <div className={styles.editMainDiv}>
@@ -81,16 +84,17 @@ function Edit({ formData, setFormData }) {
             </div>
           </h6>
           <br></br>
-          <div className={styles.editPreviewDiv}>
+          {/* <div className={styles.editPreviewDiv}>
             <SimpleMDE
               value={msg.state}
               onChange={(value) => setMsg({ ...msg, state: value })}
             />
-          </div>
+          </div> */}
+          <textarea name="postContent"  value = {editText} onChange={handleTextChange}/>
           <p style={{ justifySelf: "end" }}> {count} of 90 Characters Used </p>
           <br></br>
           <br></br>
-          <div>
+          {/* <div>
             <button
               type="button"
               className="mb-4 bg-blue-600 text-white 
@@ -99,7 +103,7 @@ function Edit({ formData, setFormData }) {
             >
               Update message
             </button>{" "}
-          </div>
+          </div> */}
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
