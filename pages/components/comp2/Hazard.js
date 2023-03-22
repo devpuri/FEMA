@@ -122,6 +122,29 @@ export default function Hazard({ formData, setFormData }) {
                 </div>
                 </div>
             <form>
+            <input
+            type="radio"
+            value="before"
+            id="before"
+            name="gender"
+            checked={formData.hazard_radio_value === "before"}
+            onChange={handleHazardChange}
+          />
+          <label
+            style={{
+              margin: "0px 10px",
+              padding: "9px 10px",
+              borderRadius: "5px",
+              border: "solid .2px",
+              borderColor: "#34517F",
+              color: "#34517F",
+              backgroundColor: "#fff",
+              fontSize: ".9rem",
+            }}
+            htmlFor="before"
+          >
+            About to happen
+            </label>
               <input
                 type="radio"
                 value="after"
@@ -143,56 +166,12 @@ export default function Hazard({ formData, setFormData }) {
                 }}
                 htmlFor="after"
               >
-                Has happened
+               Is happening / Has happened
               </label>
 
-              <input
-                type="radio"
-                value="isHappening"
-                id="isHappening"
-                name="gender"
-                checked={formData.hazard_radio_value === "isHappening"}
-                onChange={handleHazardChange}
-              />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                htmlFor="isHappening"
-              >
-                Is Happening
-              </label>
+              
 
-              <input
-                type="radio"
-                value="before"
-                id="before"
-                name="gender"
-                checked={formData.hazard_radio_value === "before"}
-                onChange={handleHazardChange}
-              />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                htmlFor="before"
-              >
-                About to happen
-                </label>
+             
                 </form>
             </div>
           </div>
