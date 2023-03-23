@@ -19,7 +19,33 @@ const initialState = { state: "" };
 
 function Edit({ formData, setFormData }) {
 
+  var text ="";
+  if(formData.final_text_edit == ""){
+    text =
+    formData.message_from +
+    " " +
+    formData.impact_edit_text +
+    " " +formData.protective_actions_edit_text
+    +" "+
+    (formData.expiration_date != "" &&
+      new Date(formData.expiration_date).toLocaleDateString("en-US")) +
+    " " +
+    (formData.expiration_time != "" && formData.expiration_time);
+    formData.final_text_edit = text;
+  }else{
+    text = formData.final_text_edit;
+
+  }
    
+  const [count, setCount] = useState(text.length);
+  const [editText, setEditText] = useState(text);
+
+  const handleTextChange = (obj) => {
+    setEditText(obj.target.value);
+    setCount(obj.target.value.length);
+    setFormData({ ...formData, final_text_edit: obj.target.value });
+
+  };
 
   // const [msg, setMsg] = useState(initialState);
   // console.log(msg);
@@ -83,7 +109,7 @@ function Edit({ formData, setFormData }) {
               maxLength="180"
               className="full_height_Width"
               placeholder="Start Building a messages with dropdowns"
-              value={"editText"}
+              value = {editText} onChange={handleTextChange}
               style={{
                 backgroundColor: "#F8F8F8",
               }}
@@ -91,7 +117,7 @@ function Edit({ formData, setFormData }) {
             </textarea>
                         
           </div>
-          <p style={{ justifySelf: "start", marginTop:".5rem" }}> {"Count"} of 90 Characters Used </p>
+          <p style={{ justifySelf: "start", marginTop:".5rem" }}> {count} of 360 Characters Used </p>
           <br></br>
           <br></br>
           {/* <div>
@@ -132,7 +158,7 @@ function Edit({ formData, setFormData }) {
               }}
               spellCheck="true"
             >
-              iuhhhhhxiu
+              {editText}
             </p>
           </div>
         </div>

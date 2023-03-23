@@ -40,7 +40,8 @@ function GetStepContent(step) {
     expiration_time: "",
     hazard_types: [],
     impact_edit_text :"",
-    protective_actions_edit_text:""
+    protective_actions_edit_text:"",
+    final_text_edit:""
   });
   dupdata = formData;
   switch (step) {
@@ -161,13 +162,11 @@ function CreateMsg2({ props }) {
         </div>
 
         <div className="NextStep" style={{alignSelf:"center", marginLeft:".5rem"}}>
-          <Button onClick={handleNext} >
-            {activeStep === steps.length - 1 ? (
+          {activeStep != steps.length - 1 && (
+            <Button onClick={handleNext}>
               <Image src={nextArrow} height={30} width={30} />
-            ) : (
-              <Image src={nextArrow} height={30} width={30} />
-            )}
-          </Button>
+            </Button>
+          )}
         </div> 
 
       </div>

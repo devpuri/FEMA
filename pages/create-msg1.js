@@ -177,10 +177,12 @@ function CreateMsg2({ props }) {
           style={{ alignSelf: "center", marginLeft: ".5rem" }}
         >
           {
+           
+           activeStep != steps.length - 1 && (
             <Button onClick={handleNext}>
               <Image src={nextArrow} height={30} width={30} />
             </Button>
-          }
+          )}
         </div>
       </div>
       <ToastContainer />

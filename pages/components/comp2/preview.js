@@ -3,7 +3,7 @@ import { Grid } from "@mui/material";
 import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
 
-export default function Preview() {
+export default function Preview({ formData, setFormData }) {
   return (
     <div style={{ margin: "1rem" }}>
       <Grid container spacing={2}>
@@ -54,9 +54,11 @@ export default function Preview() {
                     width: "287px",
                   }}
                 >
+                    <a href="/create-msg1">
                   <p style={{ textAlign: "center", color: "#fff" }}>
-                    Copy 90-Character WEA Message to Clipboard
+                    Go to 90-Character WEA Message to Clipboard
                   </p>
+                  </a>
                 </div>
                 <Image
                   // width={"25%"}
@@ -87,7 +89,6 @@ export default function Preview() {
                     }}
                     spellCheck="true"
                   >
-                    kjnbk
                   </p>
                 </div>
               </div>
@@ -135,7 +136,7 @@ export default function Preview() {
                     }}
                     spellCheck="true"
                   >
-                    kjbnkj
+                      {formData.final_text_edit}
                   </p>
                 </div>
               </div>

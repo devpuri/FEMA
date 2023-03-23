@@ -46,7 +46,7 @@ export default function Expiration({ formData, setFormData }) {
       " " +
       (formData.expiration_date != "" &&
         new Date(formData.expiration_date).toLocaleDateString("en-US")) +
-      "-" +
+      " " +
       (formData.expiration_time != "" && formData.expiration_time);
     var charLength = text.length;
     return charLength;
@@ -161,8 +161,7 @@ export default function Expiration({ formData, setFormData }) {
         >
           {formData.preview_message} {formData.protective_actions_edittext}{" "}
           {formData.expiration_date != "" &&
-            new Date(formData.expiration_date).toLocaleDateString("en-US")}
-          -{formData.expiration_time != "" && formData.expiration_time}
+            new Date(formData.expiration_date).toLocaleDateString("en-US")} {formData.expiration_time != "" && formData.expiration_time}
         </p>
         <p style={{ justifySelf: "end" }}>
           {" "}

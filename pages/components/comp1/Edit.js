@@ -27,7 +27,7 @@ function Edit({ formData, setFormData }) {
     " " +
     (formData.expiration_date != "" &&
       new Date(formData.expiration_date).toLocaleDateString("en-US")) +
-    "-" +
+    " " +
     (formData.expiration_time != "" && formData.expiration_time);
     formData.final_text_edit = text;
   }else{
