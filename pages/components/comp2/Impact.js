@@ -54,7 +54,7 @@ export default function Impact({ formData, setFormData }) {
           <h6 style={messageStyle}> Impact page</h6>
         </div>
         <textarea
-          style={{width:"100%", marginLeft: "2rem", height:"100%",}}
+          style={{width:"100%", marginLeft: "1rem", height:"100%",}}
           name="postContent"
           value={formData.impact_edit_text}
           onChange={handleChange}

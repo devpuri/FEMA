@@ -57,7 +57,7 @@ const Navbar = () => {
               alt="Picture of the author"
             />
             <span className="text-xl text-white tracking-wide">
-              Message Design Dashboard Prototype
+              FEMA Message Design Dashboard Prototype
             </span>
           </p>
         </Link>

@@ -1,13 +1,13 @@
 .editMainDiv{
-    display: grid;
-    grid-template-columns: auto auto;
+    width: 100%;
+    display: flex;
+    margin-top: 2rem;
+    gap: 20%;
 }
 
 .editLeftDiv{
-    text-align: center;
-    margin-top: 3rem; 
+    margin-top: 1rem; 
     display: grid;
-    justify-content: center;
 }
 
 .editPreviewDiv{
@@ -21,5 +21,4 @@
 .editHeading{
     font-size: 1.5rem;
     color: #34517F;
-    margin: 1rem;
 }

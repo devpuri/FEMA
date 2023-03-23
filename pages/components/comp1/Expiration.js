@@ -53,7 +53,7 @@ export default function Expiration({ formData, setFormData }) {
   }
   return (
     <div className={styles.expirationMain}>
-      <div style={{ marginTop: "6rem" }}>
+      <div style={{ marginTop: "3rem" }}>
         <div
           style={{
             display: "flex",
@@ -90,13 +90,22 @@ export default function Expiration({ formData, setFormData }) {
         <div
           style={{
             display: "flex",
-            alignContent: "center",
-            justifyContent: "center",
+            width:"100%",
+            flexDirection:"row",
+            flexWrap:"wrap",
+            justifyContent:"center",
+            alignItems:"center",
+            gap: "2rem",
+            marginTop:"1rem"
           }}
         >
-          <div>
+          <div style={{textAlign:"center", marginBottom:"10px"}}>
             <p>Selected Time: {time || "-"}</p>
+            </div>
+
+            <div style={{display:"flex", flexDirection:"column"}}>
             <TimePicker
+            style={{width:"150px", marginBottom:"1rem"}}
               placeholder="Select Time"
               use12Hours
               showSecond={false}
@@ -104,11 +113,14 @@ export default function Expiration({ formData, setFormData }) {
               format="hh:mm A"
               onChange={onChange}
             />
-            <Button variant="primary" onClick={onClickPrimary}>
+            <Button style={{fontSize:".9em", width:"150px" ,backgroundColor:"#34517F", padding:"5px 5px", borderRadius:".3rem" ,color:"white", fontWeight:"lighter"}} variant="primary" onClick={onClickPrimary}>
               Clear Date and Time
             </Button>{" "}
-          </div>{" "}
+
+          </div>
         </div>
+
+        
         <br></br>
       </div>
 

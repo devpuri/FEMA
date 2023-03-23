@@ -90,7 +90,26 @@ function Edit({ formData, setFormData }) {
               onChange={(value) => setMsg({ ...msg, state: value })}
             />
           </div> */}
-          <textarea name="postContent"  value = {editText} onChange={handleTextChange}/>
+          <div style={{
+                marginBottom: "-5px",
+                width: "40rem",
+                backgroundColor: "#F8F8F8",
+                padding: "1.5rem",
+                borderRadius: ".2rem",
+                borderWidth:"1px",
+                border:"none",
+                borderLeft:"5px solid #34517F",
+                boxShadow:"none"
+              }}>
+          <textarea 
+              type="text"
+              rows={7}
+              style={{
+                backgroundColor: "#F8F8F8",
+                width:"100%"
+              }}
+              name="postContent"  value = {editText} onChange={handleTextChange}/>
+          </div>
           <p style={{ justifySelf: "end" }}> {count} of 90 Characters Used </p>
           <br></br>
           <br></br>
@@ -108,13 +127,13 @@ function Edit({ formData, setFormData }) {
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
           <Image
-            style={{ margin: "0 0 0 15rem" }}
+            style={{ margin: "0 0 0 " }}
             width={"55%"}
             // width="200px"
             src={iPhone}
             alt="Picture of the author"
           />
-          <div style={{ position: "absolute", top: "260px", left: "268px" }}>
+          <div style={{ position: "absolute", top: "255px", left: "28px" }}>
             <p
               className="masterText"
               type="text"

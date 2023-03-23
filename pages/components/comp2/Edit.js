@@ -47,7 +47,6 @@ function Edit({ formData, setFormData }) {
   //   //router.push(`/msgs/${id}`);
   // }
   return (
-    <div>
       <div className={styles.editMainDiv}>
         <div className={styles.editLeftDiv}>
           <h6 className={styles.editHeading}>
@@ -66,6 +65,17 @@ function Edit({ formData, setFormData }) {
               onChange={(value) => setMsg({ ...msg, state: value })}
             />
           </div> */}
+          <div style={{
+                marginBottom: "-5px",
+                width: "40rem",
+                backgroundColor: "#F8F8F8",
+                padding: "1.5rem",
+                borderRadius: ".2rem",
+                borderWidth:"1px",
+                border:"none",
+                borderLeft:"5px solid #34517F",
+                boxShadow:"none"
+              }}>
           <textarea
               color="white"
               type="text"
@@ -75,17 +85,13 @@ function Edit({ formData, setFormData }) {
               placeholder="Start Building a messages with dropdowns"
               value={"editText"}
               style={{
-                marginBottom: "-5px",
-                width: "inherit",
                 backgroundColor: "#F8F8F8",
-                border: "none",
-                padding: "1.5rem",
-                borderRadius: ".2rem",
-                borderLeftColor: "#34517F",
               }}
             >
             </textarea>
-          <p style={{ justifySelf: "end" }}> {"count"} of 90 Characters Used </p>
+                        
+          </div>
+          <p style={{ justifySelf: "start", marginTop:".5rem" }}> {"Count"} of 90 Characters Used </p>
           <br></br>
           <br></br>
           {/* <div>
@@ -102,13 +108,11 @@ function Edit({ formData, setFormData }) {
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
           <Image
-            style={{ margin: "0 0 0 15rem" }}
-            width={"55%"}
-            // width="200px"
+            // style={{width:"100%"}}
             src={iPhone}
             alt="Picture of the author"
           />
-          <div style={{ position: "absolute", top: "260px", left: "268px" }}>
+          <div style={{ position: "absolute", top: "260px", left: "30px" }}>
             <p
               className="masterText"
               type="text"
@@ -116,10 +120,9 @@ function Edit({ formData, setFormData }) {
               maxLength="550"
               placeholder="Start Building a messages with dropdowns"
               style={{
-                width: "inherit",
                 fontSize: ".75em",
-                height: "135px",
-                width: "265.5px",
+                height: "123px",
+                width: "270px",
                 lineHeight: "1.3em",
                 backgroundColor: "#E5E5E5",
                 border: "none",
@@ -134,7 +137,6 @@ function Edit({ formData, setFormData }) {
           </div>
         </div>
       </div>
-    </div>
   );
 }
 export default Edit;
