@@ -67,7 +67,7 @@ input[type=time]::-webkit-datetime-edit-ampm-field {
   padding: 19px;
 }
 input:focus{ 
-  background-color: black;
+  background-color: rgb(229, 229, 229);
 }
 
 /* 'X' button for resetting/clearing time */

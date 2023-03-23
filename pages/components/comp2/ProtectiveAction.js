@@ -1,6 +1,6 @@
 import * as React from "react";
 import Grid from "@mui/material/Grid";
-import Example from "./Example";
+import infoIcon from "../../../public/info_Icon.png";
 import styles from "../../../styles/components.module.css";
 var checked = [];
 var text = [];
@@ -23,7 +23,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
     ) {
       const c = formData.hazard_type_value.protectiveaction[t];
       if (c.timing == formData.hazard_radio_value || c.timing == "all") {
-        data.push({ value: c.text, label: c.text, id: i++ });
+        data.push({ value: c.text, label: c.text, id: i++ ,Note: c.note });
         checked.push(false);
         text.push(null);
       }
@@ -33,6 +33,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
         value: "No Template Option Available",
         label: "No Template Option Available",
         id: 0,
+        note: null,
       });
     }
 
@@ -57,6 +58,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
     setIsChecked(checked);
     setTextField(text);
     var option = "";
+    console.log(formData);
     for (var k = 0; k < text.length; k++) {
       if (text[k] != null) {
         option = option + " " + text[k];
@@ -98,7 +100,16 @@ export default function ProtectiveAction({ formData, setFormData }) {
                       value={number.value}
                       onChange={handleChange}
                     />
-                    <label for={number.id}>{number.value}</label>
+                    <label for={number.id}>{number.value}  
+                    {number.Note != 'null'?<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+                  <p style={{color:"red"}}>Note</p>
+                  <div className="tooltipText">
+                    NOTE: {number.Note}
+                  </div>
+                </div>
+                :''}
+
+                    </label>
                   </div>
                 ))}
               </div>
