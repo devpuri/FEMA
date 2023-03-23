@@ -33,7 +33,7 @@ export default function Preview({ formData, setFormData }) {
 
             <div style={{ marginTop: "3rem" }}></div>
 
-            <br></br>
+            {/* <br></br> */}
 
             <div
               className="EditPreviewDiv"
@@ -64,7 +64,7 @@ export default function Preview({ formData, setFormData }) {
                   // width={"25%"}
                   width="20px"
                   src={iPhone}
-                  alt="Picture of the author"
+                  alt="Cell Phone Image"
                 />
                 <div
                   style={{ position: "absolute", top: "388px", left: "30px" }}
@@ -108,10 +108,10 @@ export default function Preview({ formData, setFormData }) {
                   </p>
                 </div>
                 <Image
-                  // width={"25%"}
-                  width="20px"
-                  src={iPhone}
-                  alt="Picture of the author"
+                 // width={"25%"}
+                 width="20px"
+                 src={iPhone}
+                 alt="Cell Phone Image"
                 />
                 <div
                   style={{ position: "absolute", top: "388px", left: "30px" }}
@@ -165,6 +165,11 @@ export default function Preview({ formData, setFormData }) {
             </h1>
             <hr />
           </div>
+          <Grid item xs={8}>
+              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Furture Resources</p> 
+
+              </Grid>
+          
         </Grid>
       </Grid>
     </div>

@@ -1,5 +1,6 @@
 import * as React from "react";
 import Grid from "@mui/material/Grid";
+import Image from "next/image"; //Importing image component
 import infoIcon from "../../../public/info_Icon.png";
 import styles from "../../../styles/components.module.css";
 var checked = [];
@@ -83,7 +84,31 @@ export default function ProtectiveAction({ formData, setFormData }) {
         <Grid>
           <div className={styles.protectiveActionHeading}>
             <h6 style={messageStyle}>
-              What protective actions do you want to recommend?
+              What protective action(s) do you want to recommend?
+              <div className="tooltip" style={{ marginLeft: "20px" }}>
+              <Image
+                  alt="Info icon"
+                  style={{ width: "21px" }}
+                  src={infoIcon}
+                ></Image>
+                <div className="tooltipText" 
+                style= {{ fontSize: ".7em", 
+                 width: "440px",
+                 bottom: "100%",
+                 left: "50%",
+                  }}>
+                  Select the protective action(s) people
+                  should take to protect themselves. If 
+                  different actions are relevant to different
+                  populations, use the editing box to
+                  identify who should take the action.  
+                  Example: persons in the area should 
+                  shelter in place; persons outside of 
+                  the area should stay away.  Include 
+                  the time when those actions should 
+                  be completed. 
+                </div>
+                </div>
             </h6>
           </div>
           <br></br>
@@ -113,34 +138,40 @@ export default function ProtectiveAction({ formData, setFormData }) {
                   </div>
                 ))}
               </div>
-              <div style={{textAlign:"center"}}>
-                <label>Make your selections</label>
+              <div style={{textAlign:"left"}}>
+                <label>Edit to customize the recommended protective action. Edit text found between [brackets].</label>
               </div>
-              <div>
+              
+              <div
+               style={{
+               width: "80%",
+               height: "15rem",
+               fontSize: ".85em",
+               backgroundColor: "#F8F8F8",
+               padding: "1.5rem",
+               borderRadius: ".2rem",
+               borderWidth:"1px",
+               border:"none",
+               borderLeft:"5px solid #34517F",
+              }}>
                 <textarea
-                  rows={3}
-                  maxLength="550"
-                  value={val}
-                  className="masterText"
-                  onChange={handleChangeText}
                   style={{
-                    width: "100%",
-                    height: "110px",
-                    fontSize: ".85em",
                     backgroundColor: "#F8F8F8",
-                    padding: "1.5rem",
-                    borderRadius: ".2rem",
-                    borderLeftColor: "#34517F",
+                    width: "100%",
+                    height: "100%",
                   }}
+                  value={val}
+                  className="postContent"
+                  onChange={handleChangeText}
                   spellCheck="true"
-                ></textarea>
+                />
               </div>
             </div>
-          </label>
+            </label>
 
           <br></br>
           <br></br>
-
+          {/* </div> */}
           
         </Grid>
 

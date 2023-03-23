@@ -54,7 +54,7 @@ const Navbar = () => {
             <Image
               style={{ width: "50px", margin: "0 1rem 0 0" }}
               src={DSHSeal}
-              alt="Picture of the author"
+              alt="Picture of the Logo"
             />
             <span className="text-xl text-white tracking-wide">
               FEMA Message Design Dashboard Prototype
@@ -94,7 +94,7 @@ const Navbar = () => {
                   Dashboard
                 </Link>
                 <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="/profile">
-                  Profile
+                  Settings
                 </Link>
                 <Link className={styles.navItem} href="/" onClick={signOut}>
                   Sign Out
@@ -109,9 +109,9 @@ const Navbar = () => {
               </div>
             )}
             {!signedUser &&
-              [["Sign In", "/profile"]].map(([title, url], index) => (
-                <Link style={{ marginLeft: "1rem" }} href={url} key={index}>
-                  <p className="rounded-lg px-3 py-2 text-slate-700 font-medium hover:bg-slate-100 hover:text-slate-900">
+              [["Sign In", "/dashboard"]].map(([title, url], index) => (
+                <Link style={{ marginLeft: "1rem" }} href={url} key={index} >
+                  <p className="navbar_navItem__5nzdf">
                     {title}
                   </p>
                 </Link>

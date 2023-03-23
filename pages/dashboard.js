@@ -1,4 +1,4 @@
-
+import { withAuthenticator, AmplifySignOut } from "@aws-amplify/ui-react";
 import { Grid } from "@mui/material";
 import { useState, useEffect } from "react";
 import { API,  graphqlOperation } from "aws-amplify";
@@ -43,6 +43,10 @@ function Dashboard(){
               <h1 style={{textAlign:"center", color:"#005287", fontSize:"1.3rem"}}>Resources</h1>
               <hr />
             </div>
+            <Grid item xs={8}>
+              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Furture Resources</p> 
+
+              </Grid>
           </Grid>
   
           <Grid item xs={9}>
@@ -54,24 +58,26 @@ function Dashboard(){
             <Grid container spacing={7} alignItems="center" justifyContent="center" >
               <Grid item xs={4}>
                <a href="/create-msg1">
-                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "287px"}}>
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
                     <p style={{textAlign:"center", color:"#fff"}}>Create New 90-Character WEA</p>
                   </div>
               </a> 
               </Grid>
               <Grid item xs={4}>
                 <a href="/create-msg2">
-                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "287px"}}>
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
                     <p href="/Firstpage" style={{textAlign:"center", color:"#fff"}}>Create New 360-Character WEA</p>
                   </div>
                 </a>
               </Grid>
+              
           </Grid>
           <br></br>
           <br></br>
           <br></br>
   
-          <h4 style={{fontWeight:200}}>Previously sent out WEA messages</h4>
+          <h4 style={{textAlign:"center", color:"#005287", fontSize:"1.3rem"}}> 
+          Examples for previously created WEA messages</h4>
           <br></br>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
@@ -82,13 +88,13 @@ function Dashboard(){
               <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
 
               </Grid>
-              <Grid item xs={3}>
+              {/* <Grid item xs={3}>
               <a href="/editdash">
               <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
                 <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
               </div>
           </a> 
-            </Grid>
+            </Grid> */}
           </Grid>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
@@ -98,11 +104,11 @@ function Dashboard(){
               <Grid item xs={8}>
               <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
               </Grid>
-              <Grid item xs={3}>
+              {/* <Grid item xs={3}>
               <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
                 <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
               </div>
-            </Grid>
+            </Grid> */}
           </Grid>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
@@ -144,5 +150,5 @@ function Dashboard(){
     );
   };
   
-  export default Dashboard;
+  export default withAuthenticator(Dashboard);
   

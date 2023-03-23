@@ -1,3 +1,5 @@
+import Image from "next/image"; //Importing image component
+import infoIcon from "../../../public/info_Icon.png"; //Importing info icon
 import * as React from "react";
 
 import styles from "../../../styles/components.module.css";
@@ -48,14 +50,40 @@ export default function Impact({ formData, setFormData }) {
         gridTemplateColumns:"2fr 1fr",
         gap: "4rem",
         marginTop: "3rem",
-      }}
-    >
+      }}>
       <div className="impactStatementHeading">
         <div className={styles.protectiveActionHeading}>
-          <h6 style={messageStyle}> Impact page</h6>
+          <h6 style={messageStyle}>Edit to customize the recommended hazard impact statement</h6>
+          <div className="tooltip" style={{ marginLeft: "20px" }}>
+                <Image
+                  alt="Information Icon"
+                  style={{ width: "21px" }}
+                  src={infoIcon}
+                ></Image>
+                <div className="tooltipText" style={{ fontSize: ".7em" }}>
+                  What is the most important action people at greatest risk
+                  should take to protect themselves
+                </div>
+              </div>
         </div>
+         <div
+            style={{
+              width: "80%",
+              height: "15rem",
+              fontSize: ".85em",
+              backgroundColor: "#F8F8F8",
+              padding: "1.5rem",
+              borderRadius: ".2rem",
+              borderWidth:"1px",
+              border:"none",
+              borderLeft:"5px solid #34517F",
+            }}>
         <textarea
-          style={{width:"100%", marginLeft: "1rem", height:"100%",}}
+          style={{
+              backgroundColor: "#F8F8F8",
+              width: "100%",
+              height: "100%",
+            }}
           name="postContent"
           value={formData.impact_edit_text}
           onChange={handleChange}
@@ -68,6 +96,8 @@ export default function Impact({ formData, setFormData }) {
                   </div>
                 </div>)
                 :''}
+          </div>  
+          {/* added div */}
       </div>
       <div className="impactStatementPreview">
         <div

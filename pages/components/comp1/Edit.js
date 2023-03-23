@@ -79,7 +79,7 @@ function Edit({ formData, setFormData }) {
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText" style={{fontSize:".7em"}}>
-                Check the message to confirm that you have a complete message.
+              Check the message to confirm that you have a complete message. Remove any remaining [brackets], and edit as necessary.  
               </div>
             </div>
           </h6>
@@ -126,14 +126,23 @@ function Edit({ formData, setFormData }) {
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
+        <div
+                  style={{
+                    backgroundColor: "#005287",
+                    margin: "0 0 1rem 1rem",
+                    padding: "2rem",
+                    borderRadius: ".5rem",
+                    width: "287px",
+                  }}
+                >
+             </div>     
           <Image
-            style={{ margin: "0 0 0 " }}
-            width={"55%"}
-            // width="200px"
+            // width={"25%"}
+            width="20px"
             src={iPhone}
-            alt="Picture of the author"
+            alt="Cell Phone Image"
           />
-          <div style={{ position: "absolute", top: "255px", left: "28px" }}>
+          <div style={{ position: "absolute", top: "388px", left: "30px" }}>
             <p
               className="masterText"
               type="text"
@@ -150,6 +159,7 @@ function Edit({ formData, setFormData }) {
                 border: "none",
                 paddingRight: ".5rem",
                 paddingLeft: "1rem",
+                top: "8px",
                 borderRadius: "0",
               }}
               spellCheck="true"

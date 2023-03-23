@@ -80,7 +80,7 @@ function Edit({ formData, setFormData }) {
             <div className="tooltip" style={{ marginLeft: "20px" }}>
               <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText" style={{fontSize:".7em"}}>
-                Check the message to confirm that you have a complete message.
+                Check the message to confirm that you have a complete message. Remove any remaining [brackets], and edit as necessary.  
               </div>
             </div>
           </h6>
@@ -103,18 +103,13 @@ function Edit({ formData, setFormData }) {
                 boxShadow:"none"
               }}>
           <textarea
-              color="white"
-              type="text"
-              rows={7}
-              maxLength="180"
-              className="full_height_Width"
-              placeholder="Start Building a messages with dropdowns"
-              value = {editText} onChange={handleTextChange}
-              style={{
-                backgroundColor: "#F8F8F8",
-              }}
-            >
-            </textarea>
+               type="text"
+               rows={7}
+               style={{
+                 backgroundColor: "#F8F8F8",
+                 width:"100%"
+               }}
+               name="postContent"  value = {editText} onChange={handleTextChange}/>
                         
           </div>
           <p style={{ justifySelf: "start", marginTop:".5rem" }}> {count} of 360 Characters Used </p>
@@ -133,10 +128,20 @@ function Edit({ formData, setFormData }) {
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
+        <div
+                  style={{
+                    backgroundColor: "#005287",
+                    margin: "0 0 1rem 1rem",
+                    padding: "2rem",
+                    borderRadius: ".5rem",
+                    width: "287px",
+                  }}
+                >
+             </div>
           <Image
             // style={{width:"100%"}}
             src={iPhone}
-            alt="Picture of the author"
+            alt="Cell Phone Image"
           />
           <div style={{ position: "absolute", top: "260px", left: "30px" }}>
             <p

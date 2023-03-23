@@ -49,7 +49,7 @@ export default function Hazard({ formData, setFormData }) {
       <div className={styles.hazardMainContainer}>
         <div className={styles.hazardContainer}>
           <div className={styles.hazardHeading}>
-            <h7>What is the event/thing that precipitated the warning?</h7>
+            <h7>What is the threat, hazard, or event that is leading to this alert/warning being issued?</h7>
           </div>
 
           <div className={styles.hazardAndType}>

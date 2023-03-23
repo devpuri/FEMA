@@ -22,7 +22,7 @@ function Profile() {
             className='text-3xl font-semibold tracking-wide
                 mt-6'
           >
-            Profile
+            Example Settings Page
           </h1>
           <h1 className='font-medium text-gray-500 my-2'>
             Username: {user.username}

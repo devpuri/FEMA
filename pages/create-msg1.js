@@ -24,7 +24,7 @@ const steps = [
   "Hazard Info",
   "Protective Action",
   "Expiration",
-  "Edit & Finalize",
+  "Edit & Review",
   "Preview"
 
 ];

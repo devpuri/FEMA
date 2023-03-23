@@ -43,15 +43,15 @@ console.log(formData);
                 margin: "3rem 0 1rem 0",
               }}
             >
-              Which protective action do you want to recommend?
+              Edit to customize the recommended protective action.
               <div className="tooltip" style={{ marginLeft: "20px" }}>
                 <Image
-                  alt="N/A"
+                  alt="Info icon"
                   style={{ width: "21px" }}
                   src={infoIcon}
                 ></Image>
                 <div className="tooltipText" style={{ fontSize: ".7em" }}>
-                  Select the most important action people at greatest risk
+                  What is the most important action people at greatest risk
                   should take to protect themselves
                 </div>
               </div>

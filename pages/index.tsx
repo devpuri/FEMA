@@ -39,11 +39,11 @@ export default function Home() {
             flexDirection: "row",
           }}>
 
-            <p style={{ width: "35rem", textAlign: "center", fontSize: "1.05em", fontFamily: "Playfair Display" }}>
+            <p style={{ width: "35rem", textAlign: "left", fontSize: "1.05em", fontFamily: "Playfair Display" }}>
               The Messsage Design Dashboard (MDD) Prototype helps you write a wireless emergency alert using a database of message content that includes impacts/consequences and protective actions associated with specific hazards.
               <br />
               <br />
-              Select Log In located in top right of page to get started.
+              Select Sign In located in top right of page to get started.
             </p>
           </div>
 
@@ -105,7 +105,7 @@ export default function Home() {
               <br />
             </p>
             <p style={{ textAlign: "center" }}>
-              Select Log In located in top right of page to get started.
+              Select Sign In located in top right of page to get started.
             </p>
           </div>
 

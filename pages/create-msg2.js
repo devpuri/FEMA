@@ -23,7 +23,7 @@ const steps = [
   "Impact Statement",
   "Protective Action",
   "Expiration",
-  "Edit & Finalize",
+  "Edit & Review",
   "Preview"
 ];
 var dupdata = [];
