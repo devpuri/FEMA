@@ -12,7 +12,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
     fontFamily: "Arial",
     width: "300px",
   };
-
+console.log(formData);
   if (formData.protective_actions_edittext == "") {
     formData.protective_actions_edittext =
       formData.hazard.protectiveaction[0].text;
@@ -84,6 +84,14 @@ export default function ProtectiveAction({ formData, setFormData }) {
             />
             
             </div>
+            <br></br>
+        {formData.hazard.protectiveaction[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+                  <p style={{color:"red"}}>Note</p>
+                  <div className="tooltipText">
+                    NOTE: {formData.hazard.protectiveaction[0].note}
+                  </div>
+                </div>)
+                :''}
           </div>
           <div>
             <div className={styles.previewContainer} textAlign="center">

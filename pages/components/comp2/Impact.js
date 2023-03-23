@@ -32,6 +32,7 @@ export default function Impact({ formData, setFormData }) {
   }
   const handleChange = (e) => {
     setFormData({ ...formData, impact_edit_text: e.currentTarget.value });
+    console.log(formData);
   };
 
   function charCount() {
@@ -59,6 +60,14 @@ export default function Impact({ formData, setFormData }) {
           value={formData.impact_edit_text}
           onChange={handleChange}
         />
+        <br></br>
+        {formData.hazard_type_value.impact[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+                  <p style={{color:"red"}}>Note</p>
+                  <div className="tooltipText">
+                    NOTE: {formData.hazard_type_value.impact[0].note}
+                  </div>
+                </div>)
+                :''}
       </div>
       <div className="impactStatementPreview">
         <div
