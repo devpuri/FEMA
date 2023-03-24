@@ -2,6 +2,7 @@ import * as React from "react";
 import { Grid } from "@mui/material";
 import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
+// import Link from 'next/link';
 
 export default function Preview({ formData, setFormData }) {
   return (
@@ -38,7 +39,7 @@ export default function Preview({ formData, setFormData }) {
             <div
               className="EditPreviewDiv"
               style={{
-                display: "grid",
+                display: "Grid",
                 gridTemplateColumns: "1fr 1fr",
                 justifyItems:"center"
               }}

@@ -1,7 +1,7 @@
 import { withAuthenticator, AmplifySignOut } from "@aws-amplify/ui-react";
 import { Grid } from "@mui/material";
 import { useState, useEffect } from "react";
-import { API,  graphqlOperation } from "aws-amplify";
+// import { API,  graphqlOperation } from "aws-amplify";
 import { Auth } from "aws-amplify";
 import { listMessages, msgsByUsername } from "./../src/graphql/queries";
 

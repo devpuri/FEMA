@@ -2,7 +2,7 @@ import * as React from "react";
 import { Grid } from "@mui/material";
 import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
-import Link from 'next/link';
+// import Link from 'next/link';
 
 
 export default function Preview({ formData, setFormData }) {

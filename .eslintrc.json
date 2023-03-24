@@ -2,9 +2,7 @@
     "extends":["next"],
     "rules": {
         "@next/next/no-img-element": "off",
-        "react/no-children-prop": "off",
-        "eslint": {
-            "ignoreDuringBuilds": true
-        }
+        "react/no-children-prop": "off"
+        
     }
 }
