@@ -1,0 +1,14 @@
+{
+    "AppSyncApiName": "fema",
+    "DynamoDBBillingMode": "PAY_PER_REQUEST",
+    "DynamoDBEnableServerSideEncryption": false,
+    "AuthCognitoUserPoolId": {
+        "Fn::GetAtt": [
+            "authfema2cbdcca3",
+            "Outputs.UserPoolId"
+        ]
+    },
+    "AuthModeLastUpdated": "2022-12-27T17:49:09.339Z",
+    "S3DeploymentBucket": "amplify-fema-dev-105601-deployment",
+    "S3DeploymentRootKey": "amplify-appsync-files/f284dc5aedf289fca3a2f4abb1167729453790f3"
+}

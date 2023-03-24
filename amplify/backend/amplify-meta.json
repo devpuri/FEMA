@@ -41,7 +41,7 @@
         "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/auth/fema2cbdcca3-cloudformation-template.json",
         "logicalId": "authfema2cbdcca3"
       },
-      "lastPushTimeStamp": "2023-03-24T19:41:15.882Z",
+      "lastPushTimeStamp": "2023-03-24T20:08:24.400Z",
       "output": {
         "UserPoolId": "us-east-1_TE9RpNDvP",
         "AppClientIDWeb": "2pbkrhcmd1shkii1kc9ksvcamf",
@@ -58,7 +58,12 @@
     "amplifyhosting": {
       "service": "amplifyhosting",
       "providerPlugin": "awscloudformation",
-      "type": "manual"
+      "type": "manual",
+      "providerMetadata": {
+        "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/hosting/amplifyhosting-template.json",
+        "logicalId": "hostingamplifyhosting"
+      },
+      "lastPushTimeStamp": "2023-03-24T20:08:24.398Z"
     }
   }
 }
