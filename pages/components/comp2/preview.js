@@ -4,6 +4,7 @@ import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
 // import Link from 'next/link';
 
+
 export default function Preview({ formData, setFormData }) {
   return (
     <div style={{ margin: "1rem" }}>
