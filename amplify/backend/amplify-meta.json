@@ -52,7 +52,7 @@
         "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/api/cloudformation-template.json",
         "logicalId": "apifema"
       },
-      "lastPushTimeStamp": "2022-12-27T17:55:22.844Z",
+      "lastPushTimeStamp": "2023-03-24T19:37:54.595Z",
       "lastPushDirHash": "nub5dUj6PhvrQTuLiQ4eDYyGwZk="
     }
   },
@@ -84,7 +84,7 @@
         "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/auth/fema2cbdcca3-cloudformation-template.json",
         "logicalId": "authfema2cbdcca3"
       },
-      "lastPushTimeStamp": "2022-12-27T17:55:20.309Z",
+      "lastPushTimeStamp": "2023-03-24T19:37:54.596Z",
       "output": {
         "UserPoolId": "us-east-1_TE9RpNDvP",
         "AppClientIDWeb": "2pbkrhcmd1shkii1kc9ksvcamf",
@@ -95,6 +95,13 @@
         "UserPoolName": "fema2cbdcca3_userpool_2cbdcca3"
       },
       "lastPushDirHash": "ghNIAAVik5RsVBbPc2KMkn9jW5c="
+    }
+  },
+  "hosting": {
+    "amplifyhosting": {
+      "service": "amplifyhosting",
+      "providerPlugin": "awscloudformation",
+      "type": "manual"
     }
   }
 }

@@ -17,6 +17,12 @@
       },
       "auth": {
         "fema2cbdcca3": {}
+      },
+      "hosting": {
+        "amplifyhosting": {
+          "appId": "d350rnvfih7esm",
+          "type": "manual"
+        }
       }
     }
   }
