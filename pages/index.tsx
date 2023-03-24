@@ -13,7 +13,7 @@ export default function Home() {
 
   const [msgs, setMsgs] = useState([]);
 
-  useEffect(() => {
+  /* useEffect(() => {
     fetchMsgs();
   }, []);
 
@@ -22,7 +22,7 @@ export default function Home() {
       query: listMessages
     });
     setMsgs(msgData.data.listMessages.items)
-  }
+  } */
 
   return (
     <div>
@@ -146,12 +146,13 @@ export default function Home() {
 
       </div>
 
-      {
+      {/* {
         msgs.map((message, index) => (
           <p key={index}>{message.firstName}</p>
 
         ))
-      }<footer style={{ position: "fixed", bottom: "0", backgroundColor: "#005287", height: "6.5rem", width: "100%", marginTop: "10.3rem", color: "white", padding: "1rem" }}>
+      } */}
+      <footer style={{ position: "fixed", bottom: "0", backgroundColor: "#005287", height: "6.5rem", width: "100%", marginTop: "10.3rem", color: "white", padding: "1rem" }}>
         <Grid container>
 
 

@@ -1,5 +1,5 @@
 import * as React from "react";
-import Example from "./Example";
+// import Example from "./Example";
 import Image from "next/image"; //Importing image component
 import infoIcon from "../../../public/info_Icon.png"; //Importing info icon
 import styles from "../../../styles/components.module.css"; //Importing component styles

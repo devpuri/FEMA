@@ -39,7 +39,7 @@ const messageChange = (e) => {
                   <Image alt = "N/A" style={{ width: "21px" }} src={infoIcon}></Image>
   
                   <div className="tooltipText" style={{fontSize:".7em"}}>
-                    Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating "This is a message from..."
+                    Select a familiar and trusted organization. If possible, spell out the name of the organization completely and avoid using an acronym.  You can eliminate unnecessary characters by just stating the name of the organization at the beginning of a message. For example, you do not have to begin a message by stating &apos;This is a message from...&apos;
                   </div>
                 </div>
               </h6>

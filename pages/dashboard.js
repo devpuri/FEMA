@@ -112,7 +112,7 @@ function Dashboard(){
           </Grid>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
-          <Grid item xs={1}>
+          {/* <Grid item xs={1}>
           {
             msgs.map((message , index)=> (
               <div>
@@ -120,8 +120,8 @@ function Dashboard(){
               </div>
             ))
           }
-              </Grid>
-          <Grid item xs={8}>
+              </Grid> */}
+          {/* <Grid item xs={8}>
           {
             msgs.map((message , index)=> (
               <div>
@@ -129,15 +129,15 @@ function Dashboard(){
               </div>
             ))
           }
-            </Grid>
-              <Grid item xs={3}>
+            </Grid> */}
+              {/* <Grid item xs={3}>
               {
                 msgs.map((message , index)=> (
                   <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
                   <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
                 </div>
                 ))
-              }</Grid>
+              }</Grid> */}
             
           </Grid>
           </div>
