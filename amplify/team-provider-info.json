@@ -12,9 +12,6 @@
       "AmplifyAppId": "d350rnvfih7esm"
     },
     "categories": {
-      "api": {
-        "fema": {}
-      },
       "auth": {
         "fema2cbdcca3": {}
       },

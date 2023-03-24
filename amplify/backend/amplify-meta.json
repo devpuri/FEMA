@@ -12,50 +12,7 @@
       "AmplifyAppId": "d350rnvfih7esm"
     }
   },
-  "api": {
-    "fema": {
-      "service": "AppSync",
-      "providerPlugin": "awscloudformation",
-      "dependsOn": [
-        {
-          "category": "auth",
-          "resourceName": "fema2cbdcca3",
-          "attributes": [
-            "UserPoolId"
-          ]
-        }
-      ],
-      "output": {
-        "authConfig": {
-          "defaultAuthentication": {
-            "authenticationType": "API_KEY",
-            "apiKeyConfig": {
-              "apiKeyExpirationDays": 365,
-              "apiKeyExpirationDate": "2023-12-27T17:48:46.382Z",
-              "description": "public api key"
-            }
-          },
-          "additionalAuthenticationProviders": [
-            {
-              "authenticationType": "AMAZON_COGNITO_USER_POOLS",
-              "userPoolConfig": {
-                "userPoolId": "authfema2cbdcca3"
-              }
-            }
-          ]
-        },
-        "GraphQLAPIIdOutput": "lvtfsgqhnbgjpgaepz25orihu4",
-        "GraphQLAPIEndpointOutput": "https://ascafe2fofb4diteji2yh25mja.appsync-api.us-east-1.amazonaws.com/graphql",
-        "GraphQLAPIKeyOutput": "da2-jnfb2bjp5naevn4q3zba2nhelm"
-      },
-      "providerMetadata": {
-        "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/api/cloudformation-template.json",
-        "logicalId": "apifema"
-      },
-      "lastPushTimeStamp": "2023-03-24T19:37:54.595Z",
-      "lastPushDirHash": "nub5dUj6PhvrQTuLiQ4eDYyGwZk="
-    }
-  },
+  "api": {},
   "auth": {
     "fema2cbdcca3": {
       "service": "Cognito",
@@ -84,7 +41,7 @@
         "s3TemplateURL": "https://s3.amazonaws.com/amplify-fema-dev-105601-deployment/amplify-cfn-templates/auth/fema2cbdcca3-cloudformation-template.json",
         "logicalId": "authfema2cbdcca3"
       },
-      "lastPushTimeStamp": "2023-03-24T19:37:54.596Z",
+      "lastPushTimeStamp": "2023-03-24T19:41:15.882Z",
       "output": {
         "UserPoolId": "us-east-1_TE9RpNDvP",
         "AppClientIDWeb": "2pbkrhcmd1shkii1kc9ksvcamf",
