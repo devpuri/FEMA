@@ -7,7 +7,7 @@ import Hazard from "./components/comp1/Hazard";
 import Source from "./components/comp1/Source";
 import Expiration from "./components/comp1/Expiration";
 import Edit from "./components/comp1/Edit";
-import Preview from "./components/comp1/preview";
+import Preview from "./components/comp1/Preview";
 import ProtectiveAction from "./components/comp1/ProtectiveAction";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";

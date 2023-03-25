@@ -36,7 +36,7 @@
     "react-time-picker": "^5.2.0",
     "react-toastify": "^9.1.1",
     "reactstrap": "^9.1.5",
-    "typescript": "^4.9.5",
+    "typescript": "^5.0.2",
     "uuid": "^9.0.0"
   },
   "devDependencies": {
