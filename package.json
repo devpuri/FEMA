@@ -13,7 +13,6 @@
     "@emotion/react": "^11.10.5",
     "@emotion/styled": "^11.10.5",
     "@mui/material": "^5.11.2",
-    "@next/font": "^13.2.1",
     "@progress/kendo-react-dropdowns": "^5.9.0",
     "@syncfusion/ej2-react-inputs": "^20.4.52",
     "@types/node": "^18.14.2",
