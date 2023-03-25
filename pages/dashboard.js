@@ -1,4 +1,5 @@
 import { withAuthenticator, AmplifySignOut } from "@aws-amplify/ui-react";
+import Link from "next/link";
 import { Grid } from "@mui/material";
 import { useState, useEffect } from "react";
 // import { API,  graphqlOperation } from "aws-amplify";
@@ -17,11 +18,11 @@ function Dashboard(){
     const  username2  = await Auth.currentAuthenticatedUser();
     console.log(username2.attributes.sub + "::"+ username2.username);
    // const msgData2 = await API.graphql(graphqlOperation(msgsByUsername, { username: username2.username }));
-   const msgData3 = await API.graphql({
+   /* const msgData3 = await API.graphql({
      query: msgsByUsername,
      variables: { username: username2.attributes.sub + "::"+ username2.username }   
     });
-    console.log(msgData3)
+    console.log(msgData3) */
 
     //  const msgData = await API.graphql({
     //   query: listMessages 
@@ -57,18 +58,18 @@ function Dashboard(){
   
             <Grid container spacing={7} alignItems="center" justifyContent="center" >
               <Grid item xs={4}>
-               <a href="/create-msg1">
+               <Link href="/create-msg1">
                   <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
                     <p style={{textAlign:"center", color:"#fff"}}>Create New 90-Character WEA</p>
                   </div>
-              </a> 
+              </Link> 
               </Grid>
               <Grid item xs={4}>
-                <a href="/create-msg2">
+                <Link href="/create-msg2">
                   <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
                     <p href="/Firstpage" style={{textAlign:"center", color:"#fff"}}>Create New 360-Character WEA</p>
                   </div>
-                </a>
+                </Link>
               </Grid>
               
           </Grid>

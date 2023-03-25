@@ -19,7 +19,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
 
     for (
       let t = 0;
-      t < formData.hazard_type_value.protectiveaction.length;
+      t < formData?.hazard_type_value.protectiveaction.length;
       t++
     ) {
       const c = formData.hazard_type_value.protectiveaction[t];

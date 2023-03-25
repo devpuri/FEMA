@@ -1,4 +1,5 @@
 import * as React from "react";
+import Link from "next/link";
 import { Grid } from "@mui/material";
 import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
@@ -56,11 +57,11 @@ export default function Preview({ formData, setFormData }) {
                     width: "287px",
                   }}
                 >
-                    <a href="/create-msg1">
+                    <Link href="/create-msg1">
                   <p style={{ textAlign: "center", color: "#fff" }}>
                     Go to 90-Character WEA Message to Clipboard
                   </p>
-                  </a>
+                  </Link>
                 </div>
                 <Image
                   // width={"25%"}
@@ -138,7 +139,7 @@ export default function Preview({ formData, setFormData }) {
                     }}
                     spellCheck="true"
                   >
-                      {formData.final_text_edit}
+                      {formData?.final_text_edit}
                   </p>
                 </div>
               </div>

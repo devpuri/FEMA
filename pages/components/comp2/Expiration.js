@@ -44,7 +44,7 @@ export default function Expiration({ formData, setFormData }) {
       " " +
       formData.protective_actions_edit_text +
       " " +
-      (formData.expiration_date != "" &&
+      (formData?.expiration_date != "" &&
         new Date(formData.expiration_date).toLocaleDateString("en-US")) +
       " " +
       (formData.expiration_time != "" && formData.expiration_time);
@@ -74,7 +74,7 @@ export default function Expiration({ formData, setFormData }) {
           <Calendar
             style={{ borderRadius: "2rem" }}
             onChange={(e) => onChangeDate(e)}
-            value={formData.expiration_date}
+            value={formData?.expiration_date}
           />
         </div>
         {/* <input type="time" id="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)} /> */}
@@ -145,7 +145,7 @@ export default function Expiration({ formData, setFormData }) {
         >
           {formData.message_from} {formData.impact_edit_text}{" "}
           {formData.protective_actions_edit_text}{" "}
-          {formData.expiration_date != "" &&
+          {formData?.expiration_date != "" &&
             new Date(formData.expiration_date).toLocaleDateString("en-US")} {formData.expiration_time != "" && formData.expiration_time}
         </p>
         <p align="right"> {charCount()} of 360 Characters Used</p>

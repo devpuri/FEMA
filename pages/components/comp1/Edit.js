@@ -6,12 +6,12 @@ import infoIcon from "../../../public/info_Icon.png";
 
 import { withAuthenticator } from "@aws-amplify/ui-react";
 import { useState, useRef } from "react";
-import { API, Storage } from "aws-amplify";
+/* import { API, Storage } from "aws-amplify";
 import { useRouter } from "next/router";
 import { v4 as uuid } from "uuid";
-import { createMessage } from "../../../src/graphql/mutations";
+import { createMessage } from "../../../src/graphql/mutations"; */
 import styles from "../../../styles/Edit.module.css";
-import dynamic from "next/dynamic";
+// import dynamic from "next/dynamic";
 
 
 

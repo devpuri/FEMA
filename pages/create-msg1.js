@@ -7,7 +7,7 @@ import Hazard from "./components/comp1/Hazard";
 import Source from "./components/comp1/Source";
 import Expiration from "./components/comp1/Expiration";
 import Edit from "./components/comp1/Edit";
-import Preview from "./components/comp1/Preview";
+import Preview from "./components/comp1/preview";
 import ProtectiveAction from "./components/comp1/ProtectiveAction";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -159,7 +159,7 @@ function CreateMsg2({ props }) {
         >
           {activeStep !== 0 && (
             <Button onClick={handleBack}>
-              <Image src={backArrow} height={30} width={30} />
+              <Image src={backArrow} height={30} width={30} alt="N/A" />
             </Button>
           )}
         </div>
@@ -180,7 +180,7 @@ function CreateMsg2({ props }) {
            
            activeStep != steps.length - 1 && (
             <Button onClick={handleNext}>
-              <Image src={nextArrow} height={30} width={30} />
+              <Image src={nextArrow} height={30} width={30} alt="N/A" />
             </Button>
           )}
         </div>

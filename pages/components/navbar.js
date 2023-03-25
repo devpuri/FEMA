@@ -99,13 +99,13 @@ const Navbar = () => {
                 <Link className={styles.navItem} href="/" onClick={signOut}>
                   Sign Out
                 </Link>
-                <Link
+                {/* <Link
                   href="javascript:void(0);"
                   class="icon"
                   onclick="myFunction()"
                 >
-                  <i class="fa fa-bars"></i>
-                </Link>
+                  <i className="fa fa-bars"></i>
+                </Link> */}
               </div>
             )}
             {!signedUser &&

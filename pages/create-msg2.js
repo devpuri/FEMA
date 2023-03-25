@@ -6,7 +6,7 @@ import Source from "./components/comp2/Source";
 import Expiration from "./components/comp2/Expiration";
 import Edit from "./components/comp2/Edit";
 import ProtectiveAction from "./components/comp2/ProtectiveAction";
-import Preview from "./components/comp2/Preview";
+import Preview from "./components/comp2/preview";
 import Button from "@mui/material/Button";
 import Stepper from "@mui/material/Stepper";
 import Step from "@mui/material/Step";
@@ -146,7 +146,7 @@ function CreateMsg2({ props }) {
         <div className="BackStep" style={{alignSelf:"center", marginRight:"2rem"}}>
           {activeStep !== 0 && (
             <Button onClick={handleBack}>
-              <Image src={backArrow} height={30} width={30} />
+              <Image src={backArrow} height={30} width={30} alt="Back Step" />
             </Button>
           )}
         </div>
@@ -164,7 +164,7 @@ function CreateMsg2({ props }) {
         <div className="NextStep" style={{alignSelf:"center", marginLeft:".5rem"}}>
           {activeStep != steps.length - 1 && (
             <Button onClick={handleNext}>
-              <Image src={nextArrow} height={30} width={30} />
+              <Image src={nextArrow} height={30} width={30} alt="Next Step"/>
             </Button>
           )}
         </div> 

@@ -4,14 +4,14 @@ import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
 import infoIcon from "../../../public/info_Icon.png";
 
-import { withAuthenticator } from "@aws-amplify/ui-react";
+// import { withAuthenticator } from "@aws-amplify/ui-react";
 import { useState, useRef } from "react";
-import { API, Storage } from "aws-amplify";
+/* import { API, Storage } from "aws-amplify";
 import { useRouter } from "next/router";
 import { v4 as uuid } from "uuid";
-import { createMessage } from "../../../src/graphql/mutations";
+import { createMessage } from "../../../src/graphql/mutations"; */
 import styles from "../../../styles/Edit.module.css";
-import dynamic from "next/dynamic";
+// import dynamic from "next/dynamic";
 
 
 
@@ -20,7 +20,7 @@ const initialState = { state: "" };
 function Edit({ formData, setFormData }) {
 
   var text ="";
-  if(formData.final_text_edit == ""){
+  if(formData?.final_text_edit == ""){
     text =
     formData.message_from +
     " " +
@@ -33,7 +33,7 @@ function Edit({ formData, setFormData }) {
     (formData.expiration_time != "" && formData.expiration_time);
     formData.final_text_edit = text;
   }else{
-    text = formData.final_text_edit;
+    text = formData?.final_text_edit;
 
   }
    

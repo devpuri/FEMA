@@ -1,5 +1,4 @@
 import * as React from "react";
-
 import { useState } from "react";
 import { useEffect } from "react";
 import Select from "react-select";
@@ -71,7 +70,7 @@ export default function Hazard({ formData, setFormData }) {
                   placeholder="Select Category"
                   color="#34517F"
                   styles={{ color: "#34517F" }}
-                  value={formData.hazard_type}
+                  value={formData?.hazard_type}
                   options={data}
                   onChange={handleCountryChange}
                   getOptionLabel={(x) => x.hcategory}
@@ -80,7 +79,7 @@ export default function Hazard({ formData, setFormData }) {
               </label>
             </div>
 
-            <div className={styles.hazard}>
+            <div className={styles?.hazard}>
               <label>
                 Hazard
                 <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>

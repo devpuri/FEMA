@@ -1,4 +1,5 @@
 import * as React from "react";
+import Link from "next/link";
 import { Grid } from "@mui/material";
 import iPhone from "../../../public/Iphone.png";
 import Image from "next/image";
@@ -104,11 +105,11 @@ export default function Preview({ formData, setFormData }) {
                     width: "287px",
                   }}
                 >
-                  <a href="/create-msg2">
+                  <Link href="/create-msg2">
                   <p style={{ textAlign: "center", color: "#fff" }}>
                     Go to 360-Character WEA Message
                   </p>
-      </a>
+      </Link>
                   
                 </div>
                 <Image

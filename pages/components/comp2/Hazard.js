@@ -70,7 +70,7 @@ export default function Hazard({ formData, setFormData }) {
                 <Select
                   placeholder="Select Category"
                   styles={{ color: "white" }}
-                  value={formData.hazard_category}
+                  value={formData?.hazard_category}
                   options={data}
                   onChange={handleCountryChange}
                   getOptionLabel={(x) => x.hcategory}
@@ -97,7 +97,7 @@ export default function Hazard({ formData, setFormData }) {
                 <Select
                   placeholder="Select Type"
                   styles={{ color: "white" }}
-                  value={formData.hazard_type_value}
+                  value={formData?.hazard_type_value}
                   options={formData.hazard_types}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
