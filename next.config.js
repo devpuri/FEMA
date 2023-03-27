@@ -15,5 +15,6 @@ const nextConfig = {
 
 module.exports = {
   distDir: 'build',
+  output: 'standalone',
 }
 // module.exports = nextConfig
