@@ -10,7 +10,10 @@ const nextConfig = {
     unoptimized: true,
     
   },
+  
 }
 
-
-module.exports = nextConfig
+module.exports = {
+  distDir: 'build',
+}
+// module.exports = nextConfig
