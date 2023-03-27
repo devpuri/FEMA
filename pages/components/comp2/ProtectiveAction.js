@@ -19,11 +19,11 @@ export default function ProtectiveAction({ formData, setFormData }) {
 
     for (
       let t = 0;
-      t < formData.hazard_type_value.protectiveaction.length;
+      t < formData?.hazard_type_value.protectiveaction.length;
       t++
     ) {
-      const c = formData.hazard_type_value.protectiveaction[t];
-      if (c.timing == formData.hazard_radio_value || c.timing == "all") {
+      const c = formData?.hazard_type_value.protectiveaction[t];
+      if (c.timing == formData?.hazard_radio_value || c.timing == "all") {
         data.push({ value: c.text, label: c.text, id: i++ ,Note: c.note });
         checked.push(false);
         text.push(null);
@@ -74,7 +74,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
   };
   function charCount() {
     var text =
-      formData.message_from + " " + formData.impact_edit_text + " " + val;
+      formData?.message_from + " " + formData?.impact_edit_text + " " + val;
     var charLength = text.length;
     return charLength;
   }
@@ -116,7 +116,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             <div>
               <div style={{marginBottom:"2rem", fontSize:"14px"}}>
                 {options.map((number) => (
-                  <div>
+                  <div key={Math.random()}>
                     <input
                       type="checkbox"
                       style={{margin:"0 .5rem .6rem 0"}}
@@ -125,7 +125,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                       value={number.value}
                       onChange={handleChange}
                     />
-                    <label for={number.id}>{number.value}  
+                    <label htmlFor={number.id}>{number.value}  
                     {number.Note != 'null'?<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <p style={{color:"red"}}>Note</p>
                   <div className="tooltipText">
@@ -138,7 +138,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                   </div>
                 ))}
               </div>
-              <div style={{textAlign:"left"}}>
+              <div style={{textalign:"left"}}>
                 <label>Edit to customize the recommended protective action. Edit text found between [brackets].</label>
               </div>
               
@@ -176,7 +176,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
         </Grid>
 
         <div
-          textAlign="center"
+          textalign="center"
           style={{ display: "grid", justifyItems: "center", alignContent:"start" }}
         >
           <label
@@ -206,7 +206,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             }}
             spellCheck="true"
           >
-            {formData.message_from} {formData.impact_edit_text} {val}
+            {formData?.message_from} {formData?.impact_edit_text} {val}
           </p>
           <p align="right"> {charCount()} of 360 Characters Used</p>
         </div>

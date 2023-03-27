@@ -9,7 +9,7 @@ export default function Source({ formData, setFormData }) {
   //sk-1 onchange event of source
   const messageChange = (e) => {
     setFormData({ ...formData, message_from: e.currentTarget.value,preview_message :e.currentTarget.value  });
-   // setFormData({ ...formData, preview_message:formData.message_from});
+   // setFormData({ ...formData, preview_message:formData?.message_from});
 
   };
 
@@ -38,7 +38,7 @@ export default function Source({ formData, setFormData }) {
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
               <br></br>
               <br></br>
-              <input className={styles.sourceSelect} onChange={messageChange} value={formData.message_from}/>
+              <input className={styles.sourceSelect} onChange={messageChange} value={formData?.message_from}/>
             </label>
           </Grid>
           <div className={styles.previewContainer}>
@@ -59,9 +59,9 @@ export default function Source({ formData, setFormData }) {
                   borderRadius: ".5rem",
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
-              >{formData.preview_message}
+              >{formData?.preview_message}
               </p>
-              <p style={{justifySelf:"end"}}>{formData.preview_message.length} {` of 90 Characters Used `} </p>
+              <p style={{justifySelf:"end"}}>{formData?.preview_message.length} {` of 90 Characters Used `} </p>
           </div>
       </div>
      </div>

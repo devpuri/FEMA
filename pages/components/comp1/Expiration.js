@@ -40,14 +40,14 @@ export default function Expiration({ formData, setFormData }) {
 
   function charCount() {
     var text =
-      formData.preview_message +
+      formData?.preview_message +
       " " +
-      formData.protective_actions_edittext +
+      formData?.protective_actions_edittext +
       " " +
-      (formData.expiration_date != "" &&
-        new Date(formData.expiration_date).toLocaleDateString("en-US")) +
+      (formData?.expiration_date != "" &&
+        new Date(formData?.expiration_date).toLocaleDateString("en-US")) +
       " " +
-      (formData.expiration_time != "" && formData.expiration_time);
+      (formData?.expiration_time != "" && formData?.expiration_time);
     var charLength = text.length;
     return charLength;
   }
@@ -83,7 +83,7 @@ export default function Expiration({ formData, setFormData }) {
           <Calendar
             style={{ borderRadius: "2rem" }}
             onChange={(e) => onChangeDate(e)}
-            value={formData.expiration_date}
+            value={formData?.expiration_date}
           />
         </div>
 
@@ -159,9 +159,9 @@ export default function Expiration({ formData, setFormData }) {
           }}
           spellCheck="true"
         >
-          {formData.preview_message} {formData.protective_actions_edittext}{" "}
-          {formData.expiration_date != "" &&
-            new Date(formData.expiration_date).toLocaleDateString("en-US")} {formData.expiration_time != "" && formData.expiration_time}
+          {formData?.preview_message} {formData?.protective_actions_edittext}{" "}
+          {formData?.expiration_date != "" &&
+            new Date(formData?.expiration_date).toLocaleDateString("en-US")} {formData?.expiration_time != "" && formData?.expiration_time}
         </p>
         <p style={{ justifySelf: "end" }}>
           {" "}

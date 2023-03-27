@@ -96,8 +96,8 @@ export default function Hazard({ formData, setFormData }) {
                 <br></br>
                 <Select
                   placeholder="Select Hazard"
-                  value={formData.hazard}
-                  options={formData.hazard_values}
+                  value={formData?.hazard}
+                  options={formData?.hazard_values}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
                   getOptionValue={(x) => x.code}
@@ -126,7 +126,7 @@ export default function Hazard({ formData, setFormData }) {
                 value="aboutToHappen"
                 id="aboutToHappen"
                 name="gender"
-                checked={formData.hazard_radio_value === "aboutToHappen"}
+                checked={formData?.hazard_radio_value === "aboutToHappen"}
                 onChange={handleHazardChange}
               />
               <label
@@ -150,7 +150,7 @@ export default function Hazard({ formData, setFormData }) {
                     value="isHappend"
                     id="isHappend"
                     name="gender"
-                    checked={formData.hazard_radio_value === "isHappend"}
+                    checked={formData?.hazard_radio_value === "isHappend"}
                     onChange={handleHazardChange}
                   />
                   <label
@@ -193,9 +193,9 @@ export default function Hazard({ formData, setFormData }) {
               boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
             }}
           >
-           {formData.preview_message}
+           {formData?.preview_message}
           </p>
-          <p style={{justifySelf:"end"}}>{formData.preview_message.length} {` of 90 Characters Used `} </p>
+          <p style={{justifySelf:"end"}}>{formData?.preview_message.length} {` of 90 Characters Used `} </p>
 
         </div>
       </div>

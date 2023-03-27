@@ -49,7 +49,7 @@ export default function Hazard({ formData, setFormData }) {
       <div className={styles.hazardMainContainer}>
         <div className={styles.hazardContainer}>
           <div className={styles.hazardHeading}>
-            <h7>What is the threat, hazard, or event that is leading to this alert/warning being issued?</h7>
+            <h6>What is the threat, hazard, or event that is leading to this alert/warning being issued?</h6>
           </div>
 
           <div className={styles.hazardAndType}>
@@ -98,7 +98,7 @@ export default function Hazard({ formData, setFormData }) {
                   placeholder="Select Type"
                   styles={{ color: "white" }}
                   value={formData?.hazard_type_value}
-                  options={formData.hazard_types}
+                  options={formData?.hazard_types}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
                   getOptionValue={(x) => x.code}
@@ -127,7 +127,7 @@ export default function Hazard({ formData, setFormData }) {
             value="before"
             id="before"
             name="gender"
-            checked={formData.hazard_radio_value === "before"}
+            checked={formData?.hazard_radio_value === "before"}
             onChange={handleHazardChange}
           />
           <label
@@ -150,7 +150,7 @@ export default function Hazard({ formData, setFormData }) {
                 value="after"
                 id="after"
                 name="gender"
-                checked={formData.hazard_radio_value === "after"}
+                checked={formData?.hazard_radio_value === "after"}
                 onChange={handleHazardChange}
               />
               <label
@@ -175,7 +175,7 @@ export default function Hazard({ formData, setFormData }) {
             </div>
           </div>
         </div>
-        <div className={styles.hazardPreview} textAlign="center">
+        <div className={styles.hazardPreview} textalign="center">
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message preview: 
             </label>
@@ -194,9 +194,9 @@ export default function Hazard({ formData, setFormData }) {
                 boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
               }}
             >
-              {formData.message_from}
+              {formData?.message_from}
             </p>
-            <p align="right">{formData.message_from.length}{` of 360 Charachter Used`}</p>
+            <p align="right">{formData?.message_from.length}{` of 360 Charachter Used`}</p>
             </div>
       </div>
       </div>

@@ -46,11 +46,11 @@ const messageChange = (e) => {
               <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
                 <br></br>
                 <br></br>
-                <input className={styles.sourceSelect} onChange={messageChange} value={formData.message_from}/>
+                <input className={styles.sourceSelect} onChange={messageChange} value={formData?.message_from}/>
               </label>
             </Grid>
 
-          <div className={styles.previewContainer}  textAlign="center">
+          <div className={styles.previewContainer}  textalign="center">
               <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
                 Message preview:{" "}
               </label>
@@ -70,9 +70,9 @@ const messageChange = (e) => {
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
-                {formData.message_from}
+                {formData?.message_from}
               </p>  
-              <p align="right"> {formData.message_from.length}{` of 360 Characters Used `} </p>
+              <p align="right"> {formData?.message_from.length}{` of 360 Characters Used `} </p>
               </div>
             </div>
           </div>

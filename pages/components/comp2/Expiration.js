@@ -38,16 +38,16 @@ export default function Expiration({ formData, setFormData }) {
   };
   function charCount() {
     var text =
-      formData.message_from +
+      formData?.message_from +
       " " +
-      formData.impact_edit_text +
+      formData?.impact_edit_text +
       " " +
-      formData.protective_actions_edit_text +
+      formData?.protective_actions_edit_text +
       " " +
       (formData?.expiration_date != "" &&
-        new Date(formData.expiration_date).toLocaleDateString("en-US")) +
+        new Date(formData?.expiration_date).toLocaleDateString("en-US")) +
       " " +
-      (formData.expiration_time != "" && formData.expiration_time);
+      (formData?.expiration_time != "" && formData?.expiration_time);
     var charLength = text.length;
     return charLength;
   }
@@ -77,7 +77,7 @@ export default function Expiration({ formData, setFormData }) {
             value={formData?.expiration_date}
           />
         </div>
-        {/* <input type="time" id="time" value={formData.expiration_time} onChange={(e)=>onChangeTime(e)} /> */}
+        {/* <input type="time" id="time" value={formData?.expiration_time} onChange={(e)=>onChangeTime(e)} /> */}
         <div
           style={{
             display: "flex",
@@ -143,10 +143,10 @@ export default function Expiration({ formData, setFormData }) {
           }}
           spellCheck="true"
         >
-          {formData.message_from} {formData.impact_edit_text}{" "}
-          {formData.protective_actions_edit_text}{" "}
+          {formData?.message_from} {formData?.impact_edit_text}{" "}
+          {formData?.protective_actions_edit_text}{" "}
           {formData?.expiration_date != "" &&
-            new Date(formData.expiration_date).toLocaleDateString("en-US")} {formData.expiration_time != "" && formData.expiration_time}
+            new Date(formData?.expiration_date).toLocaleDateString("en-US")} {formData?.expiration_time != "" && formData?.expiration_time}
         </p>
         <p align="right"> {charCount()} of 360 Characters Used</p>
       </div>

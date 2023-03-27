@@ -13,9 +13,9 @@ export default function ProtectiveAction({ formData, setFormData }) {
     width: "300px",
   };
 console.log(formData);
-  if (formData.protective_actions_edittext == "") {
+  if (formData?.protective_actions_edittext == "") {
     formData.protective_actions_edittext =
-      formData.hazard.protectiveaction[0].text;
+      formData?.hazard.protectiveaction[0].text;
   }
 
   const handleChange = (e) => {
@@ -79,16 +79,16 @@ console.log(formData);
               height: "100%",
             }}
               name="postContent"
-              value={formData.protective_actions_edittext}
+              value={formData?.protective_actions_edittext}
               onChange={handleChange}
             />
             
             </div>
             <br></br>
-        {formData.hazard.protectiveaction[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+        {formData?.hazard.protectiveaction[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <p style={{color:"red"}}>Note</p>
                   <div className="tooltipText">
-                    NOTE: {formData.hazard.protectiveaction[0].note}
+                    NOTE: {formData?.hazard.protectiveaction[0].note}
                   </div>
                 </div>)
                 :''}
@@ -119,12 +119,12 @@ console.log(formData);
                   boxShadow: "-3px 5px 6px -2px rgba(0,0,0,0.30)",
                 }}
               >
-                {formData.preview_message}{" "}
-                {formData.protective_actions_edittext}
+                {formData?.preview_message}{" "}
+                {formData?.protective_actions_edittext}
               </p>
               <p style={{ justifySelf: "end" }}>
-                {formData.preview_message.length +
-                  formData.protective_actions_edittext.length +
+                {formData?.preview_message.length +
+                  formData?.protective_actions_edittext.length +
                   1}{" "}
                 {` of 90 Characters Used `}{" "}
               </p>

@@ -7,19 +7,19 @@ import styles from "../../../styles/components.module.css";
 export default function Impact({ formData, setFormData }) {
   let text = "";
   if (
-    formData.hazard_type_value.impact
+    formData?.hazard_type_value.impact
       .filter(
         (imp) =>
-          imp.timing == formData.hazard_radio_value || imp.timing == "all"
+          imp.timing == formData?.hazard_radio_value || imp.timing == "all"
       )
       .map((filteredImp) => filteredImp.text) == ""
   ) {
     text = "No Template Available";
   } else {
-    text = formData.hazard_type_value.impact
+    text = formData?.hazard_type_value.impact
       .filter(
         (imp) =>
-          imp.timing == formData.hazard_radio_value || imp.timing == "all"
+          imp.timing == formData?.hazard_radio_value || imp.timing == "all"
       )
       .map((filteredImp) => filteredImp.text);
   }
@@ -29,7 +29,7 @@ export default function Impact({ formData, setFormData }) {
     margin: "1rem",
   };
 
-  if (formData.impact_edit_text == "") {
+  if (formData?.impact_edit_text == "") {
     formData.impact_edit_text = text;
   }
   const handleChange = (e) => {
@@ -38,7 +38,7 @@ export default function Impact({ formData, setFormData }) {
   };
 
   function charCount() {
-    var text = formData.message_from + " " + formData.impact_edit_text;
+    var text = formData?.message_from + " " + formData?.impact_edit_text;
     var charLength = text.length;
     return charLength;
   }
@@ -85,14 +85,14 @@ export default function Impact({ formData, setFormData }) {
               height: "100%",
             }}
           name="postContent"
-          value={formData.impact_edit_text}
+          value={formData?.impact_edit_text}
           onChange={handleChange}
         />
         <br></br>
-        {formData.hazard_type_value.impact[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+        {formData?.hazard_type_value.impact[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <p style={{color:"red"}}>Note</p>
                   <div className="tooltipText">
-                    NOTE: {formData.hazard_type_value.impact[0].note}
+                    NOTE: {formData?.hazard_type_value.impact[0].note}
                   </div>
                 </div>)
                 :''}
@@ -101,7 +101,7 @@ export default function Impact({ formData, setFormData }) {
       </div>
       <div className="impactStatementPreview">
         <div
-          textAlign="center"
+          textalign="center"
           style={{ display: "grid", justifyItems: "center" }}
         >
           <label
@@ -131,7 +131,7 @@ export default function Impact({ formData, setFormData }) {
             }}
             spellCheck="true"
           >
-            {formData.message_from} {formData.impact_edit_text}
+            {formData?.message_from} {formData?.impact_edit_text}
           </p>
           <p align="right">
             {charCount()}

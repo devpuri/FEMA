@@ -90,7 +90,7 @@ export default function Preview({ formData, setFormData }) {
                     }}
                     spellCheck="true"
                   >
-                   {formData.final_text_edit}
+                   {formData?.final_text_edit}
                   </p>
                 </div>
               </div>
