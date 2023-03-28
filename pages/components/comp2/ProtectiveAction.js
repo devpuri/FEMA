@@ -33,7 +33,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
       data.push({
         value: "No Template Option Available",
         label: "No Template Option Available",
-        id: 0,
+        id: -1,
         note: null,
       });
     }
@@ -66,6 +66,8 @@ export default function ProtectiveAction({ formData, setFormData }) {
       }
     }
 
+    setvalue(e.target.value);
+    setFormData({ ...formData, protective_actions_edit_text: e.target.value });
     setvalue(option);
   };
   const handleChangeText = (e) => {
@@ -115,8 +117,8 @@ export default function ProtectiveAction({ formData, setFormData }) {
           <label>
             <div>
               <div style={{marginBottom:"2rem", fontSize:"14px"}}>
-                {options.map((number) => (
-                  <div key={Math.random()}>
+                {options.map((number) => ((number.id != -1)?(
+                  <div key= "">
                     <input
                       type="checkbox"
                       style={{margin:"0 .5rem .6rem 0"}}
@@ -135,10 +137,10 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 :''}
 
                     </label>
-                  </div>
+                  </div>):(<p key = "">{number.value}</p>)
                 ))}
               </div>
-              <div style={{textalign:"left"}}>
+              <div style={{color:"red",textalign:"left"}}>
                 <label>Edit to customize the recommended protective action. Edit text found between [brackets].</label>
               </div>
               

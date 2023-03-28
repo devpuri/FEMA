@@ -18,19 +18,18 @@ import styles from "../../../styles/Edit.module.css";
 const initialState = { state: "" };
 
 function Edit({ formData, setFormData }) {
-
   var text ="";
   if(formData?.final_text_edit == ""){
     text =
     formData?.message_from +
     " " +
     formData?.impact_edit_text +
-    " " +formData?.protective_actions_edit_text
-    +" "+
-    (formData?.expiration_date != "" &&
-      new Date(formData?.expiration_date).toLocaleDateString("en-US")) +
     " " +
-    (formData?.expiration_time != "" && formData?.expiration_time);
+    formData?.protective_actions_edit_text
+    +" "+
+    (formData.expiration_date != "" ?new Date(formData.expiration_date).toLocaleDateString("en-US"):"" ) +
+    " " +
+    (formData.expiration_time != "" ? formData.expiration_time :"");
     formData.final_text_edit = text;
   }else{
     text = formData?.final_text_edit;

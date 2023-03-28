@@ -217,23 +217,40 @@
     { 
         "text" : "Check local media. Hostage taking in this area." ,"note":"null"   }
          ] 
-     },   {       "name" : "Air Quality", 
+     },{       "name" : "Suspect in Area", 
      "protectiveaction": [ 
     { 
-        "text" : "Check local media. Poor air quality in area." ,"note":"null"   }
+        "text" : "Shelter in place. Suspect in this area. " ,"note":"null"   }
          ] 
-     },   {       "name" : "Bio-Hazard", 
+     },
+     {       "name" : "Law Enforcement Activity", 
      "protectiveaction": [ 
     { 
-        "text" : "Check local media. Bio-hazard in this area"  ,"note":"null"  }
+        "text" : "Shelter in place. Law enforcement activity in this area." ,"note":"null"   }
          ] 
-     },   {       "name" : "Infectious Disease/Novel Pandemic", 
-     "protectiveaction": [ 
-    { 
-        "text" : "Check local media. [Infectious Disease/Novel Pandemic]" ,"note":"null"   }
-         ] 
-     }  ] 
+     }     ] 
  },
+ { 
+    "hcategory" : "Public Health",
+    "htype": [ 
+        {       "name" : "Air Quality", 
+        "protectiveaction": [ 
+       { 
+           "text" : "Check local media. Poor air quality in area." ,"note":"null"   }
+            ] 
+        },   {       "name" : "Bio-Hazard", 
+        "protectiveaction": [ 
+       { 
+           "text" : "Check local media. Bio-hazard in this area"  ,"note":"null"  }
+            ] 
+        },   {       "name" : "Infectious Disease/Novel Pandemic", 
+        "protectiveaction": [ 
+       { 
+           "text" : "Check local media. [Infectious Disease/Novel Pandemic]" ,"note":"null"   }
+            ] 
+        }
+        ] 
+},
  { 
 "hcategory" : "Public Safety",
 "htype": [ 
@@ -242,7 +259,7 @@
     { 
         "text" : "911 outage in this area. If emergency, call [Info]." ,"note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic."   } 
          ] 
-     },   {       "name" : "Blackout/Brownout", 
+     },   {       "name" : "Blackout/Brownout/Power Outage", 
      "protectiveaction": [ 
     { 
         "text" : "Check local media. [Blackout/brownout] in this area." ,"note":"null"    }

@@ -18,7 +18,7 @@ export default function Expiration({ formData, setFormData }) {
   //sk-1 onchange event Date Change
   const onChangeDate = (e) => {
     const newDate = new Date(e);
-    setFormData({ ...formData, expiration_date: newDate });
+    setFormData({ ...formData, expiration_date: newDate ,final_text_edit:""});
   };
   //sk-1 onchange event of expiration time
   const onChangeTime = (e) => {
@@ -28,13 +28,13 @@ export default function Expiration({ formData, setFormData }) {
   const onChange = (e) => {
     setFormData({
       ...formData,
-      expiration_time: e == null ? "" : e.format("LT"),
+      expiration_time: e == null ? "" : e.format("LT"),final_text_edit:""
     });
     setTime(e == null ? "" : e.format("LT"));
   };
 
   const onClickPrimary = (e) => {
-    setFormData({ ...formData, expiration_time: "", expiration_date: "" });
+    setFormData({ ...formData, expiration_time: "", expiration_date: "",final_text_edit:"" });
     setTime("");
   };
 

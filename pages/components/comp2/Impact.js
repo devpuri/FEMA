@@ -66,6 +66,9 @@ export default function Impact({ formData, setFormData }) {
                 </div>
               </div>
         </div>
+        <div style={{color:"red",textalign:"left"}}>
+                <label>Edit to customize the recommended impact statement. Edit text found between [brackets].</label>
+        </div>
          <div
             style={{
               width: "80%",

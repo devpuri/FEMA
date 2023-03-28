@@ -22,18 +22,18 @@ export default function Expiration({ formData, setFormData }) {
   };
   const onChangeDate = (e) => {
     const newDate = new Date(e);
-    setFormData({ ...formData, expiration_date: newDate });
+    setFormData({ ...formData, expiration_date: newDate ,final_text_edit:""});
   };
   const onChange = (e) => {
     setFormData({
       ...formData,
-      expiration_time: e == null ? "" : e.format("LT"),
+      expiration_time: e == null ? "" : e.format("LT"),final_text_edit:""
     });
     setTime(e == null ? "" : e.format("LT"));
   };
 
   const onClickPrimary = (e) => {
-    setFormData({ ...formData, expiration_time: "", expiration_date: "" });
+    setFormData({ ...formData, expiration_time: "", expiration_date: "" ,final_text_edit:""});
     setTime("");
   };
   function charCount() {
@@ -100,7 +100,7 @@ export default function Expiration({ formData, setFormData }) {
             style={{width:"150px", marginBottom:"1rem"}}
               placeholder="Select Time"
               use12Hours
-              showSecond={false}
+              showSecond={null}
               focusOnOpen={true}
               format="hh:mm A"
               onChange={onChange}
