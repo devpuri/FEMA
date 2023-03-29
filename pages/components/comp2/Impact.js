@@ -59,14 +59,14 @@ export default function Impact({ formData, setFormData }) {
                   style={{ width: "21px" }}
                   src={infoIcon}
                 ></Image>
-                <div className="tooltipText" style={{ fontSize: ".7em" }}>
+                <div className="tooltipText" >
                   What is the most important action people at greatest risk
                   should take to protect themselves
                 </div>
               </div>
         </div>
         <div style={{color:"red",textalign:"left"}}>
-                <label>Edit to customize the recommended impact statement. Edit text found between [brackets].</label>
+                <label>Edit between [brackets] in text found below.</label>
         </div>
          <div
             style={{

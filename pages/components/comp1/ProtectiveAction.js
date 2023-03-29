@@ -60,7 +60,7 @@ console.log(formData);
                        <Example formData={formData} setFormData={setFormData}/>
                     </label> */}
             <div style={{color:"red",textalign:"left"}}>
-                <label>Edit to customize the recommended protective action. Edit text found between [brackets].</label>
+                <label>Edit between [brackets] in text found below.</label>
             </div>
             <div
             style={{

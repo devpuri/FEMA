@@ -91,7 +91,7 @@ const Navbar = () => {
             {signedUser && (
               <div className={styles.navLinks}>
                 <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="dashboard">
-                  Dashboard
+                  Create Message
                 </Link>
                 <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="/profile">
                   Settings

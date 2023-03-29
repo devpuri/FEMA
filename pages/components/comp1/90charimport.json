@@ -257,7 +257,7 @@
    {       "name" : "911 Telephone Outage Emergency", 
      "protectiveaction": [ 
     { 
-        "text" : "911 outage in this area. If emergency, call [Info]." ,"note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic."   } 
+        "text" : "911 outage in this area. If emergency, call [Info]." ,"note": "If inserting a URL, only provide links to websites that can handle influx of traffic."   } 
          ] 
      },   {       "name" : "Blackout/Brownout/Power Outage", 
      "protectiveaction": [ 
