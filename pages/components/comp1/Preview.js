@@ -11,7 +11,7 @@ export default function Preview({ formData, setFormData }) {
     <div style={{ margin: "1rem" }}>
       <Grid container spacing={2}>
         <br></br>
-        <Grid item xs={9}>
+        <Grid item xs={10}>
           <div
             style={{
               backgroundColor: "#F8F6F8",
@@ -170,7 +170,7 @@ export default function Preview({ formData, setFormData }) {
             <hr />
           </div>
           <Grid item xs={8}>
-              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Furture Resources</p> 
+              <p style={{ color:"#000", marginLeft: '1.8rem', width:"100%"}}>Links to Furture Resources</p> 
 
               </Grid>
         </Grid>

@@ -142,7 +142,7 @@ function CreateMsg2({ props }) {
       </div>
 
 
-      <div className="everythingContainer" style={{display:"grid", gridTemplateColumns:"auto auto auto", height:"70vh"}}>
+      <div className="everythingContainer" style={{display:"grid", gridTemplateColumns:"5rem auto 5rem", height:"70vh"}}>
         <div className="BackStep" style={{alignSelf:"center", marginRight:"2rem"}}>
           {activeStep !== 0 && (
             <Button onClick={handleBack}>

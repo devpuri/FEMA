@@ -92,7 +92,7 @@ function Edit({ formData, setFormData }) {
           </div> */}
           <div style={{
                 marginBottom: "-5px",
-                width: "40rem",
+                width: "100%",
                 backgroundColor: "#F8F8F8",
                 padding: "1.5rem",
                 borderRadius: ".2rem",
@@ -111,7 +111,7 @@ function Edit({ formData, setFormData }) {
                name="postContent"  value = {editText} onChange={handleTextChange}/>
                         
           </div>
-          <p style={{ justifySelf: "start", marginTop:".5rem" }}> {count} of 360 Characters Used </p>
+          <p style={{ justifySelf: "end", marginTop:".5rem" }}> {count} of 360 Characters Used </p>
           <br></br>
           <br></br>
           {/* <div>
@@ -127,22 +127,12 @@ function Edit({ formData, setFormData }) {
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
-        <div
-                  style={{
-                    backgroundColor: "#005287",
-                    margin: "0 0 1rem 1rem",
-                    padding: "2rem",
-                    borderRadius: ".5rem",
-                    width: "287px",
-                  }}
-                >
-             </div>
           <Image
             // style={{width:"100%"}}
             src={iPhone}
             alt="Cell Phone Image"
           />
-          <div style={{ position: "absolute", top: "260px", left: "30px" }}>
+          <div style={{ position: "absolute", top: "258px", left: "30px" }}>
             <p
               className="masterText"
               type="text"

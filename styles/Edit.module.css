@@ -1,19 +1,20 @@
 .editMainDiv{
     width: 100%;
-    display: flex;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    justify-content: space-between;
     margin-top: 2rem;
-    gap: 20%;
 }
 
 .editLeftDiv{
     margin-top: 1rem; 
-    display: grid;
+    margin-right: 3rem;
 }
 
 .editPreviewDiv{
     background-color: white;
     border-color: white;
-    width: 600px;
+
     border-left-color: #34517F;
     border-left-width: .4rem;
 }

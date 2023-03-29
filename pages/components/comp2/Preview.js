@@ -11,7 +11,7 @@ export default function Preview({ formData, setFormData }) {
     <div style={{ margin: "1rem" }}>
       <Grid container spacing={2}>
         <br></br>
-        <Grid item xs={9}>
+        <Grid item xs={10}>
           <div
             style={{
               backgroundColor: "#F8F6F8",

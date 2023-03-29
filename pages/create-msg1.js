@@ -149,7 +149,7 @@ function CreateMsg2({ props }) {
         className="everythingContainer"
         style={{
           display: "grid",
-          gridTemplateColumns: "auto auto auto",
+          gridTemplateColumns: "5rem auto 5rem",
           height: "70vh",
         }}
       >
@@ -163,7 +163,7 @@ function CreateMsg2({ props }) {
             </Button>
           )}
         </div>
-        <div className="mainContent">
+        <div className="mainContent" style={{ width: "100%" }}>
           {activeStep === steps.length ? (
             <div>
               <p>Thank you for your order.</p>

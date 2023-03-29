@@ -116,7 +116,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
           <br></br>
           <label>
             <div>
-              <div style={{marginBottom:"2rem", fontSize:"14px"}}>
+              <div style={{marginBottom:"1rem", fontSize:"14px"}}>
                 {options.map((number) => ((number.id != -1)?(
                   <div key= "">
                     <input
@@ -140,14 +140,15 @@ export default function ProtectiveAction({ formData, setFormData }) {
                   </div>):(<p key = "">{number.value}</p>)
                 ))}
               </div>
-              <div style={{color:"red",textalign:"left"}}>
+              <div style={{color:"red",textalign:"center"}}>
                 <label>Edit to customize the recommended protective action. Edit text found between [brackets].</label>
               </div>
               
               <div
                style={{
-               width: "80%",
-               height: "15rem",
+               width: "100%",
+               marginTop: "1rem",
+               height: "13rem",
                fontSize: ".85em",
                backgroundColor: "#F8F8F8",
                padding: "1.5rem",

@@ -91,7 +91,7 @@ function Edit({ formData, setFormData }) {
           </div> */}
           <div style={{
                 marginBottom: "-5px",
-                width: "40rem",
+                width: "100%",
                 backgroundColor: "#F8F8F8",
                 padding: "1.5rem",
                 borderRadius: ".2rem",
@@ -125,23 +125,13 @@ function Edit({ formData, setFormData }) {
         </div>
 
         <div className="EditPreviewDiv" style={{ position: "relative" }}>
-        <div
-                  style={{
-                    backgroundColor: "#005287",
-                    margin: "0 0 1rem 1rem",
-                    padding: "2rem",
-                    borderRadius: ".5rem",
-                    width: "287px",
-                  }}
-                >
-             </div>     
+          
           <Image
             // width={"25%"}
-            width="20px"
             src={iPhone}
             alt="Cell Phone Image"
           />
-          <div style={{ position: "absolute", top: "388px", left: "30px" }}>
+          <div style={{ position: "absolute", top: "258px", left: "30px" }}>
             <p
               className="masterText"
               type="text"

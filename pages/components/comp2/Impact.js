@@ -26,7 +26,6 @@ export default function Impact({ formData, setFormData }) {
   const messageStyle = {
     fontSize: "1.5rem",
     color: "#34517F",
-    margin: "1rem",
   };
 
   if (formData?.impact_edit_text == "") {

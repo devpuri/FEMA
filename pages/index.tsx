@@ -153,24 +153,33 @@ export default function Home() {
         ))
       } */}
       <footer style={{ position: "fixed", bottom: "0", backgroundColor: "#005287", height: "6.5rem", width: "100%", marginTop: "10.3rem", color: "white", padding: "1rem" }}>
-        <Grid container>
+      <Grid container>
 
 
-          <div style={{
-            marginLeft: "3rem",
-            display: "flex",
-            justifyContent: "center",
-            alignContent: "center",
-            flexDirection: "row",
-          }}>
+        <div style={{
+          margin:"0 2rem",
+          display: "flex",
+          width:"100%",
+          justifyContent: "space-between",
+          alignContent: "center",
+          flexDirection: "row",
+          alignItems: "center",
+        }}>
+          <div style={{display:"flex", flexDirection:"row",
+          alignItems: "center",
+          alignContent: "center",}}>
             <Image
-              style={{ width: "70px" }}
+              style={{ width: "70px", marginRight:"1rem" }}
               src={DSHSeal}
               alt="Logo"
             />
 
-            <label style={{ fontSize: "1.14rem", marginLeft: "3rem", justifySelf: "center", lineHeight: "62px" }}>This project is funded by the US Federal Emergency Management Agency (FEMA) Award Number 96760.</label>
+            <label>FEMA</label>
+
           </div>
+
+          <label style={{width:"100%", textAlign:"center", fontSize: "1.14rem", marginLeft: "3rem", justifySelf: "center", lineHeight: "62px" }}>This project is funded by the US Federal Emergency Management Agency (FEMA) Award Number 96760.</label>
+        </div>
 
         </Grid>
       </footer>
