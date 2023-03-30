@@ -54,7 +54,7 @@ export default function Impact({ formData, setFormData }) {
       <div className="impactStatementHeading">
         <div className={styles.protectiveActionHeading}>
           <h6 style={messageStyle}>Edit to customize the recommended hazard impact statement</h6>
-          <div className="tooltip" style={{ marginLeft: "20px" }}>
+         {/*  <div className="tooltip" style={{ marginLeft: "20px" }}>
                 <Image
                   alt="Information Icon"
                   style={{ width: "21px" }}
@@ -64,7 +64,7 @@ export default function Impact({ formData, setFormData }) {
                   What is the most important action people at greatest risk
                   should take to protect themselves
                 </div>
-              </div>
+              </div> */}
         </div>
         <div style={{color:"red",textalign:"left"}}>
                 <label>Edit between [brackets] in text found below.</label>

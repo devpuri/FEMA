@@ -40,7 +40,7 @@ export default function Home() {
           }}>
 
             <p style={{ width: "35rem", textAlign: "left", fontSize: "1.05em", fontFamily: "Playfair Display" }}>
-              The Messsage Design Dashboard (MDD) Prototype helps you write a wireless emergency alert using a database of message content that includes impacts/consequences and protective actions associated with specific hazards.
+              The Message Design Dashboard (MDD) Prototype helps you write a wireless emergency alert using a database of message content that includes impacts/consequences and protective actions associated with specific hazards.
               <br />
               <br />
               Select Sign In located in top right of page to get started.
@@ -178,7 +178,7 @@ export default function Home() {
 
           </div>
 
-          <label style={{width:"100%", textAlign:"center", fontSize: "1.14rem", marginLeft: "3rem", justifySelf: "center", lineHeight: "62px" }}>This project is funded by the US Federal Emergency Management Agency (FEMA) Award Number 96760.</label>
+          <label style={{width:"100%", textAlign:"center", fontSize: "1.14rem", marginLeft: "3rem", justifySelf: "center", lineHeight: "62px" }}>This project is funded by the US Federal Emergency Management Agency (FEMA) Award Number 70FA5021C00000016.</label>
         </div>
 
         </Grid>

@@ -45,7 +45,7 @@ function Dashboard(){
               <hr />
             </div>
             <Grid item xs={8}>
-              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Furture Resources</p> 
+              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Future Resources</p> 
 
               </Grid>
           </Grid>

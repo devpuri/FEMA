@@ -170,7 +170,7 @@ export default function Preview({ formData, setFormData }) {
             <hr />
           </div>
           <Grid item xs={8}>
-              <p style={{ color:"#000", marginLeft: '1.8rem', width:"100%"}}>Links to Furture Resources</p> 
+              <p style={{ color:"#000", marginLeft: '1.8rem', width:"100%"}}>Links to Future Resources</p> 
 
               </Grid>
         </Grid>
