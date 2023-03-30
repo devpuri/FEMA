@@ -67,7 +67,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
     }
 
     setvalue(e.target.value);
-    setFormData({ ...formData, protective_actions_edit_text: e.target.value });
+    setFormData({ ...formData, protective_actions_edit_text: option });
     setvalue(option);
   };
   const handleChangeText = (e) => {

@@ -144,7 +144,7 @@ export default function Expiration({ formData, setFormData }) {
           spellCheck="true"
         >
           {formData?.message_from} {formData?.impact_edit_text}{" "}
-          {formData?.protective_actions_edit_text}{" "}
+          {formData?.protective_actions_edit_text}{" "} {(formData?.expiration_date != "" || formData?.expiration_time != "")?"till ":null}
           {formData?.expiration_date != "" &&
             new Date(formData?.expiration_date).toLocaleDateString("en-US")} {formData?.expiration_time != "" && formData?.expiration_time}
         </p>

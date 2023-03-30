@@ -90,7 +90,7 @@ console.log(formData);
             <br></br>
         {formData?.hazard.protectiveaction[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <p style={{color:"red"}}>Note</p>
-                  <div className="tooltipText">
+                  <div className="tooltipText" style={{ left: "125%"}}>
                     NOTE: {formData?.hazard.protectiveaction[0].note}
                   </div>
                 </div>)

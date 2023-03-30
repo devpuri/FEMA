@@ -5,6 +5,7 @@ import * as React from "react";
 import styles from "../../../styles/components.module.css";
 
 export default function Impact({ formData, setFormData }) {
+
   let text = "";
   if (
     formData?.hazard_type_value.impact
@@ -91,13 +92,15 @@ export default function Impact({ formData, setFormData }) {
           onChange={handleChange}
         />
         <br></br>
-        {formData?.hazard_type_value.impact[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
-                  <p style={{color:"red"}}>Note</p>
-                  <div className="tooltipText">
-                    NOTE: {formData?.hazard_type_value.impact[0].note}
-                  </div>
-                </div>)
-                :''}
+        <br></br>
+        {formData?.hazard_type_value.impact.map((imp) =>{
+          if(imp.note !== 'null'){ 
+          return <div key= "" className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+          <p style={{color:"red"}}>Note</p>
+          <div className="tooltipText" style={{ left: "125%"}}>
+            NOTE: {imp.note}
+          </div>
+        </div> ;}})}
           </div>  
           {/* added div */}
       </div>
