@@ -59,7 +59,7 @@ export default function Preview({ formData, setFormData }) {
                 >
                     <Link href="/create-msg1">
                   <p style={{ textAlign: "center", color: "#fff" }}>
-                    Go to 90-Character WEA Message to Clipboard
+                    Start Creating 90-Character WEA Message
                   </p>
                   </Link>
                 </div>

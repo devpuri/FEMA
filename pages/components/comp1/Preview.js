@@ -107,7 +107,7 @@ export default function Preview({ formData, setFormData }) {
                 >
                   <Link href="/create-msg2">
                   <p style={{ textAlign: "center", color: "#fff" }}>
-                    Go to 360-Character WEA Message
+                    Start Creating 360-Character WEA Message
                   </p>
       </Link>
                   
