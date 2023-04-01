@@ -34,7 +34,6 @@ function Dashboard(){
   }
 
     return (
-      
         <div style={{margin:"1rem"}}>
         <Grid container  spacing={2}>
       
@@ -53,7 +52,7 @@ function Dashboard(){
           <Grid item xs={9}>
             <div style={{backgroundColor: "#F8F6F8",padding: "1rem",margin: "1rem 0"}}>
               <h1 style={{textAlign:"center", color:"#005287", fontSize:"1.8rem", marginBottom:"2rem"}}>Dashboard</h1>
-            
+                     
   
   
             <Grid container spacing={7} alignItems="center" justifyContent="center" >
@@ -73,6 +72,8 @@ function Dashboard(){
               </Grid>
               
           </Grid>
+
+        
           <br></br>
           <br></br>
           <br></br>
@@ -83,73 +84,56 @@ function Dashboard(){
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
               <Grid item xs={1}>
-                <p style={{ color:"#000"}}>360</p>
+                <p style={{ color:"#005287"}}>Size</p>
+              </Grid>
+              <Grid item xs={1}>
+                <p style={{ color:"#005287"}}>Timing</p>
+              </Grid>
+              <Grid item xs={1}>
+                <p style={{ color:"#005287"}}>Hazard</p>
               </Grid>
               <Grid item xs={8}>
-              <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
-
+              <p style={{ textAlign:"center", color:"#005287"}}>Messages</p>
               </Grid>
-              {/* <Grid item xs={3}>
-              <a href="/editdash">
-              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
-                <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
-              </div>
-          </a> 
-            </Grid> */}
           </Grid>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
               <Grid item xs={1}>
                 <p style={{ color:"#000"}}>360</p>
               </Grid>
-              <Grid item xs={8}>
-              <p style={{ color:"#000"}}>Albany EM: Earthquake. An EARTHQUAKE occurred in Albany. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks may occur. Call or text 911 if you or others are injured ‘til 02/18/21 9pm.</p>
+              <Grid item xs={1}>
+                <p style={{ color:"#000"}}>Pre-event</p>
               </Grid>
-              {/* <Grid item xs={3}>
-              <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
-                <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
-              </div>
-            </Grid> */}
+              <Grid item xs={1}>
+                <p style={{ color:"#000"}}>Heavy Rain</p>
+              </Grid>
+              <Grid item xs={8}>
+              <p style={{ color:"#000"}}>Montgomery County EM: HEAVY RAIN in Montgomery County expected to begin at 9:00 AM will reduce visibility and cause flooding of roadways and low-lying areas. AVOID rising water. AVOID travel until further notice. CHECK our Facebook page for updates at https://www.facebook.com/MCNYEMO/.</p>
+              </Grid>
           </Grid>
           <br></br>
           <Grid container alignItems="center" justifyContent="center" >
-          {/* <Grid item xs={1}>
-          {
-            msgs.map((message , index)=> (
-              <div>
-             
-              </div>
-            ))
-          }
-              </Grid> */}
-          {/* <Grid item xs={8}>
-          {
-            msgs.map((message , index)=> (
-              <div>
-              <p key={index}>{message.state}</p>
-              </div>
-            ))
-          }
-            </Grid> */}
-              {/* <Grid item xs={3}>
-              {
-                msgs.map((message , index)=> (
-                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem", width: "150px"}}>
-                  <p style={{textAlign:"center", color:"#fff"}}>Copy & Edit </p>
-                </div>
-                ))
-              }</Grid> */}
-            
+              <Grid item xs={1}>
+                <p style={{ color:"#000"}}>360</p>
+              </Grid>
+              <Grid item xs={1}>
+                <p style={{ color:"#000"}}>During/Post</p>
+              </Grid>
+              <Grid item xs={1}>
+                <p style={{ color:"#000"}}>High Winds</p>
+              </Grid>
+              <Grid item xs={8}>
+              <p style={{ color:"#000"}}>Montgomery County EM: HIGH WIND warning in Montgomery County. High winds are dangerous winds that can cause power outages, damage to buildings, and carry flying debris, which can cause severe injury or death. IF OUTSIDE or DRIVING, go inside the nearest sturdy building, in a small interior room or on the lowest level. STAY indoors until further notice. </p>
+              </Grid>
+          </Grid>
+          <br></br>
+          </div>
+        </Grid>
+           
           </Grid>
           </div>
           
-      </Grid>
-      
-        </Grid>
-       
-        </div>
     );
-  };
-  
+    }
   export default withAuthenticator(Dashboard);
   

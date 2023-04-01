@@ -43,11 +43,8 @@ export default function Expiration({ formData, setFormData }) {
       formData?.impact_edit_text +
       " " +
       formData?.protective_actions_edit_text +
-      " " +
-      (formData?.expiration_date != "" &&
-        new Date(formData?.expiration_date).toLocaleDateString("en-US")) +
-      " " +
-      (formData?.expiration_time != "" && formData?.expiration_time);
+      (formData?.expiration_date != ""?" "+formData?.expiration_date:'') +
+      (formData?.expiration_time != ""? " "+formData?.expiration_time:'');
     var charLength = text.length;
     return charLength;
   }

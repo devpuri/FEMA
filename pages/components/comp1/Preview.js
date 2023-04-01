@@ -150,7 +150,7 @@ export default function Preview({ formData, setFormData }) {
           </div>
         </Grid>
 
-        <Grid item xs={3}>
+        {/* <Grid item xs={3}>
           <div
             style={{
               backgroundColor: "#fff",
@@ -173,7 +173,7 @@ export default function Preview({ formData, setFormData }) {
               <p style={{ color:"#000", marginLeft: '1.8rem', width:"100%"}}>Links to Future Resources</p> 
 
               </Grid>
-        </Grid>
+        </Grid> */}
       </Grid>
     </div>
   );

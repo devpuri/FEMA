@@ -125,7 +125,7 @@ console.log(formData);
                 {formData?.preview_message}{" "}
                 {formData?.protective_actions_edittext}
               </p>
-              <p style={{ justifySelf: "end" }}>
+              <p style={{ justifySelf: "center" }}>
                 {formData?.preview_message.length +
                   formData?.protective_actions_edittext.length +
                   1}{" "}

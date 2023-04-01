@@ -4,6 +4,7 @@ import Image from "next/image"; //Importing image component
 import infoIcon from "../../../public/info_Icon.png";
 import styles from "../../../styles/components.module.css";
 var checked = [];
+var option = "";
 var text = [];
 export default function ProtectiveAction({ formData, setFormData }) {
   const messageStyle = {
@@ -15,6 +16,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
     var data = [];
     text = [];
     checked = [];
+    option = "";
     var i = 0;
 
     for (
@@ -46,32 +48,26 @@ export default function ProtectiveAction({ formData, setFormData }) {
   const [options, setOptions] = React.useState(getData);
 
   const [textField, setTextField] = React.useState([]);
-  const [val, setvalue] = React.useState();
+  const [val, setvalue] = React.useState("");
   console.log(options);
 
   const handleChange = (e) => {
     if (checked[e.target.id] == true) {
+      option = option.replace(text[e.target.id]+". ",'');
       text[e.target.id] = null;
     } else {
       text[e.target.id] = e.target.value;
+      option = option + text[e.target.id]+". ";
     }
     checked[e.target.id] = !checked[e.target.id];
     setIsChecked(checked);
-    setTextField(text);
-    var option = "";
-    console.log(formData);
-    for (var k = 0; k < text.length; k++) {
-      if (text[k] != null) {
-        option = option + " " + text[k];
-      }
-    }
-
-    setvalue(e.target.value);
+    setTextField(option);
     setFormData({ ...formData, protective_actions_edit_text: option });
     setvalue(option);
   };
   const handleChangeText = (e) => {
     setvalue(e.target.value);
+    option = e.target.value;
     setFormData({ ...formData, protective_actions_edit_text: e.target.value });
   };
   function charCount() {
@@ -113,9 +109,6 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 </div>
             </h6>
           </div>
-          <br></br>
-          <label>
-            <div>
               <div style={{marginBottom:"1rem", fontSize:"14px"}}>
                 {options.map((number) => ((number.id != -1)?(
                   <div key= "">
@@ -169,9 +162,6 @@ export default function ProtectiveAction({ formData, setFormData }) {
                   spellCheck="true"
                 />
               </div>
-            </div>
-            </label>
-
           <br></br>
           <br></br>
           {/* </div> */}

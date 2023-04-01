@@ -72,7 +72,7 @@ const messageChange = (e) => {
               >
                 {formData?.message_from}
               </p>  
-              <p align="right"> {formData?.message_from.length}{` of 360 Characters Used `} </p>
+              <p style={{justifySelf:"center"}}> {formData?.message_from.length}{` of 360 Characters Used `} </p>
               </div>
             </div>
           </div>

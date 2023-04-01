@@ -135,6 +135,7 @@
 "hcategory" : "Atmospheric",
 "htype" : [{"name" : "Blizzard",
 "impact": [
+{  "timing":"before", "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",    "note": "null"  },
 {  "timing":"before", "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",    "note": "null"  }],
 "protectiveaction": [
 
@@ -269,7 +270,7 @@
 ,{"name" : "Heavy Rain",
 "impact": [
 {  "timing":"before", "text": "HEAVY RAIN in [location] [may/will] reduce visibility and cause flooding of roadways and low-lying areas.",    "note": "null"  },
-{  "timing":"before", "text": "HEAVY RAIN in [location] [may/will] reduce visibility and cause flooding of roadways and low-lying areas.",    "note": "null"  }],
+{  "timing":"after", "text": "HEAVY RAIN in [location] [may/will] reduce visibility and cause flooding of roadways and low-lying areas.",    "note": "null"  }],
 "protectiveaction": [
 
 {  "timing":"before",  "text": "AVOID rising water", "note": "null"},

@@ -138,7 +138,7 @@ export default function Impact({ formData, setFormData }) {
           >
             {formData?.message_from} {formData?.impact_edit_text}
           </p>
-          <p align="right">
+          <p style={{justifySelf:"center"}}>
             {charCount()}
             {` of 360 Charachter Used`}
           </p>

@@ -61,7 +61,7 @@ export default function Source({ formData, setFormData }) {
                 }}
               >{formData?.preview_message}
               </p>
-              <p style={{justifySelf:"end"}}>{formData?.preview_message.length} {` of 90 Characters Used `} </p>
+              <p style={{justifySelf:"left"}}>{formData?.preview_message.length} {` of 90 Characters Used `} </p>
           </div>
       </div>
      </div>
