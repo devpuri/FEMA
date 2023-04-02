@@ -150,7 +150,7 @@ export default function Preview({ formData, setFormData }) {
           </div>
         </Grid>
 
-        <Grid item xs={3}>
+        <Grid item xs={2}>
           <div
             style={{
               backgroundColor: "#fff",

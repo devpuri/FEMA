@@ -163,7 +163,7 @@ export default function Expiration({ formData, setFormData }) {
           {formData?.expiration_date != "" &&
             new Date(formData?.expiration_date).toLocaleDateString("en-US")} {formData?.expiration_time != "" && formData?.expiration_time}
         </p>
-        <p style={{ justifySelf: "end" }}>
+        <p style={{ justifySelf: "center" }}>
           {" "}
           {charCount()}
           {` of 90 Characters Used `}{" "}

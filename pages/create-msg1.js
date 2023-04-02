@@ -127,7 +127,11 @@ function CreateMsg2({ props }) {
           justifyContent: "space-evenly",
         }}
       >
-        <div
+
+{
+           
+           activeStep != steps.length - 1 && (
+            <div
           className="Lchar"
           style={{
             display: "flex",
@@ -143,6 +147,9 @@ function CreateMsg2({ props }) {
             90- Character WEA
           </h1>
         </div>
+          )}
+        
+        
       </div>
 
       <div
@@ -186,17 +193,22 @@ function CreateMsg2({ props }) {
         </div>
       </div>
       <ToastContainer />
-      <Stepper
-        className="stepNav"
-        activeStep={activeStep}
-        sx={{ pt: 3, pb: 5 }}
-      >
-        {steps.map((label) => (
-          <Step key={label}>
-            <StepLabel>{label}</StepLabel>
-          </Step>
-        ))}
-      </Stepper>
+
+      {
+      activeStep != steps.length - 1 && (
+            <Stepper
+            className="stepNav"
+            activeStep={activeStep}
+            sx={{ pt: 3, pb: 5 }}
+          >
+            {steps.map((label) => (
+              <Step key={label}>
+                <StepLabel>{label}</StepLabel>
+              </Step>
+            ))}
+          </Stepper>
+          )}
+      
     </div>
   );
 }
