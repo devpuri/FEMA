@@ -136,7 +136,7 @@
 "htype" : [{"name" : "Blizzard",
 "impact": [
 {  "timing":"before", "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",    "note": "null"  },
-{  "timing":"before", "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",    "note": "null"  }],
+{  "timing":"after", "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",    "note": "null"  }],
 "protectiveaction": [
 
 {  "timing":"after",    "text": "AVOID travel [until further notice/until [time]]", "note": "null"},
