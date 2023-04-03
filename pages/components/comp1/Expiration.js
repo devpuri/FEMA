@@ -42,12 +42,16 @@ export default function Expiration({ formData, setFormData }) {
     var text =
     formData?.preview_message +
     " " +
-    formData?.protective_actions_edit_text +
-    (formData?.expiration_date != ""?" "+formData?.expiration_date:'') +
+    formData?.protective_actions_edittext +
+    ((formData.expiration_date != "" || formData.expiration_time != "") ? " til":"" )+
+    (formData?.expiration_date != ""?" "+new Date(formData?.expiration_date).toLocaleDateString("en-US"):'') +
     (formData?.expiration_time != ""? " "+formData?.expiration_time:'');
-    
+    /* console.log('preview_message',formData?.preview_message)
+    console.log('protective_actions_edittext',formData?.protective_actions_edittext)
+    console.log('formData.expiration_date', new Date(formData?.expiration_date).toLocaleDateString("en-US"))
+    console.log('formData.expiration_time', formData?.expiration_time) */
     var charLength = text.length;
-    return charLength;
+    return charLength;t
   }
   return (
     <div className={styles.expirationMain}>
@@ -157,7 +161,7 @@ export default function Expiration({ formData, setFormData }) {
           }}
           spellCheck="true"
         >
-          {formData?.preview_message} {formData?.protective_actions_edittext}{" "} {(formData?.expiration_date != "" || formData?.expiration_time != "")?"till ":null}
+          {formData?.preview_message} {formData?.protective_actions_edittext}{" "} {(formData?.expiration_date != "" || formData?.expiration_time != "")?"til ":null}
           {formData?.expiration_date != "" &&
             new Date(formData?.expiration_date).toLocaleDateString("en-US")} {formData?.expiration_time != "" && formData?.expiration_time}
         </p>

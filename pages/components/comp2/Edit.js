@@ -25,13 +25,10 @@ function Edit({ formData, setFormData }) {
     " " +
     formData?.impact_edit_text +
     " " +
-    formData?.protective_actions_edit_text
-    +" "+
-    ((formData.expiration_date != "" || formData.expiration_time != "") ? "till ":"" )
-    +" "+
-    (formData.expiration_date != "" ?new Date(formData.expiration_date).toLocaleDateString("en-US"):"" ) +
-    " " +
-    (formData.expiration_time != "" ? formData.expiration_time :"");
+    formData?.protective_actions_edit_text+
+    ((formData.expiration_date != "" || formData.expiration_time != "") ? " til":"" )+
+    (formData?.expiration_date != ""?" "+new Date(formData?.expiration_date).toLocaleDateString("en-US"):'') +
+    (formData?.expiration_time != ""? " "+formData?.expiration_time:'');
     formData.final_text_edit = text;
   }else{
     text = formData?.final_text_edit;

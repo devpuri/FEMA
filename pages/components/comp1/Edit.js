@@ -19,18 +19,21 @@ const initialState = { state: "" };
 
 function Edit({ formData, setFormData }) {
   var text ="";
+  var space = " ";
   if(formData?.final_text_edit == ""){
     text =
     formData?.preview_message +
     " " +
     formData?.protective_actions_edittext +
-    " " +
-    ((formData.expiration_date != "" || formData.expiration_time != "") ? "till ":"" )
-    +" "+
-    (formData.expiration_date != "" ?new Date(formData.expiration_date).toLocaleDateString("en-US"):"" ) +
-    " " +
-    (formData.expiration_time != "" ? formData.expiration_time :"");
+    
+    ((formData.expiration_date != "" || formData.expiration_time != "") ? " til":"" )+
+    (formData?.expiration_date != ""?" "+new Date(formData?.expiration_date).toLocaleDateString("en-US"):'') +
+    (formData?.expiration_time != ""? " "+formData?.expiration_time:'');
     formData.final_text_edit = text;
+    /* console.log('preview_message',formData?.preview_message)
+    console.log('protective_actions_edittext',formData?.protective_actions_edittext)
+    console.log('formData.expiration_date', new Date(formData?.expiration_date).toLocaleDateString("en-US"))
+    console.log('formData.expiration_time', formData?.expiration_time) */
   }else{
     text = formData?.final_text_edit;
 

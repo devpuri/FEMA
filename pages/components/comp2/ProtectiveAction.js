@@ -53,11 +53,11 @@ export default function ProtectiveAction({ formData, setFormData }) {
 
   const handleChange = (e) => {
     if (checked[e.target.id] == true) {
-      option = option.replace(text[e.target.id]+". ",'');
+      option = option.replace(text[e.target.id]+" ",'');
       text[e.target.id] = null;
     } else {
       text[e.target.id] = e.target.value;
-      option = option + text[e.target.id]+". ";
+      option = option + text[e.target.id]+" ";
     }
     checked[e.target.id] = !checked[e.target.id];
     setIsChecked(checked);
@@ -109,7 +109,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 </div>
             </h6>
           </div>
-              <div style={{marginBottom:"1rem", fontSize:"14px"}}>
+              <div style={{marginBottom:"1rem", fontSize:"16px"}}>
                 {options.map((number) => ((number.id != -1)?(
                   <div key= "">
                     <input
@@ -121,7 +121,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                       onChange={handleChange}
                     />
                     <label htmlFor={number.id}>{number.value}  
-                    {number.Note != 'null'?<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+                    {number.Note != 'null'?<div className="tooltip" style={{margin:"0 .5rem 0 0"}}>
                   <p style={{color:"red"}}>Note</p>
                   <div className="tooltipText">
                     NOTE: {number.Note}
