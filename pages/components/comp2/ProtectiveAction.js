@@ -134,7 +134,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 ))}
               </div>
               <div style={{color:"red",textalign:"center"}}>
-                <label>Edit between [brackets] in text found below.</label>
+                <label>Edit between [brackets] in text when found below.</label>
               </div>
               
               <div

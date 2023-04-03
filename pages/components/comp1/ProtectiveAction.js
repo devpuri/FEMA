@@ -60,7 +60,7 @@ console.log(formData);
                        <Example formData={formData} setFormData={setFormData}/>
                     </label> */}
             <div style={{color:"red",textalign:"left"}}>
-                <label>Edit between [brackets] in text found below.</label>
+                <label>Edit between [brackets] in text when found below.</label>
             </div>
             <div
             style={{

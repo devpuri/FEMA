@@ -93,7 +93,7 @@ function Dashboard(){
                 <p style={{ color:"#005287"}}>Hazard</p>
               </Grid>
               <Grid item xs={8}>
-              <p style={{ textAlign:"center", color:"#005287"}}>Messages</p>
+              <p style={{ textAlign:"center", color:"#005287"}}>Previously Created Messages</p>
               </Grid>
           </Grid>
           <br></br>

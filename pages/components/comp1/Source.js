@@ -38,7 +38,7 @@ export default function Source({ formData, setFormData }) {
             <label style={{ fontWeight: "500", fontSize: "1.1rem" }}>
               <br></br>
               <br></br>
-              <input placeholder="Enter Source Name" className={styles.sourceSelect} onChange={messageChange} value={formData?.message_from}/>
+              <input placeholder="Enter Organization Name" className={styles.sourceSelect} onChange={messageChange} value={formData?.message_from}/>
             </label>
           </Grid>
           <div className={styles.previewContainer}>

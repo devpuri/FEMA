@@ -3,6 +3,8 @@ import * as React from "react";
 import Button from "react-bootstrap/Button";
 import Calendar from "react-calendar";
 import TimePicker from "rc-time-picker";
+import infoIcon from "../../../public/info_Icon.png";
+import Image from "next/image";
 import "rc-time-picker/assets/index.css";
 import styles from "../../../styles/components.module.css";
 
@@ -60,7 +62,16 @@ export default function Expiration({ formData, setFormData }) {
             justifyContent: "center",
           }}
         >
-          <h6 style={messageStyle}>When does this message expire?</h6>
+          <h6 style={{ fontSize: "1.5rem", color: "#34517F" }}>
+            When does this message expire?
+            <div className="tooltip" style={{ margin: "0 0 0 20px" }}>
+              <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
+              <div className="tooltipText" style={{ fontSize: ".7em" }}>
+                NOTE: To include an Expiration in the text of the message, select the date and time information below. Select the Next arrow to Skip if
+                expiration is not needed in the text of the message.
+              </div>
+            </div>
+          </h6>
         </div>
         <div
           style={{

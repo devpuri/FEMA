@@ -68,8 +68,8 @@ export default function Expiration({ formData, setFormData }) {
             <div className="tooltip" style={{ margin: "0 0 0 20px" }}>
               <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText" style={{ fontSize: ".7em" }}>
-                NOTE: Select a Expiration for the message. Select Skip if
-                expiration is not needed
+                NOTE: To include an Expiration in the text of the message, select the date and time information below. Select the Next arrow to Skip if
+                expiration is not needed in the text of the message.
               </div>
             </div>
           </h6>
