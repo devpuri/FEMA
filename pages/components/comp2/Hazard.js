@@ -196,7 +196,7 @@ export default function Hazard({ formData, setFormData }) {
             >
               {formData?.message_from}
             </p>
-            <p style={{justifySelf:"center"}}>{formData?.message_from.length}{` of 360 Charachter Used`}</p>
+            <p style={{justifySelf:"center"}}>{formData?.message_from.length}{` of 360 Characters Used`}</p>
             </div>
       </div>
       </div>

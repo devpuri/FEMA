@@ -67,7 +67,7 @@ export default function Impact({ formData, setFormData }) {
               </div> */}
         </div>
         <div style={{color:"red",textalign:"left"}}>
-                <label>Edit between [brackets] in text found below.</label>
+                <label>Edit text below. Edit text between [brackets] if found.</label>
         </div>
          <div
             style={{

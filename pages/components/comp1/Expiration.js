@@ -64,7 +64,7 @@ export default function Expiration({ formData, setFormData }) {
           }}
         >
           <h6 style={{ fontSize: "1.5rem", color: "#34517F" }}>
-            When does this message expire?
+          Add a message expiration to the text of the message or click next &gt; to skip.
             <div className="tooltip" style={{ margin: "0 0 0 20px" }}>
               <Image alt="N/A" style={{ width: "21px" }} src={infoIcon}></Image>
               <div className="tooltipText" style={{ fontSize: ".7em" }}>
