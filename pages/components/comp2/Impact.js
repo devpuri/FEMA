@@ -29,13 +29,15 @@ export default function Impact({ formData, setFormData }) {
     color: "#34517F",
   };
 
-  if (formData?.impact_edit_text == "") {
-    formData.impact_edit_text = text;
-  }
-  const handleChange = (e) => {
-    setFormData({ ...formData, impact_edit_text: e.currentTarget.value });
-    console.log(formData);
-  };
+  if (formData?.impact_edit_text == "" && formData?.impactLoadFlag) {
+
+     setFormData({ ...formData, impact_edit_text: text });
+     }
+    
+  const handleChange = (e) => { 
+    setFormData({ ...formData, impact_edit_text: e.target.value, impactLoadFlag:false });
+    console.log(e.target.value);
+   };
 
   function charCount() {
     var text = formData?.message_from + " " + formData?.impact_edit_text;
@@ -90,6 +92,7 @@ export default function Impact({ formData, setFormData }) {
           name="postContent"
           value={formData?.impact_edit_text}
           onChange={handleChange}
+          spellCheck="true"
         />
         <br></br>
         <br></br>
@@ -140,7 +143,7 @@ export default function Impact({ formData, setFormData }) {
           </p>
           <p style={{justifySelf:"center"}}>
             {charCount()}
-            {` of 360 Charachter Used`}
+            {` of 360 Characters Used`}
           </p>
         </div>
       </div>

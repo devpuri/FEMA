@@ -107,7 +107,7 @@ function Edit({ formData, setFormData }) {
                  backgroundColor: "#F8F8F8",
                  width:"100%"
                }}
-               name="postContent"  value = {editText} onChange={handleTextChange}/>
+               name="postContent"  value = {editText} onChange={handleTextChange} spellCheck="true"/>
                         
           </div>
           <p style={{ justifySelf: "end", marginTop:".5rem" }}> {count} of 360 Characters Used </p>

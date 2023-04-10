@@ -44,9 +44,10 @@ function Dashboard(){
               <hr />
             </div>
             <Grid item xs={8}>
-              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Future Resources</p> 
+              <p style={{ color:"#000", marginLeft: '1.8rem'}}>Links to Future Resources such as: IPAWS Lab, IPAWS Lab Support Phone Number, MDD Training Video, MDD User Guide</p> 
 
               </Grid>
+
           </Grid>
   
           <Grid item xs={9}>

@@ -29,7 +29,7 @@ function Edit({ formData, setFormData }) {
     ((formData.expiration_date != "" || formData.expiration_time != "") ? " til":"" )+
     (formData?.expiration_date != ""?" "+new Date(formData?.expiration_date).toLocaleDateString("en-US"):'') +
     (formData?.expiration_time != ""? " "+formData?.expiration_time:'');
-    formData.final_text_edit = text;
+    setFormData({ ...formData, final_text_edit: text });
     /* console.log('preview_message',formData?.preview_message)
     console.log('protective_actions_edittext',formData?.protective_actions_edittext)
     console.log('formData.expiration_date', new Date(formData?.expiration_date).toLocaleDateString("en-US"))
@@ -112,7 +112,7 @@ function Edit({ formData, setFormData }) {
                 backgroundColor: "#F8F8F8",
                 width:"100%"
               }}
-              name="postContent"  value = {editText} onChange={handleTextChange}/>
+              name="postContent"  value = {editText} onChange={handleTextChange} spellCheck="true"/>
           </div>
           <p style={{ justifySelf: "end" }}> {count} of 90 Characters Used </p>
           <br></br>
