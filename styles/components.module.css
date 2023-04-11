@@ -27,6 +27,7 @@
 
 /* hazard page */
 
+
 @media screen and (min-width: 1360px) {
 
   .hazardHeading {
@@ -44,7 +45,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 6rem 14rem 3rem;
+    grid-template-rows: 6rem 12rem 3rem;
     margin-top: 3rem;
   }
 
@@ -96,7 +97,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 6rem 14rem 3rem;
+    grid-template-rows: 6rem 10rem 3rem;
     margin-top: 3rem;
   }
 
@@ -139,7 +140,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 5rem 14rem 3rem;
+    grid-template-rows: 5rem 7rem 3rem;
   }
 
 
