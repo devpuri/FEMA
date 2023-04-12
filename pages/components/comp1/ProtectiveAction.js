@@ -107,7 +107,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 text-align="center"
                 style={{ fontSize: "20px", marginBottom: "2rem" }}
               >
-                Message preview:
+                Message Preview:
               </label>
               <p
                 className="masterText"

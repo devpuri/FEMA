@@ -38,7 +38,7 @@ function Dashboard(){
         <Grid container  spacing={2}>
       
           <br></br>
-          <Grid item xs={3}>
+          <Grid item xs={2}>
             <div style={{backgroundColor: "#fff",padding: "1rem",marginTop: "1rem"}}>
               <h1 style={{textAlign:"center", color:"#005287", fontSize:"1.3rem"}}>Resources</h1>
               <hr />
@@ -106,7 +106,7 @@ function Dashboard(){
                 <p style={{ color:"#000"}}>Pre-event</p>
               </Grid>
               <Grid item xs={1}>
-                <p style={{ color:"#000"}}>Heavy Rain</p>
+                <p style={{ color:"#000"}}>Heavy Rain </p>
               </Grid>
               <Grid item xs={8}>
               <p style={{ color:"#000"}}>Montgomery County EM: HEAVY RAIN in Montgomery County expected to begin at 9:00 AM will reduce visibility and cause flooding of roadways and low-lying areas. AVOID rising water. AVOID travel until further notice. CHECK our Facebook page for updates at https://www.facebook.com/MCNYEMO/.</p>
@@ -118,10 +118,10 @@ function Dashboard(){
                 <p style={{ color:"#000"}}>360</p>
               </Grid>
               <Grid item xs={1}>
-                <p style={{ color:"#000"}}>During/Post</p>
+                <p style={{ color:"#000"}}>During/Post </p>
               </Grid>
               <Grid item xs={1}>
-                <p style={{ color:"#000"}}>High Winds</p>
+                <p style={{ color:"#000"}}>High Winds </p>
               </Grid>
               <Grid item xs={8}>
               <p style={{ color:"#000"}}>Montgomery County EM: HIGH WIND warning in Montgomery County. High winds are dangerous winds that can cause power outages, damage to buildings, and carry flying debris, which can cause severe injury or death. IF OUTSIDE or DRIVING, go inside the nearest sturdy building, in a small interior room or on the lowest level. STAY indoors until further notice. </p>

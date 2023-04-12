@@ -134,7 +134,7 @@ export default function Expiration({ formData, setFormData }) {
         }}
         textAlign="center"
       >
-        <label>Message preview: </label>
+        <label>Message Preview: </label>
         <p
           className="masterText"
           type="text"

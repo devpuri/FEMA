@@ -179,7 +179,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
               marginBottom: "2rem",
             }}
           >
-            Message preview:
+            Message Preview:
           </label>
           <p
             type="text"

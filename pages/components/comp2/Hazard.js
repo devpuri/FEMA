@@ -143,7 +143,7 @@ export default function Hazard({ formData, setFormData }) {
             }}
             htmlFor="before"
           >
-            About to happen
+            About to Happen
             </label>
               <input
                 type="radio"
@@ -166,7 +166,7 @@ export default function Hazard({ formData, setFormData }) {
                 }}
                 htmlFor="after"
               >
-               Is happening / Has happened
+               Is Happening / Has Happened
               </label>
 
               
@@ -177,7 +177,7 @@ export default function Hazard({ formData, setFormData }) {
         </div>
         <div className={styles.hazardPreview} textalign="center">
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
-              Message preview: 
+              Message Preview: 
             </label>
             <p
               type="text"

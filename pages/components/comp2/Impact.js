@@ -119,7 +119,7 @@ export default function Impact({ formData, setFormData }) {
               marginBottom: "2rem",
             }}
           >
-            Message preview:
+            Message Preview:
           </label>
           <p
             type="text"
