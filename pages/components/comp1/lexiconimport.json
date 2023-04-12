@@ -1,0 +1,3827 @@
+[
+     {
+        "name": "Avalanche",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "There is the potential for AVALANCHE in [location]. Avalanches can occur quickly, causing injury or death and can impact roads and property in affected areas.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "An AVALANCHE has occurred in [location]. Avalanches can occur quickly, causing injury or death and can impact roads and property in affected areas.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID steep, unstable, [and/or] open and exposed slopes ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "all"
+            },
+            "9": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "10": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Avalanche warning in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Earthquake",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "An EARTHQUAKE occurred in [location]. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks [may/will] occur.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "An EARTHQUAKE occurred in [location]. There is a high risk of injury or death from being struck by falling objects, electrocution from downed power lines, and fires from broken gas lines. Aftershocks [may/will] occur.",
+                "note": "Note. Impacts for magnitude 5+. Magnitude 7, aftershocks *will* occur."
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID anything that could fall, such as lighting fixtures, furniture, or shelving ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "6": {
+                "text": "CHECK for and report gas leaks when returning to area [contact info] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT leave the building until after shaking has stopped ",
+                "note": "null",
+                "timing": "all"
+            },
+            "8": {
+                "text": "IF [BURIED, TRAPPED], tap on a pipe or wall so rescuers can locate you. Shout only as a last resort to protect your breathing",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "LOOK around and extinguish small fires in your immediate area [info] ",
+                "note": "Note. Must include information as to how to do so safely",
+                "timing": "all"
+            },
+            "10": {
+                "text": "SAFELY clean up spilled medicines, bleaches, gasoline, and other flammable liquids immediately [info] ",
+                "note": "Note. IF selected, required to include a way for people to get instructions on how to safely clean up materials.",
+                "timing": "after"
+            },
+            "11": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "WHEN YOU FEEL SHAKING, drop to the ground, cover your head and neck, and hold onto something sturdy. DO NOT run outside or move while shaking occurs",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Earthquake in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Landslide",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "LANDSLIDE risk in [location] has increased due to recent [weather/earthquake]. Landslides can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "LANDSLIDE has occurred in [location]. Additional landslides are possible and can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "all"
+            },
+            "8": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "IF DRIVING, do not drive around a barricade or on closed roads ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "IF IN A LOW-LYING AREA, move to higher ground ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "14": {
+                "text": "LISTEN for any unusual sounds that might indicate moving debris, such as trees cracking or boulders knocking together ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "STAY alert and awake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Landslide warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+    {
+        "name": "Mud/debris flow",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[MUDFLOW/DEBRIS FLOW] risk in [location] has increased due to recent [weather/earthquake]. [Mudflow/debris flow] can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[MUDFLOW/DEBRIS FLOW] has occurred in [location]. Additional [mudflow/debris flow] is possible and can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "10": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "IF DRIVING, do not drive around a barricade or on closed roads ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "IF IN A LOW-LYING AREA, move to higher ground ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "14": {
+                "text": "LISTEN for any unusual sounds that might indicate moving debris, such as trees cracking or boulders knocking together ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "STAY alert and awake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. [Mud/debris] flow warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Rock fall",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "Significant ROCK FALL risk in [location]. Rock fall can occur quickly, causing injury or death, destruction to roads, bridges, and property.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "Significant ROCK FALL has occurred in [location]. Rock fall can occur quickly, causing injury or death, destruction to roads, bridges, and property.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "4": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "after"
+            },
+            "6": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Leave area now. Rockfall warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Sink hole",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "n/a",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A large SINK HOLE has opened in [location]. There [may/will] be risks for additional sink holes, which can cause injury or death, and destroy roads, bridges and property.  ",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "6": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Sinkhole in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Volcano",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "VOLCANIC ACTIVITY is occurring in [location], which could mean an eruption could happen soon Volcanic debris, lava, and gas can move at high speeds and lead to severe injury or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A VOLCANIC ERUPTION has occurred in [location], releasing lava, ash, and poisonous gases. Volcanic debris, lava, and gas can move at high speeds and lead to death. Additional eruptions may occur.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID areas downstream of eruption ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "DO NOT drive in heavy ash fall ",
+                "note": "null",
+                "timing": "all"
+            },
+            "10": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "11": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "FOLLOW designated evacuation routes [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "13": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "14": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "15": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "all"
+            },
+            "16": {
+                "text": "IF you cannot evacuate, stay indoors until further notice ",
+                "note": "null",
+                "timing": "all"
+            },
+            "17": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "18": {
+                "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "21": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Leave area NOW. Volcano warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Blizzard",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "BLIZZARD conditions in [location] [may/will] bring blowing snow and high winds, resulting in extremely limited visibility and unsafe road conditions for travelers and drivers. Potential for power outages to occur.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "3": {
+                "text": "IF DRIVING, and you become stranded, hang a distress flag from the antenna or window and stay in your vehicle. Use seat covers and floor mats for insulation",
+                "note": "null",
+                "timing": "after"
+            },
+            "4": {
+                "text": "IF DRIVING, leave extra space between cars ",
+                "note": "null",
+                "timing": "after"
+            },
+            "5": {
+                "text": "IF DRIVING, make sure headlights are on. [Do/do not] use high beams.",
+                "note": "Note. Smoke, dust, and fog are reflective and high beams should not be used.",
+                "timing": "after"
+            },
+            "6": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "after"
+            },
+            "7": {
+                "text": "PREPARE by having non-perishable food and water on hand by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Blizzard conditions in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Dust storm",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "DUST STORM warning in [location]. Travel conditions [may/will] become unsafe. Sudden reduced visibility and vehicle collisions are [possible/likely]. ",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A DUST STORM is occurring/has occurred in [location], and [could result/has resulted] in vehicle collisions and road closures.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "2": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "IF DRIVING, safely pull off the road, put your vehicle in park, and turn off your car engine and lights. Take your foot off the brake. ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "all"
+            },
+            "6": {
+                "text": "IF you can't pull off the road safely, slow down, turn on lights, sound horn, and try to stay in your lane. Do not stop on road.",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Dust storm in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Extreme Cold",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "EXTREME COLD conditions in [location] will occur at [time]. Extended exposure to cold can cause dangerously low body temperature and damage to exposed skin, which can become life threatening.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "EXTREME COLD conditions are occurring in [location]. Extended exposure to cold can cause dangerously low body temperature and damage to exposed skin, which can become life threatening.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "[AVOID/REDUCE/RESCHEDULE] [all/prolonged] outdoor physical activity during the [hottest/coldest] part of the day ",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID [outdoor activities/being outdoors] during the [hottest/coldest] part of the day ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CHECK on [elderly, family members, neighbors] and make sure their homes are [heated/cooled] properly [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "6": {
+                "text": "DO NOT leave pets and other animals outdoors ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "IF OUTSIDE, wear several layers of warm clothing ",
+                "note": "null",
+                "timing": "all"
+            },
+            "8": {
+                "text": "LIMIT time outside to no more than [etc.] minutes ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Extreme cold in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Extreme Heat",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "EXTREME HEAT in [location] starting at [time]. Extremely dangerous heat conditions will occur, possibly leading to heat related illness, such as heat exhaustion and heat stroke.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "EXTREME HEAT in  [location] until [time]. Extremely dangerous heat conditions are occurring, possibly leading to heat related illness, such as heat exhaustion and heat stroke.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "[AVOID/REDUCE/RESCHEDULE] [all/prolonged] outdoor physical activity during the [hottest/coldest] part of the day ",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID [outdoor activities/being outdoors] during the [hottest/coldest] part of the day ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "AVOID direct sun exposure or make sure you take breaks in the shade",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "BRING pets and other animals indoors or provide water and shade if outside",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "6": {
+                "text": "CHECK on [elderly, family members, neighbors] and make sure their homes are [heated/cooled] properly [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT leave pets and other animals outdoors ",
+                "note": "null",
+                "timing": "all"
+            },
+            "8": {
+                "text": "IF OUTSIDE, wear light-colored loose clothing and a hat ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "IF without [heat/air conditioning], go to a recommended public shelter [or [heated/air conditioned] building] by [time]: [info] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "10": {
+                "text": "IF without safe shelter, go to a recommended public shelter by [time]: [info] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "11": {
+                "text": "LIMIT time outside to no more than [etc.] minutes ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "NEVER leave pets, children, or others who are in your care in a car ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Extreme heat in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "High Winds",
+        "360impact": {},
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID [glass, windows, outside doors, walls] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest sturdy building, in a small interior room or on the lowest level ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "SECURE outdoor objects, such as outdoor furniture and trash cans ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "STAY in an interior room of a sturdy building or in the lowest level in the building and wait for an all clear notification",
+                "note": "null",
+                "timing": "after"
+            },
+            "10": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "after"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Dangerous winds in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Flash Flood",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "FLASH FLOOD in [location] beginning at [time]. Flood waters can move swiftly and rise rapidly. Driving into flooded areas is extremely dangerous and may result in injury or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "FLASH FLOOD warning in [location]. Flood waters can move swiftly and rise rapidly. Driving into flooded areas is extremely dangerous and may result in injury or death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID rising water ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "all"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "7": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT travel by car or foot unless evacuating flooded area or under an evacuation order. ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "after"
+            },
+            "10": {
+                "text": "IF DRIVING, and floodwaters rise around your car, seek refuge on the roof or abandon the car for higher ground on foot",
+                "note": "null",
+                "timing": "after"
+            },
+            "11": {
+                "text": "IF DRIVING, do not drive around a barricade or on closed roads ",
+                "note": "null",
+                "timing": "after"
+            },
+            "12": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "after"
+            },
+            "13": {
+                "text": "IF DRIVING, safely pull off the road and stay in your vehicle with your seatbelt on. Wait for an all clear notice.",
+                "note": "null",
+                "timing": "after"
+            },
+            "14": {
+                "text": "IF IN A LOW-LYING AREA, move to higher ground ",
+                "note": "null",
+                "timing": "all"
+            },
+            "15": {
+                "text": "IF TRAPPED, go to the highest level of your home/building, including the roof. Do not climb into a closed attic. You may be unable to escape.",
+                "note": "null",
+                "timing": "after"
+            },
+            "16": {
+                "text": "IF you are alone and unable to [evacuate, etc.], contact local authorities at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "17": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "SECURE outdoor objects, such as outdoor furniture and trash cans ",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "STAY in an interior room of a sturdy building or in the lowest level in the building and wait for an all clear notification",
+                "note": "null"
+            },
+            "20": {
+                "text": "STAY off bridges over fast moving water ",
+                "note": "null",
+                "timing": "after"
+            },
+            "21": {
+                "text": "VISIT [URL] for evacuation preparation ",
+                "note": "Note. Only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Flash flood warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Fog",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "Hazardous FOG in [location] [may/will] significantly reduce visibility on roadways and cause dangerous driving conditions. Visibility can quickly drop to zero unexpectedly.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "Hazardous FOG in [location] [may/will] significantly reduce visibility on roadways and cause dangerous driving conditions. Visibility can quickly drop to zero unexpectedly.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "2": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "IF DRIVING, make sure headlights are on. [Do/do not] use high beams.",
+                "note": "Note. Smoke, dust, and fog are reflective and high beams should not be used.",
+                "timing": "all"
+            },
+            "4": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Delay travel. Dangerous fog in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Hail",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "HAIL in [location] [may/will] injure people and animals outdoors, and cause damage to vehicles and buildings.  ",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "HAIL in [location] [may/will] injure people and animals outdoors, and cause damage to vehicles and buildings.  ",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [glass, windows, outside doors, walls] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "5": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "all"
+            },
+            "6": {
+                "text": "IF DRIVING, safely pull off the road and stay in your vehicle with your seatbelt on. Wait for an all clear notice.",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Take cover. Dangerous hail in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Heavy Snow",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "HEAVY SNOWFALL in [location] beginning at [time]. Heavy snowfall [may/will] cause major travel problems, strand commuters, and disrupt emergency services.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "HEAVY SNOWFALL expected in [location]. Heavy snowfall [may/will] cause major travel problems, strand commuters, and disrupt emergency services.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "3": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "after"
+            },
+            "4": {
+                "text": "IF DRIVING, and you become stranded, hang a distress flag from the antenna or window and stay in your vehicle. Use seat covers and floor mats for insulation",
+                "note": "null",
+                "timing": "after"
+            },
+            "5": {
+                "text": "IF DRIVING, leave extra space between cars ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "after"
+            },
+            "7": {
+                "text": "PREPARE by having non-perishable food and water on hand by [time] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Heavy snow in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Heavy Rain",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "HEAVY RAIN in [location] [may/will] reduce visibility and cause flooding of roadways and low-lying areas.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "HEAVY RAIN in [location] [may/will] reduce visibility and cause flooding of roadways and low-lying areas.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID rising water ",
+                "note": "null",
+                "timing": "all"
+            },
+            "2": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "4": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "all"
+            },
+            "6": {
+                "text": "IF DRIVING, do not drive around a barricade or on closed roads ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "IF DRIVING, make sure headlights are on. [Do/do not] use high beams.",
+                "note": "Note. Smoke, dust, and fog are reflective and high beams should not be used.",
+                "timing": "all"
+            },
+            "8": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Delay travel. Heavy rain in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Hurricane/tropical cyclone/tropical storm",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[Hurricane/Tropical Cyclone/Tropical Storm] expected at [time] [may/will] cause damaging winds and flooding, leading to injury or death, loss of power and water, flying debris, and damage to buildings, roads, and bridges.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[Hurricane/Tropical Cyclone/Tropical Storm] [may/will] cause damaging winds and flooding, leading to injury or death, loss of power and water, flying debris, and damage to buildings, roads, and bridges.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID [glass, windows, outside doors, walls] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "COVER your face and head with your arms, a coat, or blanket to avoid injury from flying debris ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "after"
+            },
+            "8": {
+                "text": "FOLLOW designated evacuation routes [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "9": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "10": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "all"
+            },
+            "11": {
+                "text": "IF DRIVING, and floodwaters rise around your car, seek refuge on the roof or abandon the car for higher ground on foot",
+                "note": "null",
+                "timing": "after"
+            },
+            "12": {
+                "text": "IF IN A LOW-LYING AREA, move to higher ground ",
+                "note": "null",
+                "timing": "after"
+            },
+            "13": {
+                "text": "IF TRAPPED, go to the highest level of your home/building, including the roof. Do not climb into a closed attic. You may be unable to escape.",
+                "note": "null",
+                "timing": "after"
+            },
+            "14": {
+                "text": "IF without safe shelter, go to a recommended public shelter by [time]: [info] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "15": {
+                "text": "IF you are alone and unable to [evacuate, etc.], contact local authorities at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "16": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "17": {
+                "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "21": {
+                "text": "SECURE outdoor objects, such as outdoor furniture and trash cans ",
+                "note": "null",
+                "timing": "before"
+            },
+            "22": {
+                "text": "STAY in an interior room of a sturdy building or in the lowest level in the building and wait for an all clear notification",
+                "note": "null",
+                "timing": "after"
+            },
+            "23": {
+                "text": "STAY off bridges over fast moving water ",
+                "note": "null"
+            },
+            "24": {
+                "text": "VISIT [URL] for evacuation preparation ",
+                "note": "Note. Only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Hurricane warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Ice Storm",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "ICE STORM expected in [location]. Even a small amount of ice on roads [may/will] make travel [difficult/dangerous]. Ice can topple trees and power lines and can cut off power and communications.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "ICE STORM occurring in [location]. Even a small amount of ice on roads [may/will] make travel [difficult/dangerous]. Ice can topple trees and power lines and can cut off power and communications.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "IF DRIVING, and you become stranded, hang a distress flag from the antenna or window and stay in your vehicle. Use seat covers and floor mats for insulation",
+                "note": "null",
+                "timing": "after"
+            },
+            "5": {
+                "text": "IF DRIVING, safely pull off the road and stay in your vehicle with your seatbelt on. Wait for an all clear notice.",
+                "note": "null"
+            },
+            "6": {
+                "text": "PREPARE by having non-perishable food and water on hand by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Ice storm in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Severe Thunderstorm",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A SEVERE THUNDERSTORM in [location] expected at [time]. This storm [may/will] create [extremely strong and damaging winds, very large hail, severe lightning, flash flooding], which can cause damage to property, severe injury, or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A SEVERE THUNDERSTORM is in [location] now. This storm [may/will] create [extremely strong and damaging winds, very large hail, severe lightning, flash flooding], which can cause damage to property, severe injury, or death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID [glass, windows, outside doors, walls] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "AVOID touching metal objects, such as metal fences, railings, and bleachers ",
+                "note": "null",
+                "timing": "after"
+            },
+            "4": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "5": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "7": {
+                "text": "DO NOT go outside ",
+                "note": "null",
+                "timing": "after"
+            },
+            "8": {
+                "text": "DO NOT travel by car or foot unless evacuating flooded area or under an evacuation order. ",
+                "note": "null",
+                "timing": "after"
+            },
+            "9": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest sturdy building, in a small interior room or on the lowest level ",
+                "note": "null",
+                "timing": "after"
+            },
+            "10": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "SECURE outdoor objects, such as outdoor furniture and trash cans ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "STAY in an interior room of a sturdy building or in the lowest level in the building and wait for an all clear notification",
+                "note": "null",
+                "timing": "after"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Severe thunderstorm warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Snow Squall",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "SNOW SQUALL expected in [location]. Snow squall is intense bursts of snow and wind and cause limited or no visibility and unsafe road conditions.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "SNOW SQUALL in [location]. Snow squall is intense bursts of snow and wind and cause limited or no visibility and unsafe road conditions.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "IF DRIVING, reduce your speed, turn on your headlights and hazard lights and allow plenty of distance between you and the car in front of you. ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Snow squall in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Storm Surge",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "STORM SURGE [may/will] cause significant flooding, leading to loss of power/ water, damage to buildings/roads/bridges, injury or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "STORM SURGE [may/will] cause significant flooding, leading to loss of power/ water, damage to buildings/roads/bridges, injury or death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID rising water ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "all"
+            },
+            "5": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "FOLLOW designated evacuation routes [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "7": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "8": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "all"
+            },
+            "9": {
+                "text": "IF DRIVING, and floodwaters rise around your car, seek refuge on the roof or abandon the car for higher ground on foot",
+                "note": "null",
+                "timing": "after"
+            },
+            "10": {
+                "text": "IF DRIVING, do not drive around a barricade or on closed roads ",
+                "note": "null",
+                "timing": "after"
+            },
+            "11": {
+                "text": "IF IN A LOW-LYING AREA, move to higher ground ",
+                "note": "null",
+                "timing": "after"
+            },
+            "12": {
+                "text": "IF TRAPPED, go to the highest level of your home/building, including the roof. Do not climb into a closed attic. You may be unable to escape.",
+                "note": "null",
+                "timing": "after"
+            },
+            "13": {
+                "text": "IF you are alone and unable to [evacuate, etc.], contact local authorities at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "14": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "15": {
+                "text": "MOVE inland away from beaches, marinas, harbors, shoreline areas and other water ways ",
+                "note": "null",
+                "timing": "all"
+            },
+            "16": {
+                "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "17": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "VISIT [URL] for evacuation preparation ",
+                "note": "Note. Only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Storm surge warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Tornado",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": " TORNADO in [location] expected at [time]. Tornadoes contain [dangerous and life-threatening winds, hail, lightning, rain]. Tornadoes can cause power outages, destroy buildings and carry flying debris, causing injury or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A [radar indicated/confirmed on the ground] TORNADO in [location]. Tornadoes contain [dangerous and life-threatening winds, hail, lightning, rain]. Tornadoes can cause power outages, destroy buildings and carry flying debris, causing injury or death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID [glass, windows, outside doors, walls] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "AVOID touching metal objects, such as metal fences, railings, and bleachers ",
+                "note": "null",
+                "timing": "after"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "COVER your face and head with your arms, a coat, or blanket to avoid injury from flying debris ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "IF DRIVING, do not park under an overpass ",
+                "note": "null",
+                "timing": "after"
+            },
+            "7": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest sturdy building, in a small interior room or on the lowest level ",
+                "note": "null",
+                "timing": "after"
+            },
+            "8": {
+                "text": "IF without safe shelter, go to a recommended public shelter by [time]: [info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "SECURE outdoor objects, such as outdoor furniture and trash cans ",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "STAY in an interior room of a sturdy building or in the lowest level in the building and wait for an all clear notification",
+                "note": "null",
+                "timing": "after"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Tornado warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Tsunami",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "TSUNAMI WARNING. Miles long surge of water is now approaching [location]. People who do not evacuate low lying areas could be injured or die.  ",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "2": {
+                "text": "DO NOT go toward the coast ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT wait [to see rising water/for natural signs of tsunami]. Get to higher ground NOW. ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null"
+            },
+            "6": {
+                "text": "FOLLOW designated evacuation routes [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "7": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "IF IN A LOW-LYING AREA, move 100 feet up (or the equivalent of a 10 story building) and at least 1 mile inland. ",
+                "note": "Note. Provide a street, landmark, or location that is 1 mile inland from coast to indicate distance needed to travel",
+                "timing": "before"
+            },
+            "9": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "MOVE inland away from beaches, marinas, harbors, shoreline areas and other water ways ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "MOVE toward [location] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Move to higher ground NOW. Tsunami warning in this location. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Winter Storm",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "WINTER STORM in [location] will bring heavy snow, sleet, ice, freezing rain at [time]. Considerable travel problems are [expected/possible] due to unsafe road conditions and traffic delays. Power outages are possible.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "WINTER STORM in [location] will bring heavy snow, sleet, ice, freezing rain at [time]. Considerable travel problems are [expected/possible] due to unsafe road conditions and traffic delays. Power outages are possible.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID travel [until further notice/until [time]] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT leave pets and other animals outdoors ",
+                "note": "null",
+                "timing": "after"
+            },
+            "5": {
+                "text": "IF DRIVING, and you become stranded, hang a distress flag from the antenna or window and stay in your vehicle. Use seat covers and floor mats for insulation",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "IF DRIVING, leave extra space between cars ",
+                "note": "null",
+                "timing": "after"
+            },
+            "7": {
+                "text": "IF DRIVING, reduce speed ",
+                "note": "null",
+                "timing": "after"
+            },
+            "8": {
+                "text": "PREPARE by having non-perishable food and water on hand by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "STAY indoors as much as possible ",
+                "note": "null",
+                "timing": "all"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Avoid travel. Winter storm warning in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Wildfire",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[WILDFIRE WARNING], [Level 1 Level 2, Level 3], [Ready, Set, Go], [Mandatory/Voluntary Evacuation]. Visibility in area will be reduced and roads/evacuation routes can become blocked; if you do not leave  by [time], you could be trapped, injured, or killed.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[WILDFIRE WARNING], [Level 1 Level 2, Level 3], [Ready, Set, Go], [Mandatory/Voluntary Evacuation]]. Visibility in area will be reduced and roads/evacuation routes can become blocked; if you do not leave now, you could be trapped, injured, or killed.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "4": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "6": {
+                "text": "DO NOT use [route]. Roads are blocked ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "IF you are alone and unable to [evacuate, etc.], contact local authorities at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "8": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "9": {
+                "text": "LOOK around and extinguish small fires in your immediate area [info] ",
+                "note": "Note. Must include information as to how to do so safely"
+            },
+            "10": {
+                "text": "MAKE a plan for your pets or other animals. Visit [URL] for a list of shelters that accept animals. ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "MOVE in a [directional] direction to avoid [fumes/smoke/fire/ash] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "MOVE toward [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "13": {
+                "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Leave area NOW. Wildfire in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Chemical release",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A CHEMICAL RELEASE has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A CHEMICAL RELEASE has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "12": {
+                "text": "IF [HURT, SICK], and need emergency care, call 911 ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "REPORT [gas leak, exposure to [hazard]] to [source] to receive instructions [contact info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "17": {
+                "text": "SEAL any gaps/openings with tape to keep bad air out ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Chemical release in area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Explosion",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "An EXPLOSION has occurred in [location], leading to road closures, traffic delays, and reduced visibility in area. Fires, downed power lines, and debris in immediate area [possible/has occurred].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "An EXPLOSION has occurred in [location], leading to road closures, traffic delays, and reduced visibility in area. Fires, downed power lines, and debris in immediate area [possible/has occurred].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CHECK for and report gas leaks when returning to area [contact info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "IF [HURT, SICK], get medical attention at [nearest hospital, etc.] [immediately, once situation is all clear, etc.]",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "LOOK around and extinguish small fires in your immediate area [info] ",
+                "note": "Note. Must include information as to how to do so safely",
+                "timing": "before"
+            },
+            "14": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Explosion in this area.  ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Building Fire",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "BUILDING FIRE has occurred in [location], leading to road closures, traffic delays, and reduced visibility in area. Exposure to smoke is dangerous to health and safety.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "BUILDING FIRE has occurred in [location], leading to road closures, traffic delays, and reduced visibility in area. Exposure to smoke is dangerous to health and safety.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Building fire in this area ",
+                "note": "null"
+            }
+        }
+    },
+    {
+        "name": "Industrial Plant Fire",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "INDUSTRIAL PLANT FIRE [with potential release of toxic fumes] has occurred in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "INDUSTRIAL PLANT FIRE [with potential release of toxic fumes] has occurred in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "12": {
+                "text": "IF [HURT, SICK], and need emergency care, call 911 ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "REPORT [gas leak, exposure to [hazard]] to [source] to receive instructions [contact info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "17": {
+                "text": "SEAL any gaps/openings with tape to keep bad air out ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Industrial plant fire in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Hazardous Materials Release",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A HAZARDOUS MATERIALS release has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A HAZARDOUS MATERIALS release has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "12": {
+                "text": "IF [HURT, SICK], and need emergency care, call 911 ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "REPORT [gas leak, exposure to [hazard]] to [source] to receive instructions [contact info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "17": {
+                "text": "SEAL any gaps/openings with tape to keep bad air out ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Hazardous material release in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Toxic fumes",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "TOXIC FUMES released in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "TOXIC FUMES released in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "BRING pets and other animals indoors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "11": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "12": {
+                "text": "IF [HURT, SICK], and need emergency care, call 911 ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "16": {
+                "text": "REPORT [gas leak, exposure to [hazard]] to [source] to receive instructions [contact info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "17": {
+                "text": "SEAL any gaps/openings with tape to keep bad air out ",
+                "note": "null",
+                "timing": "before"
+            },
+            "18": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "19": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "20": {
+                "text": "TURN OFF all fans and heating and air conditioning systems ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Toxic fumes in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Radiological Release/Accident",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A RADIOLOGICAL [release/accident] has occurred in [location]. Exposure to even small levels of radiation can be dangerous to health and safety.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A RADIOLOGICAL [release/accident] has occurred in [location]. Exposure to even small levels of radiation can be dangerous to health and safety.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CLOSE air conditioner fresh-air intake ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CLOSE doors and windows ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CLOSE fireplace dampers ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "9": {
+                "text": "IF DRIVING, to evacuate area, keep car windows and vents closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "IF OUTSIDE [OR DRIVING], go inside the nearest building and into a small interior room ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "SEAL any gaps/openings with tape to keep bad air out ",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "15": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Leave area NOW. Radiation release in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Bridge collapse",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "BRIDGE COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, debris, and reduced visibility in area [may occur/has occurred].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "BRIDGE COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, debris, and reduced visibility in area [may occur/has occurred].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "FIND alternate routes ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Bridge collapse in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Building collapse",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "BUILDING COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, downed power lines, debris, and reduced visibility in immediate area [may occur/has occurred].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "BUILDING COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, downed power lines, debris, and reduced visibility in immediate area [may occur/has occurred].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DELAY road travel [due to reduced visibility, due to slick roads, to avoid damage to vehicle, etc.]",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "RUN away from [location]. Leave belongings behind. ",
+                "note": "null"
+            },
+            "10": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Building collapse in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Dam/Levee failure",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[DAM/LEVEE] FAILURE in [location] possible. Potential for life threatening flooding to occur and catastrophic amounts of fast moving [surge/water].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[DAM/LEVEE] FAILURE in [location]. Potential for life threatening flooding to occur and catastrophic amounts of fast moving [surge/water].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID [downed trees, anything that may be touching downed power lines, and debris] ",
+                "note": "null",
+                "timing": "after"
+            },
+            "2": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "3": {
+                "text": "AVOID rising water ",
+                "note": "null",
+                "timing": "all"
+            },
+            "4": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "7": {
+                "text": "DO NOT walk or drive through moving water or on flooded roadways ",
+                "note": "null",
+                "timing": "after"
+            },
+            "8": {
+                "text": "FOLLOW evacuation orders [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "all"
+            },
+            "9": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "all"
+            },
+            "10": {
+                "text": "IF TRAPPED, go to the highest level of your home/building, including the roof. Do not climb into a closed attic. You may be unable to escape.",
+                "note": "null",
+                "timing": "after"
+            },
+            "11": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "12": {
+                "text": "MOVE to higher ground [immediately, by [time]] ",
+                "note": "null",
+                "timing": "all"
+            },
+            "13": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "all"
+            },
+            "14": {
+                "text": "STAY indoors until further notice",
+                "note": "null"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. [Dam/Levee] failure in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Active Shooter",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "ACTIVE SHOOTER in [location]. You could be shot, injured or killed.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "ACTIVE SHOOTER in [location]. You could be shot, injured or killed.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CALL 911 when you are safe and can describe the [[attacker/suspect], location, weapons, etc.] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT confront [shooter/suspect/group] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "FIGHT as a last resort ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "HIDE by going into the nearest room. Lock and block doors. Turn off lights & cell phone ringer. Stay silent. ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "LOCK and block doors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "RUN away from [location]. Leave belongings behind. ",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "13": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "14": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place NOW. Active shooter in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Bomb Threat",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "BOMB THREAT in [location]. Potential for deadly explosions. Roads closures and traffic delays possible in area.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "BOMB THREAT in [location]. Potential for deadly explosions. Roads closures and traffic delays possible in area.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Bomb threat in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Civil Disturbance",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "CIVIL DISTURBANCE in [location]. May cause [road closures, property damage, injury, or death].\u00a0",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "CIVIL DISTURBANCE in [location]. May cause [road closures, property damage, injury, or death].\u00a0",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "BE READY to [evacuate/leave] [location] when advised by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT confront [shooter/suspect/group] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "LOCK and block doors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Civil disturbance in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Suspect in Area",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "Law enforcement personnel are searching for [armed/dangerous] suspect in [location]. [Person description].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "Law enforcement personnel are searching for [armed/dangerous] suspect in [location]. [Person description].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT confront [shooter/suspect/group] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "7": {
+                "text": "LOCK and block doors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Suspect in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Law Enforcement Activity",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[Law enforcement/Police] [activity/presence/situation/incident] in [location]. Road closures and traffic delays possible in area.  ",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[Law enforcement/Police] [activity/presence/situation/incident] in [location]. Road closures and traffic delays possible in area.  ",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "6": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Shelter in place. Law enforcement activity in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Hostage Taking",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "HOSTAGES have been taken by an [armed] person in [location]. Roads [are/will be] closed in area, causing traffic delays.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "HOSTAGES have been taken by an [armed] person in [location]. Roads [are/will be] closed in area, causing traffic delays.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "5": {
+                "text": "LOCK and block doors ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "STAY away from [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Hostage taking in this area.",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Air Quality",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "AIR QUALITY in [location] has reached [unhealthy/hazardous levels] for [sensitive groups, including those with heart/lung disease and asthma, older adults, children]/[everyone]. Exposure can irritate the throat and lungs and may cause shortness of breath, coughing/wheezing, and chest pain.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "AIR QUALITY in [location] has reached [unhealthy/hazardous levels] for [sensitive groups, including those with heart/lung disease and asthma, older adults, children]/[everyone]. Exposure can irritate the throat and lungs and may cause shortness of breath, coughing/wheezing, and chest pain.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "2": {
+                "text": "LIMIT time outside to no more than [etc.] minutes ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "STAY indoors as much as possible ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Poor air quality in area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Bio-Hazard",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A BIOLOGICAL HAZARD has been identified in [location]. Exposure to viruses, bacteria, and/or contaminated materials may cause infection or death.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A BIOLOGICAL HAZARD has been identified in [location]. Exposure to viruses, bacteria, and/or contaminated materials may cause infection or death.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "CONTACT [source] to report [information/exposure/suspicious activity/suspect, etc.] at [contact info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "COVER your nose and mouth with a cloth/mask to protect breathing from [smoke, particles, ash, fumes, etc.] while [evacuating/sheltering/outside/near area] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "DO NOT enter [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "DO NOT return to area after evacuation [until/unless] [authorized/directed] by local officials ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "8": {
+                "text": "IF experiencing [symptoms], contact [source] at [contact info] ",
+                "note": "Note. Symptoms should be included  in consultation with public health officials.  Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "9": {
+                "text": "LEAVE areas near [location] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "10": {
+                "text": "STAY indoors until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "11": {
+                "text": "WASH your hands with soap and water for at least 20 seconds ",
+                "note": "null",
+                "timing": "before"
+            },
+            "12": {
+                "text": "WHEN IN PUBLIC, stay [distance] away from other people who are not a part of your household ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. Bio-hazard in this area",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Infectious Disease/Novel Pandemic",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "A [contagious infectious disease outbreak/novel pandemic] has been identified in [location]. Exposure may cause [fever, diarrhea, fatigue, muscle aches, and/or may be life threatening].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "A [contagious infectious disease outbreak/novel pandemic] has been identified in [location]. Exposure may cause [fever, diarrhea, fatigue, muscle aches, and/or may be life threatening].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CLEAN and disinfect commonly used objects and surfaces, such as doorknobs, counters, and light switches ",
+                "note": "null",
+                "timing": "before"
+            },
+            "3": {
+                "text": "FOLLOW instructions from [source] ",
+                "note": "Note. Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc.",
+                "timing": "before"
+            },
+            "4": {
+                "text": "STAY at home as much as possible to prevent the spread of disease  ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "WASH your hands with soap and water for at least 20 seconds ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "WHEN IN PUBLIC, cover your mouth and nose with a mask ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "WHEN IN PUBLIC, stay [distance] away from other people who are not a part of your household ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. [Infectious Disease/Novel Pandemic]",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "911 Service Outage",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "911 SERVICES are down for [location]. Delays in [law enforcement, ambulance, fire service] response may occur.  ",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "911 SERVICES are down for [location]. Delays in [law enforcement, ambulance, fire service] response may occur.  ",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CALL or text [phone number] if you or others are [injured/in danger/trapped/buried/have an emergency] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "TAG [social media account] or use [#hashtag] on [Twitter, Facebook, etc.] to report emergency ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "911 outage in this area. If emergency, call [info] ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Blackout/Brownout/Power Outage",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "Temporary [rolling BLACKOUT/BROWNOUT/POWER OUTAGE] planned for [location]. [May/will] affect air conditioning/heating/fans, medical equipment, electronics, and water for drinking/eating, showering/toilet. Loss of refrigeration may affect perishable food.",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "Temporary [rolling BLACKOUT/BROWNOUT/POWER OUTAGE] planned for [location]. [May/will] affect air conditioning/heating/fans, medical equipment, electronics, and water for drinking/eating, showering/toilet. Loss of refrigeration may affect perishable food.",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK on [elderly, family members, neighbors] and make sure their homes are [heated/cooled] properly [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic."
+            },
+            "3": {
+                "text": "IF without [heat/air conditioning], go to a recommended public shelter [or [heated/air conditioned] building] by [time]: [info] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "4": {
+                "text": "KEEP freezers and refrigerators closed ",
+                "note": "null",
+                "timing": "before"
+            },
+            "5": {
+                "text": "PREPARE by filling plastic bottles with water by [time]. Keep bottles in freezer/fridge to keep food cool ",
+                "note": "null",
+                "timing": "before"
+            },
+            "6": {
+                "text": "PREPARE by having non-perishable food and water on hand by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "7": {
+                "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs ",
+                "note": "null",
+                "timing": "before"
+            },
+            "8": {
+                "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time] ",
+                "note": "null",
+                "timing": "before"
+            },
+            "9": {
+                "text": "UNPLUG or disconnect [electronics, appliances] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. [Blackout/brownout] in this area. ",
+                "note": "null"
+            }
+        }
+    },
+     {
+        "name": "Water Service Disruption",
+        "360impact": {
+            "1": {
+                "timing": "before",
+                "text": "[NO WATER SERVICE/UTILITY FAILURE] in [location]. [Water is expected to be off for [time]/Return to normal status unknown at this time].",
+                "note": "null"
+            },
+            "2": {
+                "timing": "after",
+                "text": "[NO WATER SERVICE/UTILITY FAILURE] in [location]. [Water is expected to be off for [time]/Return to normal status unknown at this time].",
+                "note": "null"
+            }
+        },
+        "360protectiveaction": {
+            "1": {
+                "text": "AVOID area around [location] until further notice",
+                "note": "null",
+                "timing": "before"
+            },
+            "2": {
+                "text": "CHECK [source] for [updates/information] at [info] ",
+                "note": "Note. If inserting a URL, only provide links to websites that can handle influx of traffic.",
+                "timing": "before"
+            },
+            "3": {
+                "text": "WAIT for [further instructions/updates/more information] from [source] ",
+                "note": "null",
+                "timing": "before"
+            }
+        },
+        "protectiveaction90": {
+            "1": {
+                "text": "Check local media. No water service in this area. ",
+                "note": "null"
+            }
+        }
+    }
+]

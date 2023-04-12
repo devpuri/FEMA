@@ -13,6 +13,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
   };
 
   const getData = () => {
+    setFormData({ ...formData, protective_actions_edit_text: ""});
     var data = [];
     text = [];
     checked = [];

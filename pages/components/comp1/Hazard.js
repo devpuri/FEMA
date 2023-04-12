@@ -10,6 +10,11 @@ import styles from "../../../styles/components.module.css";
 export default function Hazard({ formData, setFormData }) {
   const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
+  var nData = [];
+for (var i = 0;i<data.length;i++){
+    nData = nData.concat(data[i].htype);
+ }
+console.log(nData);
 
 
   // handle change event of the country dropdown
@@ -52,7 +57,7 @@ export default function Hazard({ formData, setFormData }) {
             </div>
 
           <div className={styles.hazardAndType}>
-            <div className={styles.hazardType}>
+            {/* <div className={styles.hazardType}>
               <label>
                 Hazard Category
                 <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
@@ -77,7 +82,7 @@ export default function Hazard({ formData, setFormData }) {
                   getOptionValue={(x) => x.country_code}
                 />
               </label>
-            </div>
+            </div> */}
 
             <div className={styles?.hazard}>
               <label>
@@ -97,10 +102,9 @@ export default function Hazard({ formData, setFormData }) {
                 <Select
                   placeholder="Select Hazard"
                   value={formData?.hazard}
-                  options={formData?.hazard_values}
+                  options={nData}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
-                  getOptionValue={(x) => x.code}
                 />
               </label>
             </div>

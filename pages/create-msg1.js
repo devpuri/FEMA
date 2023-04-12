@@ -74,7 +74,6 @@ function CreateMsg2({ props }) {
       (activeStep == 0 && dupdata.message_from == "") ||
       (activeStep == 1 &&
         (dupdata.hazard == "" ||
-          dupdata.hazard_type == "" ||
           dupdata.hazard_radio_value == ""))
     ) {
       toast.error("Please Fill all fields", {
