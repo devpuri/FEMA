@@ -23,16 +23,16 @@ export default function Hazard({ formData, setFormData }) {
     });
   };
 
-
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
-    setFormData({ ...formData, hazard_type_value: obj,impact_edit_text :"" });
+    setFormData({ ...formData, hazard_type_value: obj,impact_edit_text :"" ,  impactLoadFlag:true});
+
   };
   // sk-1 handle change event of the  hazard radio value
   const handleHazardChange = (obj) => {
     var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value,impact_edit_text :"" });
+    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value,impact_edit_text :"" ,  impactLoadFlag:true });
   };
 
   // generate the link when both dropdowns are selected

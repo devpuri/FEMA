@@ -43,7 +43,9 @@ function GetStepContent(step) {
     expiration_time:'',
     hazard_values:[],
     preview_message:'',
-    final_text_edit :''
+    final_text_edit :'',
+    protectiveLoadFlag : true,
+
   });
   dupdata = formData;
   switch (step) {

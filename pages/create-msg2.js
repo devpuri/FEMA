@@ -41,7 +41,8 @@ function GetStepContent(step) {
     hazard_types: [],
     impact_edit_text :"",
     protective_actions_edit_text:"",
-    final_text_edit:""
+    final_text_edit:"",
+    impactLoadFlag : true,
   });
   dupdata = formData;
   switch (step) {

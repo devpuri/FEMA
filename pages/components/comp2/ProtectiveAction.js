@@ -62,13 +62,13 @@ export default function ProtectiveAction({ formData, setFormData }) {
     checked[e.target.id] = !checked[e.target.id];
     setIsChecked(checked);
     setTextField(option);
-    setFormData({ ...formData, protective_actions_edit_text: option });
+    setFormData({ ...formData, protective_actions_edit_text: option ,final_text_edit:""});
     setvalue(option);
   };
   const handleChangeText = (e) => {
     setvalue(e.target.value);
     option = e.target.value;
-    setFormData({ ...formData, protective_actions_edit_text: e.target.value });
+    setFormData({ ...formData, protective_actions_edit_text: e.target.value,final_text_edit:"" });
   };
   function charCount() {
     var text =

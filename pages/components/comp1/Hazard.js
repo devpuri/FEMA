@@ -23,12 +23,12 @@ export default function Hazard({ formData, setFormData }) {
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
-    setFormData({ ...formData, hazard: obj,protective_actions_edittext :'' });
+    setFormData({ ...formData, hazard: obj,protective_actions_edittext :'' , protectiveLoadFlag : true});
   };
   // handle change event of the hazard radio
   const handleHazardChange = (obj) => {
     var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :''});
+    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :'' , protectiveLoadFlag : true});
   };
   // generate the link when both dropdowns are selected
   useEffect(() => {

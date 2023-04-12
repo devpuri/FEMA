@@ -5,7 +5,6 @@ import * as React from "react";
 import styles from "../../../styles/components.module.css";
 
 export default function Impact({ formData, setFormData }) {
-
   let text = "";
   if (
     formData?.hazard_type_value.impact
@@ -29,12 +28,13 @@ export default function Impact({ formData, setFormData }) {
     color: "#34517F",
   };
 
-  if (formData?.impact_edit_text == "") {
-    formData.impact_edit_text = text;
+  if (formData?.impact_edit_text == "" && formData?.impactLoadFlag) {
+    setFormData({ ...formData, impact_edit_text: text });
+
   }
   const handleChange = (e) => {
-    setFormData({ ...formData, impact_edit_text: e.currentTarget.value });
-    console.log(formData);
+    setFormData({ ...formData, impact_edit_text: e.target.value, impactLoadFlag:false });
+    console.log(e.target.value);
   };
 
   function charCount() {

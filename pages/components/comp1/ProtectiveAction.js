@@ -12,16 +12,17 @@ export default function ProtectiveAction({ formData, setFormData }) {
     fontFamily: "Arial",
     width: "300px",
   };
-console.log(formData);
-  if (formData?.protective_actions_edittext == "") {
-    formData.protective_actions_edittext =
-      formData?.hazard.protectiveaction[0].text;
+  if (formData?.protective_actions_edittext == "" && formData?.protectiveLoadFlag) {
+      setFormData({
+        ...formData,
+        protective_actions_edittext: formData?.hazard.protectiveaction[0].text, final_text_edit:"",
+      });
   }
 
   const handleChange = (e) => {
     setFormData({
       ...formData,
-      protective_actions_edittext: e.currentTarget.value,
+      protective_actions_edittext: e.currentTarget.value, protectiveLoadFlag:false,final_text_edit:"",
     });
   };
 
