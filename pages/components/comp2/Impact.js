@@ -5,7 +5,6 @@ import * as React from "react";
 import styles from "../../../styles/components.module.css";
 
 export default function Impact({ formData, setFormData }) {
-
   let text = "";
   if (
     formData?.hazard_type_value.impact

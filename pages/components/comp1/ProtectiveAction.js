@@ -94,7 +94,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             <br></br>
         {formData?.hazard.protectiveaction[0].note !== 'null'?(<div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <p style={{color:"red"}}>Note</p>
-                  <div className="tooltipText" style={{ left: "125%"}}>
+                  <div className="tooltipText">
                     NOTE: {formData?.hazard.protectiveaction[0].note}
                   </div>
                 </div>)
@@ -129,7 +129,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                 {formData?.preview_message}{" "}
                 {formData?.protective_actions_edittext}
               </p>
-              <p style={{ justifySelf: "center" }}>
+              <p style={{ justifySelf: "end" }}>
                 {formData?.preview_message.length +
                   formData?.protective_actions_edittext.length +
                   1}{" "}

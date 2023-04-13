@@ -72,7 +72,7 @@ function CreateMsg2({ props }) {
     if (
       (activeStep == 0 && dupdata.message_from == "") ||
       (activeStep == 1 &&
-        (dupdata.hazard_category == "" ||
+        (
           dupdata.hazard_radio_value == "" ||
           dupdata.hazard_type_value == ""))
     ) {

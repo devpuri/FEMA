@@ -73,7 +73,6 @@ function CreateMsg2({ props }) {
       (activeStep == 0 && dupdata.message_from == "") ||
       (activeStep == 1 &&
         (dupdata.hazard == "" ||
-          dupdata.hazard_type == "" ||
           dupdata.hazard_radio_value == ""))
     ) {
       toast.error("Please Fill all fields", {
@@ -141,7 +140,7 @@ function CreateMsg2({ props }) {
           }}
         >
           <h1 style={{ fontSize: "1.3rem", fontWeight: 300, margin: 0 }}>
-            90- Character WEA
+            90-Character WEA
           </h1>
         </div>
       </div>

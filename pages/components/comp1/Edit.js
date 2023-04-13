@@ -36,7 +36,6 @@ function Edit({ formData, setFormData }) {
     console.log('formData.expiration_time', formData?.expiration_time) */
   }else{
     text = formData?.final_text_edit;
-
   }
    
   const [count, setCount] = useState(text.length);
@@ -46,7 +45,6 @@ function Edit({ formData, setFormData }) {
     setEditText(obj.target.value);
     setCount(obj.target.value.length);
     setFormData({ ...formData, final_text_edit: obj.target.value });
-
   };
 
   // const [msg, setMsg] = useState(initialState);
