@@ -10,6 +10,11 @@ import styles from "../../../styles/components.module.css";
 export default function Hazard({ formData, setFormData }) {
   const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
+  var nData = [];
+for (var i = 0;i<data.length;i++){
+    nData = nData.concat(data[i].htype);
+ }
+console.log(nData);
 
 
   // handle change event of the country dropdown
@@ -23,12 +28,12 @@ export default function Hazard({ formData, setFormData }) {
   // handle change event of the language dropdown
   const handleLanguageChange = (obj) => {
     setLang(obj);
-    setFormData({ ...formData, hazard: obj,protective_actions_edittext :'' });
+    setFormData({ ...formData, hazard: obj,protective_actions_edittext :'' , protectiveLoadFlag : true});
   };
   // handle change event of the hazard radio
   const handleHazardChange = (obj) => {
     var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :''});
+    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :'' , protectiveLoadFlag : true});
   };
   // generate the link when both dropdowns are selected
   useEffect(() => {
@@ -52,36 +57,15 @@ export default function Hazard({ formData, setFormData }) {
             </div>
 
           <div className={styles.hazardAndType}>
-            <div className={styles.hazardType}>
-              <label>
-                Hazard Category
-                <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
-                  <Image
-                    alt="N/A"
-                    style={{ width: "21px" }}
-                    src={infoIcon}
-                  ></Image>
-                  <div className="tooltipText">
-                    NOTE: Select a Hazard Category to filter the Hazards list
-                  </div>
-                </div>
-                <br></br>
-                <Select
-                  placeholder="Select Category"
-                  color="#34517F"
-                  styles={{ color: "#34517F" }}
-                  value={formData?.hazard_type}
-                  options={data}
-                  onChange={handleCountryChange}
-                  getOptionLabel={(x) => x.hcategory}
-                  getOptionValue={(x) => x.country_code}
-                />
-              </label>
-            </div>
+           
 
-            <div className={styles?.hazard}>
+            <div style={{textAlign:"center"}}>
+              <div >
               <label>
-                Hazard
+                Hazard 
+                </label>
+              
+                
                 <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                   <Image
                     alt="N/A"
@@ -90,23 +74,23 @@ export default function Hazard({ formData, setFormData }) {
                   ></Image>
                   <div className="tooltipText">
                     NOTE: Select the Hazard that represents the event that is
-                    leading to this alert/warning being issued
+                    leading to this alert/warning being issued.
                   </div>
                 </div>
+                </div>
+                
                 <br></br>
                 <Select
                   placeholder="Select Hazard"
                   value={formData?.hazard}
-                  options={formData?.hazard_values}
+                  options={nData}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
-                  getOptionValue={(x) => x.code}
                 />
-              </label>
+              
             </div>
-          </div>
-
-          <div className={styles.hazardTime}>
+            
+            <div className={styles.hazardTime}>
             <div className={styles.hazardTimeMainLabel}>
               <div className={styles.HazardTimeHeading}>The Hazard:
                 <div className="tooltip" style={{marginLeft:"1rem"}}>
@@ -120,8 +104,9 @@ export default function Hazard({ formData, setFormData }) {
                   </div>
                 </div>
                 </div>
-                <form>
-                <input
+                <form style={{display:"flex", flexDirection:"column", gap:"1.5rem"}}>
+                  <div>
+                  <input
                 type="radio"
                 value="aboutToHappen"
                 id="aboutToHappen"
@@ -142,9 +127,12 @@ export default function Hazard({ formData, setFormData }) {
                 }}
                 htmlFor="aboutToHappen"
               >
-                About to happen
+                About to Happen
               </label>
                  <></>
+                  </div>
+                
+              <div>
                   <input
                     type="radio"
                     value="isHappend"
@@ -166,17 +154,20 @@ export default function Hazard({ formData, setFormData }) {
                     }}
                     htmlFor="isHappend"
                   >
-                    Is happening / Has happened
+                    Is Happening / Has Happened
                   </label>
-                
+                  </div>
                 </form>
             </div>
           </div>
+          </div>
+
+          
         </div>
 
         <div className={styles.hazardPreview} >
           <label className={styles.messagePrev}  style={{ fontSize: "20px", marginBottom: "2rem" }}>
-              Message preview:{" "}
+              Message Preview:{" "}
             </label>
           <p
             type="text"

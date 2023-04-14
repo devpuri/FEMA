@@ -45,7 +45,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 6rem 12rem 3rem;
+    grid-template-rows: 1fr 1fr;
     margin-top: 3rem;
   }
 
@@ -53,24 +53,26 @@
     display: flex;
     flex-direction: row;
     gap: 1rem;
+    margin-left: 2rem;
   }
 
   .hazardAndType {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 4fr 6fr;
+    align-content: center;
+    align-items: center;
   }
 
   .hazardTimeMainLabel {
     font-size: 1.1rem;
     color: #34517F;
     text-align: center;
-    padding: 1rem 0 0rem 0;
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
   }
 
   .HazardTimeHeading {
-    padding-right: 1rem;
+    padding-bottom: 1rem;
   }
 
   .hazardPreview {
@@ -97,13 +99,13 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 6rem 10rem 3rem;
+    grid-template-rows: 1fr 1fr;
     margin-top: 3rem;
   }
 
   .hazardAndType {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 4fr 6fr;
     gap: 1rem;
   }
 
@@ -140,7 +142,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 5rem 7rem 3rem;
+    grid-template-rows: 1fr 1fr;
   }
 
 
@@ -172,7 +174,7 @@
 
   .hazardContainer {
     display: grid;
-    grid-template-rows: 5rem 7rem 7rem;
+    grid-template-rows: 1fr 1fr;
   }
 
 }
