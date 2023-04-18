@@ -62,7 +62,7 @@ console.log(nData);
             <div style={{textAlign:"start"}}>
               <div >
               <label style={{ fontSize: "1.1em", color:"#34517F" }}>
-                Hazard 
+                Select Hazard 
                 </label>
               
                 
@@ -81,7 +81,7 @@ console.log(nData);
                 
                 <br></br>
                 <Select
-                  placeholder="Select Hazard"
+                  placeholder="Search"
                   value={formData?.hazard}
                   options={nData}
                   onChange={handleLanguageChange}
