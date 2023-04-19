@@ -124,7 +124,7 @@ const options = [{value:"before",label:"About to Happen"},{value:"after",label:"
              <div className={styles.hazardType}>
               <br></br>
               <label>
-                Hazard Timing:
+              Select the timing of the hazard.
                 <div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
                   <Image
                     alt="N/A"

@@ -85,7 +85,7 @@ console.log(nData);
                 </div>
                 <br></br>
                 <Select
-                  placeholder="Select Hazard"
+                  placeholder="Search ..."
                   value={formData?.hazard}
                   options={nData}
                   onChange={handleLanguageChange}
