@@ -57,7 +57,7 @@
 {  "timing":"before",  "text": "LISTEN for any unusual sounds that might indicate moving debris, such as trees cracking or boulders knocking together", "note": "null"},
 {  "timing":"before",  "text": "STAY alert and awake", "note": "null"},
 {  "timing":"after",    "text": "STAY away from [location] until further notice", "note": "null"}]}
-,{"name" : "Mud/debris flow",
+,{"name" : "Mud/Debris Flow",
 "impact": [
 {  "timing":"before", "text": "[MUDFLOW/DEBRIS FLOW] risk in [location] has increased due to recent [weather/earthquake]. [Mudflow/debris flow] can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.",    "note": "null"  },
 {  "timing":"after",  "text": "[MUDFLOW/DEBRIS FLOW] has occurred in [location]. Additional [mudflow/debris flow] is possible and can occur quickly, causing injury or death, destruction to roads, bridges, and property in affected areas.", "note": "null"  }],
@@ -79,7 +79,7 @@
 {  "timing":"before",  "text": "LISTEN for any unusual sounds that might indicate moving debris, such as trees cracking or boulders knocking together", "note": "null"},
 {  "timing":"before",  "text": "STAY alert and awake", "note": "null"},
 {  "timing":"after",    "text": "STAY away from [location] until further notice", "note": "null"}]}
-,{"name" : "Rock fall",
+,{"name" : "Rock Fall",
 "impact": [
 {  "timing":"before", "text": "Significant ROCK FALL risk in [location]. Rock fall can occur quickly, causing injury or death, destruction to roads, bridges, and property.",    "note": "null"  },
 {  "timing":"after",  "text": "Significant ROCK FALL has occurred in [location]. Rock fall can occur quickly, causing injury or death, destruction to roads, bridges, and property.", "note": "null"  }],
@@ -92,7 +92,7 @@
 {  "timing":"after",    "text": "FOLLOW instructions from [source]","note": " Example sources include law enforcement, first responders, CDC, local officials, emergency medical services, state/local public health departments, etc." },
 {  "timing":"after",    "text": "LEAVE areas near [location]", "note": "null"},
 {  "timing":"before",  "text": "STAY away from [location] until further notice", "note": "null"}]}
-,{"name" : "Sink hole",
+,{"name" : "Sink Hole",
 "impact": [
 
 {  "timing":"after",  "text": "A large SINK HOLE has opened in [location]. There [may/will] be risks for additional sink holes, which can cause injury or death, and destroy roads, bridges and property.", "note": "null"  }],
@@ -148,7 +148,7 @@
 {  "timing":"before",  "text": "PREPARE by having non-perishable food and water on hand by [time]", "note": "null"},
 {  "timing":"before",  "text": "PREPARE for power outages by fully charging your cell phone and backup batteries/external power packs", "note": "null"},
 {  "timing":"before",  "text": "PREPARE for power outages by testing batteries in radios and flashlights by [time]", "note": "null"}]}
-,{"name" : "Dust storm",
+,{"name" : "Dust Storm",
 "impact": [
 {  "timing":"before", "text": "DUST STORM warning in [location]. Travel conditions [may/will] become unsafe. Sudden reduced visibility and vehicle collisions are [possible/likely].",    "note": "null"  },
 {  "timing":"after",  "text": "A DUST STORM has occurred in [location], and [could result/has resulted] in vehicle collisions and road closures.", "note": "null"  }],
@@ -453,7 +453,7 @@
 {  "timing":"before",  "text": "PREPARE by getting your essential documents, including: [birth certificate, passports, driver's license, social security card, insurance cards, etc.] and [taking/keeping] them with you", "note": "null"},
 {  "timing":"before",  "text": "PREPARE now by getting essential supplies for you & those in your care, including pets and babies: [food, water, cash, medication, gas, glasses/contacts, hearing aids, pet supplies, pet carriers, baby supplies, etc.] and [take/keep] them with you", "note": "null"}]}]},{
 "hcategory" : "Technological",
-"htype" : [{"name" : "Chemical release",
+"htype" : [{"name" : "Chemical Release",
 "impact": [
 {  "timing":"before", "text": "A CHEMICAL RELEASE has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",    "note": "null"  },
 {  "timing":"after", "text": "A CHEMICAL RELEASE has occurred in [location]. Exposure may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",    "note": "null"  }],
@@ -658,7 +658,7 @@
 {  "timing":"after",  "text": "STAY indoors until further notice", "note": "null"},
 {  "timing":"after",  "text": "TURN OFF all fans and heating and air conditioning systems", "note": "null"}
 ]}
-,{"name" : "Toxic fumes",
+,{"name" : "Toxic Fumes",
 "impact": [
 {  "timing":"before", "text": "TOXIC FUMES released in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",    "note": "null"  },
 {  "timing":"after", "text": "TOXIC FUMES released in [location]. Exposure to chemicals/fumes may cause difficulty breathing, loss of coordination, burning sensation in eyes/nose/throat/lungs, nausea, and possibly death.",    "note": "null"  }],
@@ -729,7 +729,7 @@
 {  "timing":"before",  "text": "WAIT for [further instructions/updates/more information] from [source]", "note": "null"}
 
 ]}
-,{"name" : "Bridge collapse",
+,{"name" : "Bridge Collapse",
 "impact": [
 {  "timing":"before", "text": "BRIDGE COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, debris, and reduced visibility in area [may occur/has occurred].",    "note": "null"  },
 {  "timing":"after", "text": "BRIDGE COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, debris, and reduced visibility in area [may occur/has occurred].",    "note": "null"  }
@@ -753,7 +753,7 @@
 {  "timing":"after",  "text": "LEAVE areas near [location]", "note": "null"},
 {  "timing":"after",  "text": "STAY away from [location] until further notice", "note": "null"}
 ]}
-,{"name" : "Building collapse",
+,{"name" : "Building Collapse",
 "impact": [
 {  "timing":"before", "text": "BUILDING COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, downed power lines, debris, and reduced visibility in immediate area [may occur/has occurred].",    "note": "null"  },
 {  "timing":"after", "text": "BUILDING COLLAPSE has occurred in [location], leading to road closures and traffic delays. Fires, downed power lines, debris, and reduced visibility in immediate area [may occur/has occurred].",    "note": "null"  }],
@@ -780,7 +780,7 @@
 {  "timing":"after",  "text": "RUN away from [location]. Leave belongings behind.", "note": "null"},
 {  "timing":"after",  "text": "STAY away from [location] until further notice", "note": "null"}
 ]}
-,{"name" : "Dam/Levee failure",
+,{"name" : "Dam/Levee Failure",
 "impact": [
 {  "timing":"before", "text": "[DAM/LEVEE] FAILURE in [location] possible. Potential for life threatening flooding to occur and catastrophic amounts of fast moving [surge/water].",    "note": "null"  },
 {  "timing":"after", "text": "[DAM/LEVEE] FAILURE in [location]. Potential for life threatening flooding to occur and catastrophic amounts of fast moving [surge/water].",    "note": "null"  }],

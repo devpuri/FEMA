@@ -11,9 +11,18 @@ export default function Hazard({ formData, setFormData }) {
   const [country, setCountry] = useState(null);
   const [lang, setLang] = useState(null);
   var nData = [];
-for (var i = 0;i<data.length;i++){
+  for (var i = 0;i<data.length;i++){
     nData = nData.concat(data[i].htype);
- }
+     }
+    nData.sort((a,b) => {
+      if (a.name < b.name) {
+        return -1;
+      }
+    
+      if (a.name > b.name) {
+         return 1;
+      }
+    return 0;});
 console.log(nData);
 
 
@@ -61,7 +70,7 @@ console.log(nData);
 
             <div className={styles?.hazard}>
               <label>
-                Hazard
+              Select appropriate hazard using drop-down or start typing in search box. 
                 <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                   <Image
                     alt="N/A"
@@ -69,8 +78,10 @@ console.log(nData);
                     src={infoIcon}
                   ></Image>
                   <div className="tooltipText">
-                    NOTE: Select the Hazard that represents the event that is
-                    leading to this alert/warning being issued.
+                  NOTE: Select the Hazard that represents the event that is
+                    leading to this alert/warning being issued.  This selection
+                    will not be added to the message text but rather be used to 
+                    search for appropriate templates used in the next steps.
                   </div>
                 </div>
                 <br></br>
@@ -85,7 +96,7 @@ console.log(nData);
             </div>
             <div className={styles.hazardTime}>
             <div className={styles.hazardTimeMainLabel}>
-              <div className={styles.HazardTimeHeading}>The Hazard:
+              <div className={styles.HazardTimeHeading}>Select the timing of the hazard.
                 <div className="tooltip" style={{marginLeft:"1rem"}}>
                   <Image
                     alt="N/A"
@@ -93,7 +104,7 @@ console.log(nData);
                     src={infoIcon}
                   ></Image>
                   <div className="tooltipText">
-                    NOTE: Select the Hazard timing
+                  NOTE: Select About to Happen if the hazard has not happened yet but will soon.  Select Is Happening/Happened if the hazard has already happened or is currently happening.
                   </div>
                 </div>
                 </div>

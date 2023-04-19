@@ -13,9 +13,19 @@ export default function Hazard({ formData, setFormData }) {
   const [lang, setLang] = useState(null);
   var nData = [];
   for (var i = 0;i<data.length;i++){
-      nData = nData.concat(data[i].htype);
-   }
-  console.log(nData);
+    nData = nData.concat(data[i].htype);
+     }
+    nData.sort((a,b) => {
+      if (a.name < b.name) {
+        return -1;
+      }
+    
+      if (a.name > b.name) {
+         return 1;
+      }
+    return 0;});
+    
+    console.log(nData);
 
   //sk -1 handle change event of the country dropdown
   const handleCountryChange = (obj) => {
@@ -85,7 +95,7 @@ export default function Hazard({ formData, setFormData }) {
 
             <div className={styles.hazard}>
               <label>
-                Hazard Type:
+              Select appropriate hazard using drop-down or start typing in search box. 
                 <div className="tooltip" style={{ padding: "0px 0 0 20px", margin: " 10px 0 0 0" }}>
                   <Image
                     alt="N/A"
@@ -94,12 +104,14 @@ export default function Hazard({ formData, setFormData }) {
                   ></Image>
                   <div className="tooltipText">
                     NOTE: Select the Hazard that represents the event that is
-                    leading to this alert/warning being issued
+                    leading to this alert/warning being issued.  This selection
+                    will not be added to the message text but rather be used to 
+                    search for appropriate templates used in the next steps.
                   </div>
                 </div>
                 <br></br>
                 <Select
-                  placeholder="Select Type"
+                  placeholder="Search ..."
                   styles={{ color: "white" }}
                   value={formData?.hazard_type_value}
                   options={nData}
@@ -113,7 +125,7 @@ export default function Hazard({ formData, setFormData }) {
 
           <div className={styles.hazardTime}>
             <div className={styles.hazardTimeMainLabel}>
-              <div className={styles.HazardTimeHeading}>The Hazard:
+              <div className={styles.HazardTimeHeading}>Select the timing of the hazard.
                 <div className="tooltip" style={{ marginLeft: ".5rem" }}>
                     <Image
                       alt="N/A"
@@ -121,7 +133,7 @@ export default function Hazard({ formData, setFormData }) {
                       src={infoIcon}
                     ></Image>
                     <div className="tooltipText">
-                      NOTE: Select the Hazard timing
+                      NOTE: Select About to Happen if the hazard has not happened yet but will soon.  Select Is Happening/Happened if the hazard has already happened or is currently happening.
                     </div>
                 </div>
                 </div>

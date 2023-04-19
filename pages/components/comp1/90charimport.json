@@ -17,12 +17,12 @@
     { 
         "text" : "Check local media. Landslide warning in this area.","note":"null"    }
          ] 
-     },   {       "name" : "Mud/debris flow", 
+     },   {       "name" : "Mud/Debris Flow", 
      "protectiveaction": [ 
     { 
-        "text" : "Check local media. [Mud/debris] flow warning in this area." ,"note":"null"   } 
+        "text" : "Check local media. [Mud/Debris] flow warning in this area." ,"note":"null"   } 
          ] 
-     },   {       "name" : "Rock fall", 
+     },   {       "name" : "Rock Fall", 
      "protectiveaction": [ 
     { 
         "text" : "Leave area now. Rockfall warning in this area." ,"note":"null"   }
@@ -142,7 +142,7 @@
  { 
 "hcategory" : "Technological",
 "htype": [ 
-   {       "name" : "Chemical release", 
+   {       "name" : "Chemical Release", 
      "protectiveaction": [ 
     { 
         "text" : "Shelter in place. Chemical release in area." ,"note":"null"   } 
@@ -167,7 +167,7 @@
     { 
         "text" : "Shelter in place. Hazardous material release in this area."  ,"note":"null"  } 
          ] 
-     },   {       "name" : "Toxic fumes", 
+     },   {       "name" : "Toxic Fumes", 
      "protectiveaction": [ 
     { 
         "text" : "Shelter in place. Toxic fumes in this area" ,"note":"null"   }
@@ -177,17 +177,17 @@
     { 
         "text" : "Leave area NOW. Radiation release in this area.","note":"null"    } 
          ] 
-     },   {       "name" : "Bridge collapse", 
+     },   {       "name" : "Bridge Collapse", 
      "protectiveaction": [ 
     { 
         "text" : "Check local media. Bridge collapse in this area." ,"note":"null"   }
          ] 
-     },   {       "name" : "Building collapse", 
+     },   {       "name" : "Building Collapse", 
      "protectiveaction": [ 
     { 
         "text" : "Check local media. Building collapse in this area.","note":"null"    }
          ] 
-     },   {       "name" : "Dam/Levee failure", 
+     },   {       "name" : "Dam/Levee Failure", 
      "protectiveaction": [ 
     { 
         "text" : "Check local media. [Dam/Levee] failure in this area." ,"note":"null"   } 
