@@ -116,7 +116,7 @@ const options = [{value:"before",label:"About to Happen"},{value:"after",label:"
                   options={nData}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
-                  getOptionValue={(x) => x.code}
+                  getOptionValue={(x) => x.name} 
                 />
               </label>
             </div>

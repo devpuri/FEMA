@@ -90,6 +90,7 @@ console.log(nData);
                   options={nData}
                   onChange={handleLanguageChange}
                   getOptionLabel={(x) => x.name}
+                  getOptionValue={(x) => x.name} 
                 />
               </label>
             </div>

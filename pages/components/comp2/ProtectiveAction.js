@@ -13,7 +13,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
   };
 
   const getData = () => {
-    setFormData({ ...formData, protective_actions_edit_text: ""});
+    // setFormData({ ...formData, protective_actions_edit_text: ""});
     var data = [];
     text = [];
     checked = [];
@@ -157,7 +157,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
                     width: "100%",
                     height: "100%",
                   }}
-                  value={val}
+                  value={val == ""?formData?.protective_actions_edit_text:val}
                   className="postContent"
                   onChange={handleChangeText}
                   spellCheck="true"
@@ -200,7 +200,7 @@ export default function ProtectiveAction({ formData, setFormData }) {
             }}
             spellCheck="true"
           >
-            {formData?.message_from} {formData?.impact_edit_text} {val}
+            {formData?.message_from} {formData?.impact_edit_text} {val == ""?formData?.protective_actions_edit_text:val}
           </p>
           <p align="right"> {charCount()} of 360 Characters Used</p>
         </div>
