@@ -37,6 +37,7 @@ function GetStepContent(step) {
     hazard : '',
     hazard_radio_value :'',
     hazard_type :'',
+    hazard_radio_object: '',
     protective_actions :[],
     protective_actions_edittext:'',
     expiration_date:'',

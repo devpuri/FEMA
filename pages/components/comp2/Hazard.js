@@ -33,8 +33,7 @@ export default function Hazard({ formData, setFormData }) {
     setLang(null);
     setFormData({
       ...formData,
-      hazard_category: obj,
-      hazard_types: obj["htype"],
+      hazard_radio_value: obj.value, hazard_category : obj //Here hazard_category is been used for storing timing object
     });
   };
 
@@ -57,7 +56,7 @@ export default function Hazard({ formData, setFormData }) {
   }, [country, lang]);
 
   // above this code change
-
+const options = [{value:"before",label:"About to Happen"},{value:"after",label:"Is Happening / Has Happened"}];
   return (
     <div>
       <div className={styles.hazardMainContainer}>
@@ -121,76 +120,35 @@ export default function Hazard({ formData, setFormData }) {
                 />
               </label>
             </div>
-          </div>
 
-          <div className={styles.hazardTime}>
-            <div className={styles.hazardTimeMainLabel}>
-              <div className={styles.HazardTimeHeading}>Select the timing of the hazard.
-                <div className="tooltip" style={{ marginLeft: ".5rem" }}>
-                    <Image
-                      alt="N/A"
-                      style={{ width: "21px" }}
-                      src={infoIcon}
-                    ></Image>
-                    <div className="tooltipText">
-                      NOTE: Select About to Happen if the hazard has not happened yet but will soon.  Select Is Happening/Happened if the hazard has already happened or is currently happening.
-                    </div>
+             <div className={styles.hazardType}>
+              <br></br>
+              <label>
+                Hazard Timing:
+                <div className="tooltip" style={{ padding: "0px 0 0 10px", margin: " 10px 0 0 0" }}>
+                  <Image
+                    alt="N/A"
+                    style={{ width: "21px" }}
+                    src={infoIcon}
+                  ></Image>
+                  <div className="tooltipText">
+                  NOTE: Select About to Happen if the hazard has not happened yet but will soon.  Select Is Happening/Happened if the hazard has already happened or is currently happening.
+                  </div>
                 </div>
-                </div>
-            <form>
-            <input
-            type="radio"
-            value="before"
-            id="before"
-            name="gender"
-            checked={formData?.hazard_radio_value === "before"}
-            onChange={handleHazardChange}
-          />
-          <label
-            style={{
-              margin: "0px 10px",
-              padding: "9px 10px",
-              borderRadius: "5px",
-              border: "solid .2px",
-              borderColor: "#34517F",
-              color: "#34517F",
-              backgroundColor: "#fff",
-              fontSize: ".9rem",
-            }}
-            htmlFor="before"
-          >
-            About to Happen
-            </label>
-              <input
-                type="radio"
-                value="after"
-                id="after"
-                name="gender"
-                checked={formData?.hazard_radio_value === "after"}
-                onChange={handleHazardChange}
-              />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                htmlFor="after"
-              >
-               Is Happening / Has Happened
+                <br></br>
+                <Select
+                  placeholder="Select Timing"
+                  styles={{ color: "white" }}
+                  value={formData?.hazard_category}
+                  options={options}
+                  onChange={handleCountryChange}
+                />
               </label>
+            </div> 
 
-              
-
-                </form>
-            </div>
           </div>
-        </div>
+
+                  </div>
         <div className={styles.hazardPreview} textalign="center">
             <label className={styles.messagePrev} text-align="center" style={{ fontSize: "20px", marginBottom: "2rem" }}>
               Message Preview: 

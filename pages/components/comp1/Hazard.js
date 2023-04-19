@@ -41,8 +41,7 @@ console.log(nData);
   };
   // handle change event of the hazard radio
   const handleHazardChange = (obj) => {
-    var a = obj.currentTarget.id;
-    setFormData({ ...formData, hazard_radio_value: obj.currentTarget.value ,protective_actions_edittext :'' , protectiveLoadFlag : true});
+    setFormData({ ...formData, hazard_radio_value: obj.value,hazard_radio_object:obj , protectiveLoadFlag : true});
   };
   // generate the link when both dropdowns are selected
   useEffect(() => {
@@ -52,6 +51,7 @@ console.log(nData);
   }, [country, lang]);
 
   // above this code change
+  const options = [{value:"aboutToHappen",label:"About to Happen"},{value:"isHappend",label:"Is Happening / Has Happened"}];
 
   const [value, setValue] = useState(null);
 
@@ -66,7 +66,6 @@ console.log(nData);
             </div>
 
           <div className={styles.hazardAndType}>
-           
 
             <div className={styles?.hazard}>
               <label>
@@ -94,10 +93,11 @@ console.log(nData);
                 />
               </label>
             </div>
-            <div className={styles.hazardTime}>
-            <div className={styles.hazardTimeMainLabel}>
-              <div className={styles.HazardTimeHeading}>Select the timing of the hazard.
-                <div className="tooltip" style={{marginLeft:"1rem"}}>
+            <div className={styles?.hazard}>
+              <br></br>
+              <label>
+              Select the timing of the hazard.
+              <div className="tooltip" style={{ margin: "0 0 5px 20px" }}>
                   <Image
                     alt="N/A"
                     style={{ width: "21px" }}
@@ -107,59 +107,16 @@ console.log(nData);
                   NOTE: Select About to Happen if the hazard has not happened yet but will soon.  Select Is Happening/Happened if the hazard has already happened or is currently happening.
                   </div>
                 </div>
-                </div>
-                <form>
-                <input
-                type="radio"
-                value="aboutToHappen"
-                id="aboutToHappen"
-                name="gender"
-                checked={formData?.hazard_radio_value === "aboutToHappen"}
-                onChange={handleHazardChange}
-              />
-              <label
-                style={{
-                  margin: "0px 10px",
-                  padding: "9px 10px",
-                  borderRadius: "5px",
-                  border: "solid .2px",
-                  borderColor: "#34517F",
-                  color: "#34517F",
-                  backgroundColor: "#fff",
-                  fontSize: ".9rem",
-                }}
-                htmlFor="aboutToHappen"
-              >
-                About to Happen
+                <br></br>
+                <Select
+                  placeholder="Select Timing"
+                  value={formData?.hazard_radio_object}
+                  options={options}
+                  onChange={handleHazardChange}
+                  //getOptionLabel={(x) => x.name}
+                />
               </label>
-                 <></>
-                  <input
-                    type="radio"
-                    value="isHappend"
-                    id="isHappend"
-                    name="gender"
-                    checked={formData?.hazard_radio_value === "isHappend"}
-                    onChange={handleHazardChange}
-                  />
-                  <label
-                    style={{
-                      margin: "0px 10px",
-                      padding: "9px 10px",
-                      borderRadius: "5px",
-                      border: "solid .2px",
-                      borderColor: "#34517F",
-                      color: "#34517F",
-                      backgroundColor: "#fff",
-                      fontSize: ".9rem",
-                    }}
-                    htmlFor="isHappend"
-                  >
-                    Is Happening / Has Happened
-                  </label>
-                
-                </form>
             </div>
-          </div>
           </div>
 
  
