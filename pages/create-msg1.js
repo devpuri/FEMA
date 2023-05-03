@@ -203,16 +203,3 @@ function CreateMsg2({ props }) {
 }
 
 export default withAuthenticator(CreateMsg2);
-
-
-// {activeStep === steps.length - 1 ? (
-//   <Link href="/components/preview">
-//     <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"1rem",borderRadius:".5rem"}}>
-//       <p style={{textAlign:"center", color:"#fff"}}>Preview</p>
-//     </div>
-//   </Link>
-// ) : (
-//   <Button onClick={handleNext}>
-//     <Image src={nextArrow} height={30} width={30} />
-//   </Button>
-// )}

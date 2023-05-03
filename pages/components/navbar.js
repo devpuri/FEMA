@@ -90,7 +90,7 @@ const Navbar = () => {
           <div className=" lg:flex-row lg:ml-auto lg:w-auto w-full lg:items-center items-start  flex flex-col lg:h-auto">
             {signedUser && (
               <div className={styles.navLinks}>
-                <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="dashboard">
+                <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="create-message">
                   Create Message
                 </Link>
                 {/* <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="/profile">

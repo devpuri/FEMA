@@ -5,9 +5,18 @@ import { useState, useEffect } from "react";
 // import { API,  graphqlOperation } from "aws-amplify";
 import { Auth } from "aws-amplify";
 import { listMessages, msgsByUsername } from "./../src/graphql/queries";
+//import CreateMessage from "./pages/create-message";
 
+function message(step) {
 
-function Dashboard(){
+}
+
+function Dashboard({ formData, setFormData }){
+  
+  
+  const handleButton = (e) => {
+    setFormData({ ...formData, message_type: '90' ,passToSource :true });
+  };
   const [msgs, setMsgs] = useState([]);
 
   useEffect(() => {
@@ -58,11 +67,14 @@ function Dashboard(){
   
             <Grid container spacing={7} alignItems="center" justifyContent="center" >
               <Grid item xs={4}>
-               <Link href="/create-msg1">
+               {/* <Link href="/create-msg1">
                   <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
                     <p style={{textAlign:"center", color:"#fff"}}>Create New 90-Character WEA</p>
                   </div>
-              </Link> 
+              </Link>  */}
+                  <div style={{backgroundColor: "#005287", marginLeft:"1rem", padding:"2rem",borderRadius:".5rem", width: "275px"}}>
+                    <button style={{textAlign:"center", color:"#fff"}} onClick={handleButton}>Create New 90-Character WEA</button>
+                  </div>
               </Grid>
               <Grid item xs={4}>
                 <Link href="/create-msg2">
