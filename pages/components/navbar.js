@@ -89,8 +89,8 @@ const Navbar = () => {
         >
           <div className=" lg:flex-row lg:ml-auto lg:w-auto w-full lg:items-center items-start  flex flex-col lg:h-auto">
             {signedUser && (
-              <div className={styles.navLinks}>
-                <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="dashboard">
+              <div className={styles.navLinks} style={{marginRight:"5rem"}}>
+                <Link className={styles.navItem} style={{ marginRight: "2.5rem" }} href="dashboard">
                   Create Message
                 </Link>
                 {/* <Link className={styles.navItem} style={{ marginRight: "1rem" }} href="/profile">
@@ -110,7 +110,7 @@ const Navbar = () => {
             )}
             {!signedUser &&
               [["Sign In", "/dashboard"]].map(([title, url], index) => (
-                <Link style={{ marginLeft: "1rem" }} href={url} key={index} >
+                <Link style={{ marginLeft: "2.5rem" }} href={url} key={index} >
                   <p className="navbar_navItem__5nzdf">
                     {title}
                   </p>
